@@ -1,9 +1,9 @@
 services:
-  AXINORSEC:
+  axinorsec:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: AXINORSEC
+    container_name: axinorsec
     ports:
       - "5173:5173"
     volumes:
