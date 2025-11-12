@@ -23,5 +23,3 @@ docker compose -f docker-compose.dev.yml up --build
 
 The Vite dev server listens on http://localhost:5173 with hot-module reload. Source files are mounted from your host, so edits trigger rebuilds automatically. Stop the stack with `Ctrl+C` and clean up with `docker compose -f docker-compose.dev.yml down`.
 
-
-Test
