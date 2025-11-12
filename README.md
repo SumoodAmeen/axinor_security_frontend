@@ -15,6 +15,13 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 
+## Running the dev server in Docker
+
+```bash
+docker compose -f docker-compose.dev.yml up --build
+```
+
+The Vite dev server listens on http://localhost:5173 with hot-module reload. Source files are mounted from your host, so edits trigger rebuilds automatically. Stop the stack with `Ctrl+C` and clean up with `docker compose -f docker-compose.dev.yml down`.
 
 
 Test
