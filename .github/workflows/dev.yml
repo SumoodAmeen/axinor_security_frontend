@@ -45,15 +45,15 @@ jobs:
           DEV_REMOTE_SERVER_PORT: ${{ secrets.DEV_REMOTE_SERVER_PORT }}
           DEV_REMOTE_SERVER_USERNAME: ${{ secrets.DEV_REMOTE_SERVER_USERNAME }}
         run: |
-          echo -e "Host rpi\n  HostName $DEV_REMOTE_SERVER_IP\n  Port $DEV_REMOTE_SERVER_PORT\n  User $DEV_REMOTE_SERVER_USERNAME" >> ~/.ssh/config
+          echo -e "Host AXINORSEC\n  HostName $DEV_REMOTE_SERVER_IP\n  Port $DEV_REMOTE_SERVER_PORT\n  User $DEV_REMOTE_SERVER_USERNAME" >> ~/.ssh/config
 
-      - name: Deploy PistonPay to RPi4
+      - name: Deploy PistonPay to AXINORSEC
         run: |
           echo "🚀 Starting remote deployment..."
           RETRIES=3
           SLEEP=10
           for i in $(seq 1 $RETRIES); do
-            if ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=yes rpi 'bash -s -- -d' < ./ci-cd.sh; then
+            if ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=yes AXINORSEC 'bash -s -- -d' < ./ci-cd.sh; then
               echo "✅ Deployment completed successfully!"
               break
             else

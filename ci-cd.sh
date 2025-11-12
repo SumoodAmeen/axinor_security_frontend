@@ -45,7 +45,7 @@ git reset --hard "origin/$BRANCH"
 
 # Choose Docker Compose file
 DOCKER_FILE="$PROJECT_ROOT/docker-compose.prod.yml"
-if [[ "$BRANCH" == "Development" ]]; then
+if [[ "$BRANCH" == "dev" ]]; then
   DOCKER_FILE="$PROJECT_ROOT/docker-compose.dev.yml"
 fi
 
