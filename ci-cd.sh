@@ -10,11 +10,11 @@ USER_HOME=$(eval echo "~$USER")  # Current user's home directory
 while getopts ":dp" opt; do
   case ${opt} in
     d )
-      BRANCH="Development"
+      BRANCH="dev"
       PROJECT_ROOT="$USER_HOME/AXINORSEC"
       ;;
     p )
-      BRANCH="Production"
+      BRANCH="prod"
       PROJECT_ROOT="$USER_HOME/AXINORSEC"
       ;;
     \? )
