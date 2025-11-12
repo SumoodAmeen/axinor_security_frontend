@@ -1,0 +1,68 @@
+name: Deploy to Development Server
+
+on:
+  push:
+    branches:
+      - dev    # Trigger deployment when pushing to develop branch
+jobs:
+  deploy:
+    name: Deploy to Development Server
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup SSH Agent
+        uses: webfactory/ssh-agent@v0.5.0
+        with:
+          ssh-private-key: ${{ secrets.DEV_SSH_PRIVATE_KEY }}
+
+      - name: Generate SSH known hosts with retry
+        env:
+          DEV_REMOTE_SERVER_PORT: ${{ secrets.DEV_REMOTE_SERVER_PORT }}
+          DEV_REMOTE_SERVER_IP: ${{ secrets.DEV_REMOTE_SERVER_IP }}
+        run: |
+          mkdir -p ~/.ssh
+          RETRIES=3
+          for i in $(seq 1 $RETRIES); do
+            if ssh-keyscan -p $DEV_REMOTE_SERVER_PORT $DEV_REMOTE_SERVER_IP >> ~/.ssh/known_hosts 2>/dev/null; then
+              echo "✅ ssh-keyscan succeeded."
+              break
+            else
+              echo "🔁 ssh-keyscan failed, retrying in 5s... ($i/$RETRIES)"
+              sleep 5
+            fi
+            if [ "$i" -eq "$RETRIES" ]; then
+              echo "❌ ssh-keyscan failed after $RETRIES attempts."
+              exit 1
+            fi
+          done
+          chmod 600 ~/.ssh/known_hosts
+
+      - name: Setup SSH config
+        env:
+          DEV_REMOTE_SERVER_IP: ${{ secrets.DEV_REMOTE_SERVER_IP }}
+          DEV_REMOTE_SERVER_PORT: ${{ secrets.DEV_REMOTE_SERVER_PORT }}
+          DEV_REMOTE_SERVER_USERNAME: ${{ secrets.DEV_REMOTE_SERVER_USERNAME }}
+        run: |
+          echo -e "Host rpi\n  HostName $DEV_REMOTE_SERVER_IP\n  Port $DEV_REMOTE_SERVER_PORT\n  User $DEV_REMOTE_SERVER_USERNAME" >> ~/.ssh/config
+
+      - name: Deploy PistonPay to RPi4
+        run: |
+          echo "🚀 Starting remote deployment..."
+          RETRIES=3
+          SLEEP=10
+          for i in $(seq 1 $RETRIES); do
+            if ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=yes rpi 'bash -s -- -d' < ./ci-cd.sh; then
+              echo "✅ Deployment completed successfully!"
+              break
+            else
+              echo "🔁 SSH failed, retrying in ${SLEEP}s... ($i/$RETRIES)"
+              sleep $SLEEP
+              SLEEP=$((SLEEP * 2))
+            fi
+            if [ "$i" -eq "$RETRIES" ]; then
+              echo "❌ SSH failed after $RETRIES attempts."
+              exit 1
+            fi
+          done
