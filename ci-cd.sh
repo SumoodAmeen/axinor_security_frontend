@@ -14,8 +14,8 @@ while getopts ":dp" opt; do
       PROJECT_ROOT="$USER_HOME/AXINORSEC"
       ;;
     p )
-      BRANCH="prod"
-      PROJECT_ROOT="$USER_HOME/AXINORSEC"
+      echo "ℹ️ Production deployments are handled via Vercel. No Docker deployment required."
+      exit 0
       ;;
     \? )
       echo "❌ Invalid option: -$OPTARG" >&2
@@ -25,7 +25,7 @@ while getopts ":dp" opt; do
 done
 
 if [[ -z "$BRANCH" || -z "$PROJECT_ROOT" ]]; then
-  echo "❌ Usage: $0 -d (dev) or -p (prod)"
+  echo "❌ Usage: $0 -d (dev)"
   exit 1
 fi
 
@@ -43,11 +43,8 @@ echo "🔄 Syncing latest code from $BRANCH branch..."
 git fetch origin
 git reset --hard "origin/$BRANCH"
 
-# Choose Docker Compose file
-DOCKER_FILE="$PROJECT_ROOT/docker-compose.prod.yml"
-if [[ "$BRANCH" == "dev" ]]; then
-  DOCKER_FILE="$PROJECT_ROOT/docker-compose.dev.yml"
-fi
+# Docker Compose file for dev
+DOCKER_FILE="$PROJECT_ROOT/docker-compose.dev.yml"
 
 if [[ ! -f "$DOCKER_FILE" ]]; then
   echo "❌ $DOCKER_FILE not found!"
