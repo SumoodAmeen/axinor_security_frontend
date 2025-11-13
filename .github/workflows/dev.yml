@@ -31,11 +31,24 @@ jobs:
       - run: npm ci
       - run: npm audit --audit-level=critical
 
+  # --- FRONTEND BUILD JOB ---
+  build-frontend:
+    name: Build Frontend
+    runs-on: ubuntu-latest
+    needs: audit-frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci
+      - run: npm run build
+
   # --- DEPLOY JOB ---
   deploy:
     name: Deploy to Development Server
     runs-on: ubuntu-latest
-    needs: audit-frontend   # 👈 Waits for lint and audit to complete
+    needs: build-frontend   # 👈 Waits for lint, audit, and build to complete
     steps:
       - uses: actions/checkout@v4
 
