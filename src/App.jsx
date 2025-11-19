@@ -1,20 +1,17 @@
 import React from 'react'
-import Hero from './components/Hero'
-import AboutUs from './components/AboutUs'
-import Services from './components/Service'
-import Footer from './components/Footer'
-import TestimonialSlider from './components/TestimonialSlider'
 import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import WhyUs from './components/WhyUs'
+import OurCourses from './components/OurCourses'
+import Test from './components/Test'
 
 const App = () => {
   return (
     <div>
-      <Navbar/>
-      <Hero/>
-      <AboutUs/>
-      <Services/>
-      <TestimonialSlider/>
-      <Footer/>
+      <Navbar />
+      <Hero />
+      <WhyUs />
+      <OurCourses />
     </div>
   )
 }
