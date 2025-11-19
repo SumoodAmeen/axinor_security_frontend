@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import HeroImage from '../assets/hero_cover.png';
+import HeroImage from '../assets/hero_cover1.svg';
 
 export default function Hero() {
   const rows = 14;

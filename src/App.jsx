@@ -3,7 +3,9 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import WhyUs from './components/WhyUs'
 import OurCourses from './components/OurCourses'
-import Test from './components/Test'
+import OurService from './components/OurService'
+import Membership from './components/Membership'
+import AboutUs from './components/AboutUs'
 
 const App = () => {
   return (
@@ -12,6 +14,9 @@ const App = () => {
       <Hero />
       <WhyUs />
       <OurCourses />
+      <OurService />
+      <Membership />
+      <AboutUs />
     </div>
   )
 }

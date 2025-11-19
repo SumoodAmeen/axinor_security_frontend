@@ -22,8 +22,14 @@ export default function ContactStyled() {
             <div className="relative z-10 max-w-7xl mx-auto px-6">
                 {/* small pill */}
                 <div className="flex justify-center mb-8">
-                    <div className="inline-flex items-center px-4 py-1 border border-white/20 rounded-full text-white/90 text-sm">
-                        Our Courses
+                    <div className="inline-flex items-center">
+                        <div className="h-px bg-white/10 w-24 mr-4" />
+
+                        <div className="text-sm px-4 py-1 rounded-xl border border-white/20 text-white/90">
+                            Our Courses
+                        </div>
+
+                        <div className="h-px bg-white/10 w-24 ml-4" />
                     </div>
                 </div>
 
@@ -31,7 +37,7 @@ export default function ContactStyled() {
                 <h2 className="text-center text-white font-extrabold text-3xl md:text-5xl lg:text-6xl font-mono leading-tight mb-6">
                     Training Designed for the Next
                     <br />
-                    <span className="text-red-500">Generation of Cyber Experts</span>
+                    <span className="text-[#EB0000]">Generation of Cyber Experts</span>
                 </h2>
 
                 <p className="text-center text-gray-300 max-w-3xl mx-auto mb-12">
@@ -43,7 +49,7 @@ export default function ContactStyled() {
                     {[0, 1].map((i) => (
                         <div
                             key={i}
-                            className="bg-gray-900/60 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden shadow-2xl h-[529px] max-w-[420px]"
+                            className="bg-[#242323] backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden shadow-2xl h-[529px] max-w-[420px]"
                         >
                             <div className="p-6">
                                 {/* image */}
