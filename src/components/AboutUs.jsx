@@ -92,9 +92,8 @@ function AnimatedParagraph({ text, className = "" }) {
         return (
           <span
             key={tok.id}
-            className={`inline-block transition-colors duration-200 ease-linear ${
-              isWhite ? "text-white" : "text-gray-300"
-            }`}
+            className={`inline-block transition-colors duration-200 ease-linear ${isWhite ? "text-white" : "text-gray-300"
+              }`}
             dangerouslySetInnerHTML={{ __html: html }}
           />
         );
@@ -114,13 +113,34 @@ instruction, and cutting-edge curriculum, we equip you with the skills to tackle
 build a thriving career in cybersecurity.`;
 
   return (
-    <section id="about" className="py-24 bg-[#101010] text-center">
+    <section id="about" className="relative py-24 bg-[#101010] text-center">
+
+      {/* Red Background Glow */}
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div
+          className="absolute top-0 left-1/2 -translate-x-1/2 w-full md:w-[900px] h-[500px] opacity-40 blur-[90px]"
+          style={{
+            background: "radial-gradient(circle, rgba(255,0,0,0.45), transparent 70%)",
+          }}
+        />
+
+        {/* Optional subtle grid lines (exact look from your screenshot) */}
+        <div
+          className="absolute inset-0 opacity-[0.15]"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(255,0,0,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(255,0,0,0.15) 1px, transparent 1px)",
+            backgroundSize: "60px 60px",
+          }}
+        />
+      </div>
+
       {/* Small pill */}
       <div className="flex justify-center mb-6">
         <div className="inline-flex items-center">
           <div className="h-px bg-white/10 w-24 mr-4" />
 
-          <div className="text-sm px-4 py-1 rounded-full border border-white/10 text-white/80">
+          <div className="text-[12px] w-[77px] h-[26px] px-1 py-1 rounded-full border border-white/10 text-white/80">
             About Us
           </div>
 
@@ -129,37 +149,37 @@ build a thriving career in cybersecurity.`;
       </div>
 
       {/* Heading */}
-      <h2 className="text-white font-extrabold text-3xl md:text-5xl lg:text-6xl font-mono leading-tight mb-4">
+      <h2 className="text-white font-extrabold text-4xl md:text-[38px] font-mono leading-tight mb-4">
         Empowering the <span className="text-[#EB0000]">Next Generation</span>
       </h2>
-      <h2 className="text-white font-extrabold text-3xl md:text-5xl lg:text-6xl font-mono leading-tight mb-10">
+      <h2 className="text-white font-extrabold text-4xl md:text-[38px] font-mono leading-tight mb-10">
         of Cyber Defenders
       </h2>
 
       {/* Animated Description */}
-      <AnimatedParagraph text={paragraphText} className="text-[24px] leading-[40px]" />
+      <AnimatedParagraph text={paragraphText} className="text-[18px] md:text-[24px] w-full md:w-[900px] leading-[30px] md:leading-[40px] px-4" />
 
       {/* Stats */}
-      <div className="relative z-10 max-w-5xl mx-auto px-6 w-[1080px] h-[179px]">
-        <div className="bg-[#F5F5F5]/10 rounded-xl p-6 flex items-center justify-between text-center backdrop-blur-sm">
-          <div className="flex-1 py-6">
-            <div className="text-5xl md:text-6xl font-bold text-white">7+</div>
-            <div className="text-sm text-gray-300 mt-2">Experience In Cyber Security</div>
+      <div className="relative z-10 max-w-5xl mx-auto px-6 w-full md:w-[1080px] h-auto md:h-[179px]">
+        <div className="bg-[#F5F5F5]/10 rounded-xl p-6 flex flex-col md:flex-row items-center justify-between text-center backdrop-blur-sm gap-8 md:gap-0">
+          <div className="flex-1">
+            <div className="text-[65px] font-bold text-white">7+</div>
+            <div className="text-[16px] text-gray-300 mt-2">Experience In Cyber Security</div>
           </div>
 
           {/* separator */}
-          <div className="w-px bg-white/6 mx-4 h-24 hidden md:block" />
+          <div className="w-full h-px md:w-px md:h-28 bg-white mx-4 hidden md:block" />
 
-          <div className="flex-1 py-6">
-            <div className="text-5xl md:text-6xl font-bold text-white">7+</div>
-            <div className="text-sm text-gray-300 mt-2">Expert Instructors</div>
+          <div className="flex-1">
+            <div className="text-[65px] font-bold text-white">7+</div>
+            <div className="text-[16px] text-gray-300 mt-2">Expert Instructors</div>
           </div>
 
-          <div className="w-px bg-white/6 mx-4 h-24 hidden md:block" />
+          <div className="w-full h-px md:w-px md:h-28 bg-white mx-4 hidden md:block" />
 
-          <div className="flex-1 py-6">
-            <div className="text-5xl md:text-6xl font-bold text-white">7+</div>
-            <div className="text-sm text-gray-300 mt-2">Courses Offered</div>
+          <div className="flex-1">
+            <div className="text-[65px] font-bold text-white">7+</div>
+            <div className="text-[16px] text-gray-300 mt-2">Courses Offered</div>
           </div>
         </div>
       </div>

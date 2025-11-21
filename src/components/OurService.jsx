@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import IdleImg from '../assets/services_img.png';
-import Img1 from '../assets/services_img.png';
-import Img2 from '../assets/services_img.png';
-import Img3 from '../assets/services_img.png';
-import Img4 from '../assets/services_img.png';
-import Img5 from '../assets/services_img.png';
+import IdleImg from '../assets/services_img.webp';
+import Img1 from '../assets/services_img.webp';
+import Img2 from '../assets/services_img.webp';
+import Img3 from '../assets/services_img.webp';
+import Img4 from '../assets/services_img.webp';
+import Img5 from '../assets/services_img.webp';
 
 // Redesigned OurServices component with dynamic right-side image per active item
 export default function OurServices() {
@@ -55,9 +55,10 @@ export default function OurServices() {
 
             <div className="h-px bg-white/10 w-24 mr-4" />
 
-            <div className="text-sm px-4 py-1 rounded-full border border-white/20 text-white/80">
+            <div className="px-1 py-1 text-[12px] rounded-full border w-[97px] h-[26px] border-white/20 text-white/80 flex items-center justify-center">
               Our Services
             </div>
+
 
             <div className="h-px bg-white/10 w-24 ml-4" />
 
@@ -66,37 +67,39 @@ export default function OurServices() {
 
 
         {/* Heading */}
-        <h2 className="text-center text-white font-extrabold text-3xl md:text-5xl lg:text-6xl font-mono leading-tight mb-4">
+        <h2 className="text-center text-white font-extrabold text-3xl md:text-[38px] font-mono leading-tight mb-4">
           Comprehensive <span className="text-[#EB0000]">Cybersecurity Solutions</span>
         </h2>
-        <h2 className="text-center text-white font-extrabold text-3xl md:text-5xl lg:text-6xl font-mono leading-tight mb-10">
-          for <span className="text-[#EB0000]">Individuals</span> and Businesses
+        <h2 className="text-center text-white font-extrabold text-3xl md:text-[38px] font-mono leading-tight mb-10">
+          <span className="text-[#EB0000]">for Individuals</span> and Businesses
         </h2>
 
-        <p className="text-center text-gray-400 max-w-3xl mx-auto mb-16">
-          In today's connected world, security is more than a need — it's a responsibility. Our services are
+        <p className="text-center text-[18px] text-gray-400 max-w-[740px] mx-auto mb-16">
+          In today's connected world, security is more than a need it's a responsibility. Our services are
           designed to strengthen individuals and organizations against evolving cyber threats.
         </p>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-[60%_40%] gap-10 items-start">
           {/* Left List */}
-          <div className="space-y-6">
+          <div className="space-y-4 w-[100%]">
             {services.map((s, idx) => (
               <div key={s.id}>
                 <button
                   onClick={() => setActiveService(activeService === idx ? null : idx)}
-                  className="w-full flex items-center justify-between text-left py-6 px-4 bg-transparent hover:bg-white/2 transition rounded-md"
+                  className="w-full flex justify-between text-left py-6 px-4 bg-transparent hover:bg-white/2 transition rounded-md"
                   aria-expanded={activeService === idx}
                 >
                   <div>
-                    <div className="text-white text-lg md:text-xl font-medium">{s.id}. {s.title}</div>
-                    <div className="text-gray-400 text-sm mt-2 hidden md:block">
-                      {activeService === idx ? s.desc : (s.desc.length > 80 ? s.desc.slice(0, 80) + '...' : s.desc)}
-                    </div>
+                    <div className="text-white text-[25px] font-[500]">{s.id}. {s.title}</div>
+                    {activeService === idx && (
+                      <div className="text-gray-400 text-sm mt-2">
+                        {s.desc}
+                      </div>
+                    )}
                   </div>
                   <div className="text-white text-2xl ml-4">{activeService === idx ? '−' : '+'}</div>
                 </button>
-                <div className="h-px bg-white/20 w-full my-2" />
+                <div className="h-px bg-[#8F8686] h-[1px] w-[97%] my-2" />
               </div>
             ))}
           </div>
@@ -107,7 +110,7 @@ export default function OurServices() {
               <img
                 src={currentImg}
                 alt="service"
-                className="w-80 lg:w-[428px] h-[764px] md:h-[764px] object-contain"
+                className="w-full max-w-xs lg:w-[380px] h-auto max-h-[500px] md:h-[764px] object-contain -mt-14 ml-0 md:ml-12"
               />
               {/* subtle overlay to match site feel */}
               <div className="absolute inset-0 bg-black/20 rounded-md pointer-events-none" />

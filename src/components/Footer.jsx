@@ -1,102 +1,90 @@
 import React from "react";
-import { FaFacebookF, FaTwitter, FaLinkedinIn, FaInstagram } from "react-icons/fa";
-import fb from "../assets/fb.png"
-import tel from "../assets/tel.png"
-import insta from "../assets/insta.png"
-import fig from "../assets/fig.png"
+import { MapPin, Phone, Mail, Instagram, Linkedin, Facebook } from "lucide-react";
+import logo from '../assets/security_logo.svg'
 
 export default function Footer() {
   return (
-    <footer className="bg-black text-white">
-      {/* Top CTA Section */}
-    <div className="bg-gradient-to-r from-[#186EB4]/15 via-[#2FA2D0]/15 to-[#55F4FC]/15 py-8 px-12 md:px-16 lg:px-32 flex flex-col md:flex-row items-center justify-between gap-36">
-        {/* Left Text */}
-        <div className="md:w-1/2">
-            <h2 className="text-[38px] font-bold pl-10 font-montserrat leading-tight">
-            How to choose <br /> cybersecurity solution
-            </h2>
-        </div>
+    <footer className="bg-[#0C0C0C] pt-16 pb-8 border-t border-white/5">
+      <div className="max-w-7xl mx-auto px-6">
 
-        {/* Right Side */}
-        <div className="md:w-1/2 pl-10 flex flex-col md:items-left">
-            <p className="text-gray-300 font-lato text-[14px] md:text-[26px] mb-6">
-            Having difficulties choosing the right solution for your business?
+        {/* Top Section */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+          {/* Left — Logo + Description */}
+          <div>
+            {/* Logo (dummy) — replace src with your real logo */}
+            <img
+              src={logo}
+              alt="Axinor Logo"
+              className="h-[40px] w-auto md:h-[50px] md:w-[185px] mb-6 object-contain opacity-90"
+            />
+
+            <p className="text-gray-400 text-sm leading-relaxed max-w-sm">
+              At Axinor Security, we combine expert-led training with real-world
+              security solutions to build skilled cyber professionals and
+              strengthen the defenses of organizations across industries.
             </p>
-            <div className="flex gap-4">
-            <button className="bg-[#54F4FC] font-montserrat text-black font-semibold text-[12px] uppercase px-5 py-4 rounded-md hover:bg-[#54F4FC] transition">
-                Book an Appointment
-            </button>
-            <button className="border border-[#54F4FC] font-montserrat text-white text-[12px] uppercase px-5 py-4 rounded-md hover:bg-[#54F4FC] hover:text-black transition">
-                Talk with Us
-            </button>
-            </div>
-        </div>
-    </div>
+          </div>
 
+          {/* Middle — Quick Links */}
+          <div>
+            <h3 className="text-white font-semibold mb-4">Quick links</h3>
+            <ul className="space-y-3 text-gray-400 text-sm">
+              <li><a href="#home" className="hover:text-red-500 transition">Home</a></li>
+              <li><a href="#courses" className="hover:text-red-500 transition">Courses</a></li>
+              <li><a href="#services" className="hover:text-red-500 transition">Services</a></li>
+              <li><a href="#about" className="hover:text-red-500 transition">About Us</a></li>
+            </ul>
+          </div>
 
-      {/* Main Footer Links */}
-      <div className="py-12 px-6 md:px-16 lg:px-24 grid grid-cols-2 sm:grid-cols-4 gap-8 border-t border-gray-800">
-        <div>
-          <h3 className="text-lg font-semibold mb-4">Solutions</h3>
-          <ul className="space-y-2 text-gray-400 text-base">
-            <li>Application Services</li>
-            <li>Security Servers</li>
-            <li>Security Firewalls</li>
-            <li>Cloud Services</li>
-            <li>Integrations</li>
-          </ul>
-        </div>
+          {/* Right — Contact */}
+          <div>
+            <h3 className="text-white font-semibold mb-4">Contact</h3>
 
-        <div>
-          <h3 className="text-lg font-semibold mb-4">Partners</h3>
-          <ul className="space-y-2 text-gray-400 text-base">
-            <li>Amazon</li>
-            <li>Figma</li>
-            <li>Twitter</li>
-            <li>CloudRail-IIOT</li>
-          </ul>
-        </div>
+            <ul className="space-y-4 text-gray-400 text-sm">
+              <li className="flex items-center gap-3">
+                <MapPin size={18} className="text-red-500" />
+                Kozhikode, Kerala
+              </li>
 
-        <div>
-          <h3 className="text-lg font-semibold mb-4">Resources</h3>
-          <ul className="space-y-2 text-gray-400 text-base">
-            <li>Academy</li>
-            <li>Blog</li>
-            <li>Themes</li>
-            <li>Hosting</li>
-            <li>Developers</li>
-            <li>Support</li>
-          </ul>
+              <li className="flex items-center gap-3">
+                <Phone size={18} className="text-red-500" />
+                +91 987543322
+              </li>
+
+              <li className="flex items-center gap-3">
+                <Mail size={18} className="text-red-500" />
+                Axinor@gmail
+              </li>
+            </ul>
+          </div>
         </div>
 
-        <div>
-          <h3 className="text-lg font-semibold mb-4">Company</h3>
-          <ul className="space-y-2 text-gray-400 text-base">
-            <li>About Us</li>
-            <li>Careers</li>
-            <li>FAQs</li>
-            <li>Teams</li>
-            <li>Contact Us</li>
-          </ul>
-        </div>
-      </div>
+        {/* Divider */}
+        <div className="border-t border-white/5 mt-12 pt-6" />
 
-      {/* Bottom Footer */}
-      <div className="flex flex-col sm:flex-row items-center justify-between py-6 px-6 md:px-16 lg:px-20 border-t border-gray-800">
-        <p className="text-gray-500 text-sm">© 2025 All Rights Reserved</p>
-        <div className="flex gap-4 mt-4 sm:mt-0">
-          <a href="#" className="text-gray-400 hover:text-white">
-            <img src={fb} alt="fb" className="w-8 h-8" />
-          </a>
-          <a href="#" className="text-gray-400 hover:text-white">
-            <img src={tel} alt="tel" className="w-8 h-8" />
-          </a>
-          <a href="#" className="text-gray-400 hover:text-white">
-            <img src={insta} alt="insta" className="w-8 h-8" />
-          </a>
-          <a href="#" className="text-gray-400 hover:text-white">
-            <img src={fig} alt="fig" className="w-8 h-8" />
-          </a>
+        {/* Bottom Row */}
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+
+          {/* Social Icons */}
+          <div className="flex items-center gap-6 text-gray-400">
+            <Instagram size={20} className="hover:text-white transition cursor-pointer" />
+            <Linkedin size={20} className="hover:text-white transition cursor-pointer" />
+            <Facebook size={20} className="hover:text-white transition cursor-pointer" />
+          </div>
+
+          {/* Copyright */}
+          <p className="text-gray-500 text-sm text-center">
+            © {new Date().getFullYear()} Axinor Technologies. All rights reserved.
+          </p>
+
+          {/* Terms / Privacy */}
+          <div className="text-gray-500 text-sm flex gap-4">
+            <a href="#" className="hover:text-white transition">Terms & Condition</a>
+            <span>/</span>
+            <a href="#" className="hover:text-white transition">Privacy Policy</a>
+          </div>
+
         </div>
       </div>
     </footer>

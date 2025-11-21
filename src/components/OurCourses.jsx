@@ -1,11 +1,11 @@
 import React from 'react';
-import Background from '../assets/Tunnel.png';
-import CardImg from '../assets/courses_card_img.png';
+import Background from '../assets/Tunnel.webp';
+import CardImg from '../assets/courses_card_img.webp';
 
 // Contact section re-styled to match the provided mock (cards + contact form)
 export default function ContactStyled() {
     return (
-        <section id="contact" className="relative py-20">
+        <section id="contact" className="relative py-20 bg-[#101010]">
             {/* BACKGROUND COLOR (bottom layer) */}
             <div className="absolute inset-0 bg-[#1C1C1C]" />
 
@@ -25,51 +25,53 @@ export default function ContactStyled() {
                     <div className="inline-flex items-center">
                         <div className="h-px bg-white/10 w-24 mr-4" />
 
-                        <div className="text-sm px-4 py-1 rounded-xl border border-white/20 text-white/90">
+                        <div className="text-sm px-1 py-1 text-[12px] rounded-xl w-[95px] h-[26px] border border-white/20 text-white/90 flex items-center justify-center">
                             Our Courses
                         </div>
+
 
                         <div className="h-px bg-white/10 w-24 ml-4" />
                     </div>
                 </div>
 
                 {/* Heading */}
-                <h2 className="text-center text-white font-extrabold text-3xl md:text-5xl lg:text-6xl font-mono leading-tight mb-6">
+                <h2 className="text-center text-white font-extrabold text-3xl md:text-[38px] font-mono leading-tight md:leading-[50px] mb-6">
                     Training Designed for the Next
-                    <br />
+                    <br className="hidden md:block" />
                     <span className="text-[#EB0000]">Generation of Cyber Experts</span>
                 </h2>
 
-                <p className="text-center text-gray-300 max-w-3xl mx-auto mb-12">
+                <p className="text-center text-[18px] text-gray-300 max-w-2xl mx-auto mb-12 leading-[26px]">
                     A complete learning journey built to transform curious learners into confident cybersecurity professionals ready to secure the digital future.
                 </p>
 
                 {/* Cards grid */}
-                <div className="grid grid-cols-1 md:grid-cols-[420px_420px] gap-6 mb-12 justify-center justify-items-center">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[420px_420px] gap-6 mb-12 justify-center justify-items-center">
                     {[0, 1].map((i) => (
                         <div
                             key={i}
                             className="bg-[#242323] backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden shadow-2xl h-[529px] max-w-[420px]"
                         >
-                            <div className="p-6">
+                            <div className="p-3">
                                 {/* image */}
                                 <div className="rounded-md overflow-hidden mb-6 border border-white/10">
-                                    <img src={CardImg} alt="course" className="w-full h-[296px] object-cover" />
+                                    <img src={CardImg} alt="course" className="w-full md:w-[400px] h-auto md:h-[296px] object-cover" />
                                 </div>
 
                                 <div className="flex items-start justify-between gap-4">
-                                    <div className="flex-1">
-                                        <h3 className="text-white font-semibold text-lg">Ethical Hacking & Penetration Testing</h3>
-                                        <p className="text-gray-400 text-sm mt-2">Level: Intermediate–Advanced</p>
+                                    <div className="flex-1 space-y-3">
+                                        <h3 className="text-white text-[20px] w-full md:w-[254px] font-semibold text-lg">Ethical Hacking & Penetration Testing</h3>
+                                        <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5] mt-2 mb-2"></div>
+                                        <p className="text-gray-400 text-[18px] mt-2">Level: Intermediate–Advanced</p>
                                     </div>
 
-                                    <div className="text-gray-400 text-sm text-right">Duration: 5 Months</div>
+                                    <div className="text-gray-400 text-[14px] text-right">Duration: 5 Months</div>
                                 </div>
 
                                 <div className="h-px bg-white/6 my-4" />
 
                                 <div className="flex items-center justify-between">
-                                    <button className="px-4 py-2 rounded-xl border border-white/20 text-white text-sm hover:bg-white/5 transition">
+                                    <button className="px-4 py-2 w-[175px] h-[40px] rounded-xl border border-white/20 justify-center text-white text-[16px] hover:bg-white/5 transition">
                                         Explore Course
                                     </button>
                                 </div>

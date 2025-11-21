@@ -1,9 +1,9 @@
 import React, { useEffect, useRef } from 'react';
-import HeroImage from '../assets/hero_cover1.svg';
+import HeroImage from '../assets/hero_cover.webp';
 
 export default function Hero() {
-  const rows = 14;
-  const cols = 24;
+  const rows = 20;
+  const cols = 30;
   const total = rows * cols;
   const cells = Array.from({ length: total }, (_, i) => i);
   const containerRef = useRef(null);
@@ -54,51 +54,44 @@ export default function Hero() {
 
       {/* Background image (on top of dots) */}
       <div
-        className="absolute inset-0 bg-center bg-no-repeat bg-cover"
+        className="absolute inset-0 bg-center bg-no-repeat bg-cover py-40 md:py-[405px]"
         style={{ zIndex: 10, backgroundImage: `url(${HeroImage})` }}
         aria-hidden="true"
       />
 
       {/* Content container (above everything) */}
-      <div className="relative z-20 max-w-6xl mx-auto px-6">
+      <div className="relative z-20 max-w-6xl mx-auto px-6 py-32 md:pt-[300px] md:pb-[150px]">
         <div className="flex items-center justify-center mb-6">
-          <div className="h-px bg-white/30 w-28 mr-4" />
-          <div className="inline-block px-4 py-1 border border-white/30 rounded-xl text-white/90 text-sm">
+          <div className="h-px bg-white/30 w-24 mr-4" />
+          <div className="inline-flex items-center justify-center px-1 border-[1.8px] border-white/30 text-[12px] rounded-xl text-white/90 w-[111px] h-[26px]">
             Hack For Good
           </div>
-          <div className="h-px bg-white/30 w-28 ml-4" />
+
+          <div className="h-px bg-white/30 w-24 ml-4" />
         </div>
 
-        <h1 className="mx-auto text-white font-extrabold text-3xl md:text-5xl lg:text-6xl leading-tight tracking-tight font-mono">
+        <h1 className="mx-auto text-white font-extrabold text-3xl md:text-[50px] line-height-[40px] md:line-height-[70px] md:text-5xl lg:text-6xl leading-tight tracking-tight font-mono">
           <span className="block">Where Cybersecurity Skills</span>
           <span className="block">
             Meet <span className="text-[#EB0000]">Real World Defense!</span>
           </span>
         </h1>
 
-        <p className="mt-8 text-gray-300 max-w-3xl mx-auto text-lg md:text-xl leading-relaxed">
+        <p className="mt-8 text-white max-w-full md:max-w-[731px] line-height-[30px] mx-auto text-lg md:text-xl leading-relaxed text-[16px] md:text-[18px] font-[400]">
           Cybercrime never sleeps and neither do we. Join a new wave of professionals trained to predict, prevent,
           and outsmart online threats through real-world projects and expert mentorship.
         </p>
 
-        <div className="mt-12 flex items-center justify-center gap-6">
-          <button className="px-8 py-3 rounded-xl border border-white text-white text-lg font-medium hover:bg-white/5 transition">
+        <div className="mt-12 flex flex-col md:flex-row items-center justify-center gap-6">
+          <button className="flex items-center justify-center px-8 py-3 rounded-xl border border-white text-[18px] text-white text-lg font-medium hover:bg-white/5 transition w-full md:w-[179px] h-[45px]">
             Get Started
           </button>
 
-          <button className="px-8 py-3 rounded-xl bg-white text-black text-lg font-medium shadow-md hover:translate-y-[-2px] transition-transform">
+
+          <button className="flex items-center justify-center px-8 py-3 rounded-xl bg-white text-black text-[18px] font-medium shadow-md hover:translate-y-[-2px] transition-transform w-full md:w-[240px] h-[45px]">
             Explore Our Courses
           </button>
         </div>
-      </div>
-
-      {/* Optional right arrow control */}
-      <div className="absolute right-6 top-1/2 -translate-y-1/2 z-20">
-        <button className="w-10 h-10 bg-white/90 rounded-md flex items-center justify-center shadow-md">
-          <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-          </svg>
-        </button>
       </div>
 
       {/* Local styles for dots */}
@@ -107,9 +100,9 @@ export default function Hero() {
           width: 2.8px;
           height: 2.8px;
           border-radius: 9999px;
-          background: rgba(235, 0, 0, 0.18);
-          box-shadow: 0 0 0 0 rgba(235, 0, 0, 0.06);
+          background-color: #EB0000;
           transform: scale(0.95);
+          opacity: 0.15;
 
           /* Define animation but keep it paused until we start it in JS */
           animation-name: pulseRed;
@@ -119,7 +112,7 @@ export default function Hero() {
           animation-delay: 0s !important;   /* Force zero delay */
           animation-fill-mode: both;
           animation-play-state: paused;     /* start paused */
-          will-change: transform, opacity, box-shadow, background-color;
+          will-change: transform, opacity;
           display: block;
         }
 
@@ -131,28 +124,20 @@ export default function Hero() {
 
         @keyframes pulseRed {
           0% {
-            opacity: 0.35;
+            opacity: 0.15;
             transform: scale(0.9);
-            background: rgba(235,0,0,0.14);
-            box-shadow: 0 0 0 0 rgba(235,0,0,0.05);
           }
           45% {
             opacity: 1;
             transform: scale(1.22);
-            background: rgba(235,0,0,1);
-            box-shadow: 0 0 20px 8px rgba(235,0,0,0.22);
           }
           55% {
             opacity: 1;
             transform: scale(1.22);
-            background: rgba(235,0,0,1);
-            box-shadow: 0 0 20px 8px rgba(235,0,0,0.22);
           }
           100% {
-            opacity: 0.35;
+            opacity: 0.15;
             transform: scale(0.95);
-            background: rgba(235,0,0,0.14);
-            box-shadow: 0 0 0 0 rgba(235,0,0,0.05);
           }
         }
 

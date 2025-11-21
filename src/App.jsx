@@ -6,6 +6,9 @@ import OurCourses from './components/OurCourses'
 import OurService from './components/OurService'
 import Membership from './components/Membership'
 import AboutUs from './components/AboutUs'
+import Testimonials from './components/Testimonials'
+import ContactUs from './components/ContactUs'
+import Footer from './components/Footer'
 
 const App = () => {
   return (
@@ -17,6 +20,9 @@ const App = () => {
       <OurService />
       <Membership />
       <AboutUs />
+      <Testimonials />
+      <ContactUs />
+      <Footer />
     </div>
   )
 }

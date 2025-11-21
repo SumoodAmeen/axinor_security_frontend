@@ -1,8 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
-import Vector1 from '../assets/vector1.png';
-import Vector2 from '../assets/vector2.png';
-import Vector3 from '../assets/vector3.png';
-import Vector4 from '../assets/vector4.png';
+import Vector1 from '../assets/vector1.webp';
+import Vector2 from '../assets/vector2.webp';
+import Vector3 from '../assets/vector3.webp';
+import Vector4 from '../assets/vector4.webp';
 
 export default function WhyUs() {
     const [hoveredCard, setHoveredCard] = useState(null);
@@ -24,10 +24,10 @@ export default function WhyUs() {
     }, []);
 
     const cards = [
-        { title: 'Hands-On Training', description: 'Real-world scenarios and practical labs', image: Vector1 },
-        { title: 'Expert Instructors', description: 'Learn from industry professionals', image: Vector2 },
-        { title: 'Cutting Edge Curriculum', description: 'Latest security tools and techniques', image: Vector3 },
-        { title: 'Industry Recognized Certification', description: 'Globally accepted credentials', image: Vector4 }
+        { description: 'Real-World Training Environment', image: Vector1 },
+        { description: 'Globally Recognized Certifications', image: Vector2 },
+        { description: 'Expert Mentorship & Career Guidance', image: Vector3 },
+        { description: 'Industry-Driven Curriculum', image: Vector4 }
     ];
 
     return (
@@ -62,15 +62,18 @@ export default function WhyUs() {
                     <div className="flex justify-center">
                         <div className="inline-flex items-center mb-6">
                             <div className="h-px bg-white/10 w-24 mr-4" />
-                            <div className="text-xs px-3 py-1 rounded-full border border-white/10 text-white/80">Why Us</div>
+                            <div className="text-[12px] px-1 py-1 rounded-full border border-white/10 text-white/80 w-[67px] h-[26px] flex items-center justify-center">
+                                Why Us
+                            </div>
+
                             <div className="h-px bg-white/10 w-24 ml-4" />
                         </div>
                     </div>
 
-                    <h2 className="text-3xl md:text-5xl font-extrabold text-center leading-tight tracking-tight font-mono mb-2">
+                    <h2 className="text-3xl md:text-[38px] font-extrabold text-center leading-tight tracking-tight font-mono mb-2 line-height-[50px]">
                         <span className="block">Building <span className="text-[#EB0000]">Your Career</span> on</span>
                     </h2>
-                    <h2 className="text-3xl md:text-5xl font-extrabold text-center leading-tight tracking-tight font-mono mb-12">
+                    <h2 className="text-3xl md:text-[38px] font-extrabold text-center leading-tight tracking-tight font-mono mb-12 line-height-[50px]">
                         <span className="block">a Foundation of Security</span>
                     </h2>
 
@@ -84,24 +87,23 @@ export default function WhyUs() {
                                 className="relative"
                             >
                                 <div
-                                    className=" border border-red-900/20 p-8 rounded-xl h-64 flex flex-col items-start justify-end text-left shadow-2xl transition-transform duration-500"
+                                    className=" border border-red-900/20 p-4 rounded-xl h-64 flex flex-col items-start justify-end text-left shadow-2xl transition-transform duration-500"
                                     style={{ backgroundColor: '#1C1C1C' }}
                                 >
                                     {/* --- Render the imported image here --- */}
                                     <img
                                         src={card.image}
                                         alt={card.title}
-                                        className="absolute top-4 left-4 w-12 h-12 object-contain opacity-60 pointer-events-none"
+                                        className="absolute top-4 left-4 w-[104px] h-[104px] object-contain opacity-60 pointer-events-none"
                                     />
 
-                                    <h3 className="text-xl font-semibold text-white mb-2">{card.title}</h3>
-                                    <p className="text-gray-400 text-sm">{card.description}</p>
+                                    <p className="text-[#5F5F5F] text-[18px] text-sm line-height-[26px]">{card.description}</p>
 
                                     {/* faint red glow border on hover */}
                                     <div
                                         className="absolute inset-0 rounded-xl pointer-events-none"
                                         style={{
-                                            boxShadow: hoveredCard === index ? '0 8px 30px rgba(235,0,0,0.08), inset 0 0 0 1px rgba(235,0,0,0.06)' : 'none',
+                                            boxShadow: hoveredCard === index ? '0 10px 40px rgba(139, 0, 0, 0.6), inset 0 0 0 2px rgba(139, 0, 0, 0.6)' : 'none',
                                         }}
                                     />
                                 </div>
@@ -117,8 +119,8 @@ export default function WhyUs() {
           width: 2.8px;
           height: 2.8px;
           border-radius: 9999px;
-          background: rgba(235, 0, 0, 0.09);
-          box-shadow: 0 0 0 0 rgba(235,0,0,0.02);
+          background-color: #650101;
+          opacity: 0.28;
           transform: scale(0.95);
           animation-name: syncPulse;
           animation-duration: 1.9s;
@@ -139,26 +141,18 @@ export default function WhyUs() {
           0% {
             opacity: 0.28;
             transform: scale(0.9);
-            background: rgba(235,0,0,0.06);
-            box-shadow: 0 0 0 0 rgba(235,0,0,0.01);
           }
           45% {
             opacity: 1;
             transform: scale(1.18);
-            background: rgba(101, 1, 1, 1);
-            box-shadow: 0 0 18px 6px rgba(235,0,0,0.12);
           }
           55% {
             opacity: 1;
             transform: scale(1.18);
-            background: rgba(101, 1, 1, 1);
-            box-shadow: 0 0 18px 6px rgba(235,0,0,0.12);
           }
           100% {
             opacity: 0.28;
             transform: scale(0.95);
-            background: rgba(235,0,0,0.06);
-            box-shadow: 0 0 0 0 rgba(235,0,0,0.01);
           }
         }
 

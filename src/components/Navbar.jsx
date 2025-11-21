@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import Logo from '../assets/sec_log.png';
+import Logo from '../assets/security_logo.svg';
 
 // Standalone Navbar component (save as src/components/Navbar.jsx)
 export default function Navbar() {
@@ -9,18 +9,18 @@ export default function Navbar() {
 
   const linkClasses = (name) =>
     `transition px-3.5 py-1.5 rounded-xl font-light
-     ${active === name ? "bg-[#383838] text-white px-1 py-2.5 rounded-xl" : "text-white"}`;
+   ${active === name ? "bg-[#383838] text-white" : "text-white/80"}`;
 
   return (
-    <nav className="fixed w-full bg-transparent z-50 py-4">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+    <nav className="fixed top-0 w-full bg-transparent z-50 pt-0 pb-4">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-[70px] flex items-center justify-between">
         {/* Left Logo */}
         <div className="flex items-center gap-2">
-          <img src={Logo} alt="Axinor Logo" className="w-10 h-10" />
+          <img src={Logo} alt="Axinor Logo" className="w-12 h-12 md:w-[210px] md:h-[210px] md:-mt-10" />
         </div>
 
         {/* Center Menu */}
-        <div className="hidden md:flex items-center space-x-2 bg-[#252525] backdrop-blur-md px-2 py-1 rounded-xl border border-white/10 shadow-lg">
+        <div className="hidden md:flex items-center text-[16px] space-x-2 bg-[#252525] backdrop-blur-md px-2 py-1 rounded-xl border border-white/10 shadow-lg w-[483px] h-[48px]">
           <a
             href="#home"
             onClick={() => setActive("home")}
@@ -63,14 +63,18 @@ export default function Navbar() {
         </div>
 
         {/* Right Button */}
-        <button className="group bg-white text-black px-5 py-3 rounded-xl border border-white/20 shadow-lg transition flex items-center justify-center gap-2">
-          Get Started
+        <button className="hidden md:flex group bg-white text-black text-[18px] px-[4px] py-[8px] rounded-xl border border-white/20 shadow-lg 
+        transition items-center justify-between gap-2 w-[179px] h-[40px]">
 
-          <span className="bg-black p-2 rounded-md flex items-center justify-center 
-        transition-transform duration-300 group-hover:rotate-45">
+          <span className="flex-1 text-left px-[13px]">
+            Get Started
+          </span>
+
+          <span className="bg-black rounded-[9px] flex items-center justify-center 
+        transition-transform duration-300 w-[37px] h-[34px]">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              className="w-4 h-4 text-white"
+              className="w-5 h-5 text-white group-hover:rotate-45"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"
@@ -83,9 +87,8 @@ export default function Navbar() {
               />
             </svg>
           </span>
+
         </button>
-
-
 
         {/* Mobile Menu Button */}
         <button
