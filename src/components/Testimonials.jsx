@@ -35,17 +35,15 @@ export default function Testimonials() {
   const prev = () => setIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
 
   return (
-    <section id="testimonials" className="py-24 bg-black relative overflow-hidden">
-      {/* subtle red top glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full md:w-[720px] h-40 bg-gradient-to-b from-red-900/30 to-transparent blur-3xl pointer-events-none" />
+    <section id="testimonials" className="py-24 bg-[#101010] relative overflow-hidden">
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-[35%_65%] gap-12 items-start">
 
           {/* Left: Heading */}
-          <div className="pt-6">
+          <div className="pt-6 lg:-ml-[70px]">
             <div className="mb-6">
-              <div className="flex items-center justify-center px-1 w-[97px] h-[26px] py-1 border border-white/20 rounded-full text-white/80 text-[12px]">
+              <div className="flex items-center justify-center px-1 w-[97px] h-[26px] py-1 border-[2px] border-white/20 rounded-[10px] text-white/80 text-[12px]">
                 Testimonials
               </div>
             </div>
@@ -60,25 +58,30 @@ export default function Testimonials() {
 
           {/* Right: Testimonial content */}
           <div className="pt-6">
-            <div className="flex items-center justify-center gap-6 mb-6">
-              <button onClick={prev} className="w-10 h-10 rounded-md border border-white/20 flex items-center justify-center text-white/90">🡠</button>
-              <div className="text-white/80">{index + 1}/{testimonials.length}</div>
-              <button onClick={next} className="w-10 h-10 rounded-md border border-white/20 flex items-center justify-center text-white/90">🡢</button>
-            </div>
 
             <div className="relative rounded-2xl p-10">
-              <div className="absolute -left-6 -top-6 text-6xl text-white select-none">❝</div>
+
 
               <div className="relative">
-                {/* Avatar on top-left */}
-                <img
-                  src={testimonials[index].avatar}
-                  alt={testimonials[index].name}
-                  className="w-14 h-14 rounded-full object-cover border-2 border-white/10 absolute -top-8 left-0"
-                />
+                {/* Navigation */}
+                <div className="flex items-center gap-6 mb-12">
+                  <button onClick={prev} className="w-[34px] h-[30px] rounded-md border border-white/20 flex items-center justify-center text-white/90 hover:bg-white/10 transition-colors">🡠</button>
+                  <div className="text-white/80">{index + 1}/{testimonials.length}</div>
+                  <button onClick={next} className="w-[34px] h-[30px] rounded-md border border-white/30 flex items-center justify-center text-white/90 hover:bg-white/10 transition-colors">🡢</button>
+                </div>
+
+                {/* Avatar */}
+                <div className="relative w-fit">
+                  <div className="absolute -left-16 -top-2 text-6xl text-white select-none">❝</div>
+                  <img
+                    src={testimonials[index].avatar}
+                    alt={testimonials[index].name}
+                    className="w-14 h-14 rounded-full object-cover border-2 border-white/10 mb-6"
+                  />
+                </div>
 
                 {/* Text content */}
-                <div className="pt-10">
+                <div>
                   <p className="text-white text-[20px] leading-relaxed">
                     {testimonials[index].content}
                   </p>
@@ -92,14 +95,14 @@ export default function Testimonials() {
             </div>
 
           </div>
-        </div>
-      </div>
+        </div >
+      </div >
 
       <style>{`
         @media (min-width: 1024px) {
           section#testimonials h2 { letter-spacing: -0.02em; }
         }
       `}</style>
-    </section>
+    </section >
   );
 }

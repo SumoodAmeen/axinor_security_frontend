@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useState } from 'react';
 import Vector1 from '../assets/vector1.webp';
 import Vector2 from '../assets/vector2.webp';
 import Vector3 from '../assets/vector3.webp';
@@ -6,22 +6,6 @@ import Vector4 from '../assets/vector4.webp';
 
 export default function WhyUs() {
     const [hoveredCard, setHoveredCard] = useState(null);
-
-    // grid density
-    const rows = 12;
-    const cols = 30;
-    const total = rows * cols;
-    const cells = Array.from({ length: total }, (_, i) => i);
-    const dotsRef = useRef(null);
-
-    useEffect(() => {
-        requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-                dotsRef.current?.classList.add('sync-start');
-            });
-        });
-        return () => dotsRef.current?.classList.remove('sync-start');
-    }, []);
 
     const cards = [
         { description: 'Real-World Training Environment', image: Vector1 },
@@ -31,42 +15,28 @@ export default function WhyUs() {
     ];
 
     return (
-        <section id="why-us" className="relative bg-black text-white overflow-hidden py-20">
-            {/* dotted background (behind everything) */}
-            <div
-                ref={dotsRef}
-                className="dots-grid absolute inset-0 pointer-events-none"
-                aria-hidden="true"
-                style={{
-                    display: 'grid',
-                    gridTemplateRows: `repeat(${rows}, 1fr)`,
-                    gridTemplateColumns: `repeat(${cols}, 1fr)`,
-                    zIndex: 0, // numeric z-index so it stays at back
-                }}
-            >
-                {cells.map((idx) => (
-                    <span key={idx} className="dot" />
-                ))}
-            </div>
-
-            {/* subtle overlay to darken behind cards (so dots are faint) */}
+        <section id="why-us" className="relative bg-[#101010] text-white overflow-hidden py-20 pb-32">
+            {/* Gradient overlay for smooth transition */}
             <div
                 className="absolute inset-0 pointer-events-none"
-                aria-hidden="true"
-                style={{ background: 'rgba(0,0,0,0.6)', zIndex: 5 }}
+                style={{
+                    background: 'linear-gradient(to bottom, rgba(16,16,16,0) 0%, rgba(16,16,16,1) 20%, rgba(16,16,16,1) 80%, rgba(16,16,16,0) 100%)',
+                    zIndex: 1
+                }}
             />
+
 
             <div className="relative" style={{ zIndex: 10 }}>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     {/* Header */}
                     <div className="flex justify-center">
                         <div className="inline-flex items-center mb-6">
-                            <div className="h-px bg-white/10 w-24 mr-4" />
-                            <div className="text-[12px] px-1 py-1 rounded-full border border-white/10 text-white/80 w-[67px] h-[26px] flex items-center justify-center">
+                            <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+                            <div className="text-[12px] px-1 py-1 rounded-[10px] border-[2px] border-white/10 text-white/80 w-[67px] h-[26px] flex items-center justify-center">
                                 Why Us
                             </div>
 
-                            <div className="h-px bg-white/10 w-24 ml-4" />
+                            <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                         </div>
                     </div>
 
@@ -78,7 +48,7 @@ export default function WhyUs() {
                     </h2>
 
                     {/* Cards grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[120px] justify-items-center">
                         {cards.map((card, index) => (
                             <div
                                 key={index}
@@ -87,17 +57,17 @@ export default function WhyUs() {
                                 className="relative"
                             >
                                 <div
-                                    className=" border border-red-900/20 p-4 rounded-xl h-64 flex flex-col items-start justify-end text-left shadow-2xl transition-transform duration-500"
+                                    className=" border border-red-900/20 p-4 rounded-xl w-[310px] h-[310px] flex flex-col items-start justify-end text-left shadow-2xl transition-transform duration-500"
                                     style={{ backgroundColor: '#1C1C1C' }}
                                 >
                                     {/* --- Render the imported image here --- */}
                                     <img
                                         src={card.image}
                                         alt={card.title}
-                                        className="absolute top-4 left-4 w-[104px] h-[104px] object-contain opacity-60 pointer-events-none"
+                                        className={`absolute top-4 left-4 w-[104px] h-[104px] object-contain pointer-events-none transition-all duration-300 ${hoveredCard === index ? 'opacity-100 brightness-200' : 'opacity-60'}`}
                                     />
 
-                                    <p className="text-[#5F5F5F] text-[18px] text-sm line-height-[26px]">{card.description}</p>
+                                    <p className={`w-[209px] text-[18px] leading-[26px] font-small transition-colors duration-300 ${hoveredCard === index ? 'text-gray-400' : 'text-[#5F5F5F]'}`}>{card.description}</p>
 
                                     {/* faint red glow border on hover */}
                                     <div
@@ -112,54 +82,6 @@ export default function WhyUs() {
                     </div>
                 </div>
             </div>
-
-            {/* styles */}
-            <style>{`
-        .dot {
-          width: 2.8px;
-          height: 2.8px;
-          border-radius: 9999px;
-          background-color: #650101;
-          opacity: 0.28;
-          transform: scale(0.95);
-          animation-name: syncPulse;
-          animation-duration: 1.9s;
-          animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-          animation-iteration-count: infinite;
-          animation-delay: 0s !important;
-          animation-fill-mode: both;
-          animation-play-state: paused;
-          display: block;
-        }
-
-        .sync-start .dot {
-          animation-play-state: running !important;
-          animation-delay: 0s !important;
-        }
-
-        @keyframes syncPulse {
-          0% {
-            opacity: 0.28;
-            transform: scale(0.9);
-          }
-          45% {
-            opacity: 1;
-            transform: scale(1.18);
-          }
-          55% {
-            opacity: 1;
-            transform: scale(1.18);
-          }
-          100% {
-            opacity: 0.28;
-            transform: scale(0.95);
-          }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-          .dot { animation: none !important; opacity: 0.6; transform: none; box-shadow: none; }
-        }
-      `}</style>
         </section>
     );
 }

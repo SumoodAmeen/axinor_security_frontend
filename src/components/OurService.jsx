@@ -53,14 +53,14 @@ export default function OurServices() {
         <div className="flex justify-center mb-6">
           <div className="inline-flex items-center">
 
-            <div className="h-px bg-white/10 w-24 mr-4" />
+            <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
-            <div className="px-1 py-1 text-[12px] rounded-full border w-[97px] h-[26px] border-white/20 text-white/80 flex items-center justify-center">
+            <div className="px-1 py-1 text-[12px] rounded-[10px] border-[2px] w-[97px] h-[26px] border-white/20 text-white/80 flex items-center justify-center">
               Our Services
             </div>
 
 
-            <div className="h-px bg-white/10 w-24 ml-4" />
+            <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
 
           </div>
         </div>
@@ -81,7 +81,7 @@ export default function OurServices() {
 
         <div className="grid grid-cols-1 lg:grid-cols-[60%_40%] gap-10 items-start">
           {/* Left List */}
-          <div className="space-y-4 w-[100%]">
+          <div className="space-y-4 w-[100%] -ml-16">
             {services.map((s, idx) => (
               <div key={s.id}>
                 <button
@@ -97,7 +97,7 @@ export default function OurServices() {
                       </div>
                     )}
                   </div>
-                  <div className="text-white text-2xl ml-4">{activeService === idx ? '−' : '+'}</div>
+                  <div className="text-white/80 text-[28px] ml-4">{activeService === idx ? '−' : '+'}</div>
                 </button>
                 <div className="h-px bg-[#8F8686] h-[1px] w-[97%] my-2" />
               </div>
@@ -110,10 +110,8 @@ export default function OurServices() {
               <img
                 src={currentImg}
                 alt="service"
-                className="w-full max-w-xs lg:w-[380px] h-auto max-h-[500px] md:h-[764px] object-contain -mt-14 ml-0 md:ml-12"
+                className="w-full max-w-md lg:w-[480px] h-auto max-h-[600px] md:h-[900px] object-contain ml-0 md:ml-12"
               />
-              {/* subtle overlay to match site feel */}
-              <div className="absolute inset-0 bg-black/20 rounded-md pointer-events-none" />
             </div>
           </div>
         </div>

@@ -2,47 +2,39 @@ import React from 'react';
 
 /**
  * Contact section styled to match the reference:
- * - background image (user-uploaded) used as subtle texture
  * - gradient overlay from black -> deep red
- * - centered pill, big heading, small description and centered CTA
+ * - centered pill with gradient lines, big heading, small description and centered CTA
  * - rounded bottom corners
- *
- * NOTE: The background image uses the local path you uploaded:
- * '/mnt/data/Screenshot 2025-11-19 100912.png'
- * Your build/deploy process should serve that path (or replace with proper public URL).
  */
 
 export default function Contact() {
     return (
         <section
             id="contact"
-            className="relative overflow-hidden rounded-b-3xl"
+            className="relative overflow-hidden rounded-b-3xl z-10"
             aria-label="Contact"
         >
-
-
             {/* gradient overlay (red glow from bottom) */}
             <div
                 className="absolute inset-0"
                 style={{
-                    background: 'linear-gradient(180deg, #000000 0%, #7f0000 100%)',
+                    background: 'linear-gradient(180deg, #101010 0%, #7f0000 100%)',
                     zIndex: 1,
                 }}
             />
 
             {/* content */}
             <div className="relative z-10 max-w-4xl mx-auto px-6 py-20 text-center">
-                {/* pill */}
+                {/* pill with gradient lines */}
                 <div className="flex justify-center mb-6">
                     <div className="inline-flex items-center">
-                        <div className="h-px bg-white/10 w-24 mr-4" />
+                        <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
-                        <div className="text-[12px] px-4 py-1 w-[69px] h-[26px] rounded-full border border-white/10 text-white/80 flex items-center justify-center">
+                        <div className="text-[12px] px-1 py-1 w-[69px] h-[26px] rounded-[10px] border-[2px] border-white/20 text-white/80 flex items-center justify-center">
                             Contact
                         </div>
 
-
-                        <div className="h-px bg-white/10 w-24 ml-4" />
+                        <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                     </div>
                 </div>
 

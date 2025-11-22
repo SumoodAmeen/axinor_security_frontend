@@ -7,17 +7,22 @@ export default function Membership() {
             {/* optional hidden reference image (useful during dev) */}
             <img src={cardBgImage} alt="reference" className="sr-only" />
 
-            {/* radial glow behind cards */}
-            <div className="absolute inset-0 pointer-events-none flex items-center justify-center">
+            {/* Red Background Glow - matching AboutUs section */}
+            <div className="absolute inset-0 pointer-events-none overflow-hidden">
                 <div
+                    className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full md:w-[1200px] h-[700px] opacity-40 blur-[90px]"
                     style={{
-                        width: '100%',
-                        maxWidth: 820,
-                        height: 600,
-                        background: 'radial-gradient(circle at 50% 60%, rgba(255, 0, 0, 0.2), rgba(0,0,0,0) 45%)',
-                        filter: 'blur(40px)',
-                        transform: 'translateY(20px)',
-                        zIndex: 0,
+                        background: "radial-gradient(circle, rgba(255,0,0,0.45), transparent 70%)",
+                    }}
+                />
+
+                {/* Optional subtle grid lines */}
+                <div
+                    className="absolute inset-0 opacity-[0.15]"
+                    style={{
+                        backgroundImage:
+                            "linear-gradient(rgba(255,0,0,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(255,0,0,0.15) 1px, transparent 1px)",
+                        backgroundSize: "60px 60px",
                     }}
                 />
             </div>
@@ -25,13 +30,13 @@ export default function Membership() {
             <div className="relative z-10 max-w-6xl mx-auto px-6">
                 <div className="flex justify-center mb-6">
                     <div className="inline-flex items-center">
-                        <div className="h-px bg-white/10 w-24 mr-4" />
+                        <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
-                        <div className="text-[12px] px-4 py-1 rounded-xl w-[98px] h-[26px] border border-white/10 text-white/80">
+                        <div className="text-[12px] px-1 py-1 rounded-[10px] border-[2px] w-[98px] h-[26px] border-white/20 text-white/80 flex items-center justify-center">
                             Membership
                         </div>
 
-                        <div className="h-px bg-white/10 w-24 ml-4" />
+                        <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                     </div>
                 </div>
 
@@ -54,7 +59,6 @@ export default function Membership() {
                         style={{
                             width: '100%',
                             maxWidth: 950,
-                            maxWidth: '120%',
                             zIndex: 0,
                             transform: 'translate(-50%, -50%) rotate(-6deg) scale(1.02)'
                         }}
@@ -105,7 +109,8 @@ export default function Membership() {
 
                             {/* Content */}
                             {/* Content Wrapper — spacing ONLY for content */}
-                            <div className="flex flex-col space-y-10 relative z-10">
+                            <div className="flex flex-col gap-10 relative z-10 px-4 py-6">
+
 
                                 {/* Title */}
                                 <div className="text-[#F5F5F5] py-4 text-[20px]">

@@ -17,20 +17,29 @@ export default function ContactStyled() {
             />
 
             {/* dark overlay for contrast (optional, make semitransparent) */}
-            <div className="absolute inset-0 bg-black/30" />
+            <div className="absolute inset-0 bg-black/15" />
+
+            {/* Gradient overlay for smooth transition at top and bottom */}
+            <div
+                className="absolute inset-0 pointer-events-none"
+                style={{
+                    background: 'linear-gradient(to bottom, #101010 0%, transparent 10%, transparent 90%, #101010 100%)',
+                    zIndex: 5
+                }}
+            />
 
             <div className="relative z-10 max-w-7xl mx-auto px-6">
                 {/* small pill */}
                 <div className="flex justify-center mb-8">
                     <div className="inline-flex items-center">
-                        <div className="h-px bg-white/10 w-24 mr-4" />
+                        <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
-                        <div className="text-sm px-1 py-1 text-[12px] rounded-xl w-[95px] h-[26px] border border-white/20 text-white/90 flex items-center justify-center">
+                        <div className="text-[12px] px-1 py-1 rounded-[10px] w-[95px] h-[26px] border-[2px] border-white/20 text-white/90 flex items-center justify-center">
                             Our Courses
                         </div>
 
 
-                        <div className="h-px bg-white/10 w-24 ml-4" />
+                        <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                     </div>
                 </div>
 

@@ -27,10 +27,10 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center text-center pt-16 overflow-hidden"
+      className="relative min-h-[100vh] flex items-center justify-center text-center pt-16 overflow-hidden"
     >
       {/* Black background behind the dots */}
-      <div className="absolute inset-0" style={{ zIndex: 0, background: 'black' }} aria-hidden="true" />
+      <div className="absolute inset-0" style={{ zIndex: 0, background: '#101010' }} aria-hidden="true" />
 
       {/* Dots grid (full-width) placed above black background but under the image */}
       <div
@@ -43,7 +43,8 @@ export default function Hero() {
           gridTemplateColumns: `repeat(${cols}, 1fr)`,
           width: '100%',
           height: '100%',
-          placeItems: 'center'
+          placeItems: 'center',
+          clipPath: 'inset(0 0 20% 0)'
         }}
       >
         {/* NO inline animationDelay and no delay variable */}
@@ -54,7 +55,7 @@ export default function Hero() {
 
       {/* Background image (on top of dots) */}
       <div
-        className="absolute inset-0 bg-center bg-no-repeat bg-cover py-40 md:py-[405px]"
+        className="absolute inset-0 bg-bottom bg-no-repeat bg-cover py-40 md:py-[405px]"
         style={{ zIndex: 10, backgroundImage: `url(${HeroImage})` }}
         aria-hidden="true"
       />
@@ -62,12 +63,12 @@ export default function Hero() {
       {/* Content container (above everything) */}
       <div className="relative z-20 max-w-6xl mx-auto px-6 py-32 md:pt-[300px] md:pb-[150px]">
         <div className="flex items-center justify-center mb-6">
-          <div className="h-px bg-white/30 w-24 mr-4" />
-          <div className="inline-flex items-center justify-center px-1 border-[1.8px] border-white/30 text-[12px] rounded-xl text-white/90 w-[111px] h-[26px]">
+          <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+          <div className="inline-flex items-center justify-center px-1 border-[2px] border-white/30 text-[12px] rounded-[10px] text-white/90 w-[111px] h-[26px]">
             Hack For Good
           </div>
 
-          <div className="h-px bg-white/30 w-24 ml-4" />
+          <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
         </div>
 
         <h1 className="mx-auto text-white font-extrabold text-3xl md:text-[50px] line-height-[40px] md:line-height-[70px] md:text-5xl lg:text-6xl leading-tight tracking-tight font-mono">
