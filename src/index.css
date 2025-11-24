@@ -16,7 +16,12 @@
         letter-spacing: 2px;
     }
 
-    h2,
+    h2 {
+        font-family: 'NK57 Monospace', monospace !important;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+
     h5,
     h6 {
         font-family: 'Space Mono', monospace !important;
