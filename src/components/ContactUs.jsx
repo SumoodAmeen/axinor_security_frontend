@@ -39,14 +39,14 @@ export default function Contact() {
                 </div>
 
                 {/* heading */}
-                <h2 className="text-3xl md:text-[38px] font-mono font-extrabold leading-tight text-white mb-6">
+                <h2 className="text-3xl md:text-[38px] font-heading leading-tight text-white mb-6">
                     <span>Get in Touch</span>
                     {' '}
                     <span className="text-[#EB0000]">With Us</span>
                 </h2>
 
                 {/* short description */}
-                <p className="max-w-md mx-auto text-gray-300 text-[16px] mb-8">
+                <p className="max-w-md mx-auto font-light text-gray-300 text-[16px] mb-8">
                     Have questions about a course or need help securing your organization? Reach out, our team will guide
                     you.
                 </p>
@@ -60,18 +60,20 @@ export default function Contact() {
                         <span className="font-medium px-3">Get Started</span>
 
                         {/* arrow inside circle */}
-                        <span className="w-[37px] h-[34px] rounded-xl border border-black/10 bg-black flex items-center justify-center transition-transform duration-300">
+                        <span className="w-[37px] h-[34px] rounded-xl border border-black/10 bg-black flex items-center justify-center">
                             <svg
-                                className="w-4 h-4 transform transition-transform duration-300 group-hover:rotate-45 text-white"
-                                viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg"
+                                className="w-4 h-4 text-white transition-transform duration-300 group-hover:rotate-45"
                                 fill="none"
+                                viewBox="0 0 24 24"
                                 stroke="currentColor"
                                 strokeWidth="2"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
                             >
-                                <path d="M5 12h14" />
-                                <path d="M12 5l7 7-7 7" />
+                                <path
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                    d="M7 17L17 7M7 7h10v10"
+                                />
                             </svg>
                         </span>
                     </button>

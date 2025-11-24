@@ -8,19 +8,19 @@ export default function Navbar() {
   const [active, setActive] = useState("home");
 
   const linkClasses = (name) =>
-    `transition px-3.5 py-1.5 rounded-xl font-light
+    `transition px-2 py-1 rounded-xl font-light
    ${active === name ? "bg-[#383838] text-white" : "text-white/80"}`;
 
   return (
-    <nav className="fixed top-0 w-full bg-transparent z-50 pt-0 pb-4">
+    <nav className="fixed top-0 w-full bg-transparent z-50 pt-6 pb-4">
       <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-[70px] flex items-center justify-between">
         {/* Left Logo */}
         <div className="flex items-center gap-2">
-          <img src={Logo} alt="Axinor Logo" className="w-12 h-12 md:w-[210px] md:h-[210px] md:-mt-10" />
+          <img src={Logo} alt="Axinor Logo" className="h-10 w-auto md:h-12" />
         </div>
 
         {/* Center Menu */}
-        <div className="hidden md:flex items-center text-[16px] space-x-2 bg-[#252525] backdrop-blur-md px-2 py-1 rounded-xl border border-white/10 shadow-lg w-[483px] h-[48px]">
+        <div className="hidden md:flex items-center text-[16px] space-x-2 bg-[#252525] backdrop-blur-md px-2 py-1 rounded-xl border border-white/10 shadow-lg w-[448px] h-[48px]">
           <a
             href="#home"
             onClick={() => setActive("home")}
@@ -63,18 +63,18 @@ export default function Navbar() {
         </div>
 
         {/* Right Button */}
-        <button className="hidden md:flex group bg-white text-black text-[18px] px-[4px] py-[8px] rounded-xl border border-white/20 shadow-lg 
-        transition items-center justify-between gap-2 w-[179px] h-[40px]">
+        <button className="hidden md:flex group bg-white text-black text-[16px] font-medium px-1 py-1 rounded-xl shadow-lg 
+        transition items-center justify-between gap-3 w-auto min-w-[160px] h-[44px]">
 
-          <span className="flex-1 text-left px-[13px]">
+          <span className="flex-1 text-left pl-4">
             Get Started
           </span>
 
-          <span className="bg-black rounded-[9px] flex items-center justify-center 
-        transition-transform duration-300 w-[37px] h-[34px]">
+          <span className="bg-black rounded-lg flex items-center justify-center 
+        transition-transform duration-300 w-[36px] h-[36px]">
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              className="w-5 h-5 text-white group-hover:rotate-45"
+              className="w-4 h-4 text-white transition-transform duration-300 group-hover:rotate-45"
               fill="none"
               viewBox="0 0 24 24"
               stroke="currentColor"

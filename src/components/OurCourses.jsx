@@ -5,7 +5,7 @@ import CardImg from '../assets/courses_card_img.webp';
 // Contact section re-styled to match the provided mock (cards + contact form)
 export default function ContactStyled() {
     return (
-        <section id="contact" className="relative py-20 bg-[#101010]">
+        <section id="courses" className="relative py-20 bg-[#101010]">
             {/* BACKGROUND COLOR (bottom layer) */}
             <div className="absolute inset-0 bg-[#1C1C1C]" />
 
@@ -44,13 +44,13 @@ export default function ContactStyled() {
                 </div>
 
                 {/* Heading */}
-                <h2 className="text-center text-white font-extrabold text-3xl md:text-[38px] font-mono leading-tight md:leading-[50px] mb-6">
+                <h2 className="text-center text-white text-3xl md:text-[40px] font-heading leading-tight md:leading-[50px] mb-6">
                     Training Designed for the Next
                     <br className="hidden md:block" />
                     <span className="text-[#EB0000]">Generation of Cyber Experts</span>
                 </h2>
 
-                <p className="text-center text-[18px] text-gray-300 max-w-2xl mx-auto mb-12 leading-[26px]">
+                <p className="text-center text-[18px] font-light text-gray-300 max-w-2xl mx-auto mb-12 leading-[26px]">
                     A complete learning journey built to transform curious learners into confident cybersecurity professionals ready to secure the digital future.
                 </p>
 
@@ -69,7 +69,7 @@ export default function ContactStyled() {
 
                                 <div className="flex items-start justify-between gap-4">
                                     <div className="flex-1 space-y-3">
-                                        <h3 className="text-white text-[20px] w-full md:w-[254px] font-semibold text-lg">Ethical Hacking & Penetration Testing</h3>
+                                        <h4 className="text-white w-full text-[20px] md:w-[254px]">Ethical Hacking & Penetration Testing</h4>
                                         <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5] mt-2 mb-2"></div>
                                         <p className="text-gray-400 text-[18px] mt-2">Level: Intermediate–Advanced</p>
                                     </div>

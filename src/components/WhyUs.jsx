@@ -25,6 +25,15 @@ export default function WhyUs() {
                 }}
             />
 
+            {/* Top gradient to blend with Hero */}
+            <div
+                className="absolute top-0 left-0 w-full h-32 pointer-events-none"
+                style={{
+                    zIndex: 2,
+                    background: 'linear-gradient(to bottom, #101010, transparent)'
+                }}
+            />
+
 
             <div className="relative" style={{ zIndex: 10 }}>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -40,12 +49,12 @@ export default function WhyUs() {
                         </div>
                     </div>
 
-                    <h2 className="text-3xl md:text-[38px] font-extrabold text-center leading-tight tracking-tight font-mono mb-2 line-height-[50px]">
+                    <h3 className="text-3xl md:text-[38px] text-center leading-tight tracking-tighter font-heading mb-2 line-height-[50px]">
                         <span className="block">Building <span className="text-[#EB0000]">Your Career</span> on</span>
-                    </h2>
-                    <h2 className="text-3xl md:text-[38px] font-extrabold text-center leading-tight tracking-tight font-mono mb-12 line-height-[50px]">
+                    </h3>
+                    <h3 className="text-3xl md:text-[38px] text-center leading-tight tracking-tighter font-heading mb-12 line-height-[50px]">
                         <span className="block">a Foundation of Security</span>
-                    </h2>
+                    </h3>
 
                     {/* Cards grid */}
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[120px] justify-items-center">
@@ -67,7 +76,7 @@ export default function WhyUs() {
                                         className={`absolute top-4 left-4 w-[104px] h-[104px] object-contain pointer-events-none transition-all duration-300 ${hoveredCard === index ? 'opacity-100 brightness-200' : 'opacity-60'}`}
                                     />
 
-                                    <p className={`w-[209px] text-[18px] leading-[26px] font-small transition-colors duration-300 ${hoveredCard === index ? 'text-gray-400' : 'text-[#5F5F5F]'}`}>{card.description}</p>
+                                    <p className={`w-[209px] text-[18px] leading-[26px] font-small transition-colors duration-300 ${hoveredCard === index ? 'text-[#F5F5F5]' : 'text-[#5F5F5F]'}`}>{card.description}</p>
 
                                     {/* faint red glow border on hover */}
                                     <div

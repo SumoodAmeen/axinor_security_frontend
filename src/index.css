@@ -1,6 +1,28 @@
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-
-
 @tailwind base;
 @tailwind components;
+
+@layer base {
+
+    body,
+    p,
+    h4 {
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    h1,
+    h3 {
+        font-family: 'NK57 Monospace', monospace !important;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+
+    h2,
+    h5,
+    h6 {
+        font-family: 'Space Mono', monospace !important;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+}
+
 @tailwind utilities;

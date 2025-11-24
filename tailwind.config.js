@@ -8,6 +8,7 @@ const config = {
       fontFamily: {
         montserrat: ['Montserrat', 'sans-serif'],
         lato: ['Lato', 'sans-serif'],
+        heading: ["'Space Mono'", 'monospace'],
       },
     },
   },

@@ -40,11 +40,11 @@ export default function Membership() {
                     </div>
                 </div>
 
-                <h2 className="text-center text-white font-extrabold text-3xl md:text-[38px] font-mono leading-tight mb-4">
+                <h2 className="text-center text-white text-3xl md:text-[38px] font-heading leading-tight mb-4">
                     Unlock Exclusive <span className="text-[#EB0000]">Cybersecurity</span> Benefits
                 </h2>
 
-                <p className="text-center text-[18px] text-gray-400 max-w-2xl mx-auto mb-12">
+                <p className="text-center text-[18px] font-light text-gray-300 max-w-2xl mx-auto mb-12">
                     Gain access to exclusive resources, community updates, real-time alerts, and member-only cybersecurity insights.
                 </p>
 
@@ -55,17 +55,17 @@ export default function Membership() {
                     <img
                         src={cardBgImage}
                         alt="stacked-cards-bg"
-                        className="pointer-events-none absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-40 blur-sm"
+                        className="pointer-events-none absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-100 blur-sm"
                         style={{
                             width: '100%',
-                            maxWidth: 950,
+                            maxWidth: 900,
                             zIndex: 0,
-                            transform: 'translate(-50%, -50%) rotate(-6deg) scale(1.02)'
+                            transform: 'translate(-50%, -50%) scale(1.02)'
                         }}
                     />
 
                     {/* OUTER FRAME: creates the thin black border/padding seen in the design */}
-                    <div className="p-[14px] bg-[#0a0a0a] rounded-2xl w-full max-w-[450px] h-auto min-h-[564px]" style={{ zIndex: 10 }}>
+                    <div className="p-[8px] bg-black rounded-2xl w-full max-w-[450px] h-auto min-h-[544px]" style={{ zIndex: 10 }}>
 
                         {/* INNER CARD: gradient panel that sits inside the padded frame */}
                         <div
@@ -82,7 +82,7 @@ export default function Membership() {
                                 alt="card-bg"
                                 className="absolute inset-0 w-full h-full object-cover -z-20 opacity-6"
                                 style={{
-                                    filter: 'blur(2px) brightness(0.7)',
+                                    filter: 'blur(30px) brightness(0.7)',
                                 }}
                             />
 
@@ -90,7 +90,7 @@ export default function Membership() {
                             <div
                                 className="absolute inset-0 -z-10"
                                 style={{
-                                    background: 'linear-gradient(135deg, rgba(235, 11, 11, 0.91) 0%, rgba(0,0,0,0.85) 45%)',
+                                    background: 'linear-gradient(135deg, rgba(255, 0, 0, 0.91) 0%, rgba(0,0,0,0.85) 45%)',
                                 }}
                             />
 
@@ -109,7 +109,7 @@ export default function Membership() {
 
                             {/* Content */}
                             {/* Content Wrapper — spacing ONLY for content */}
-                            <div className="flex flex-col gap-10 relative z-10 px-4 py-6">
+                            <div className="flex flex-col gap-10 relative z-10 px-3 py-4">
 
 
                                 {/* Title */}
@@ -120,7 +120,7 @@ export default function Membership() {
                                 {/* Price */}
                                 <div className="flex items-baseline justify-between">
                                     <div className="flex items-baseline gap-2">
-                                        <div className="text-[64px] font-bold text-white leading-none">₹ 350</div>
+                                        <div className="text-[64px] text-white/90 font-semibold leading-none">₹ 350</div>
                                         <div className="text-sm text-white/70">/ month</div>
                                     </div>
                                 </div>
@@ -150,11 +150,22 @@ export default function Membership() {
 
                                 {/* Button */}
                                 <div>
-                                    <button className="flex items-center justify-between bg-white text-black px-4 py-1 rounded-xl w-[179px] h-[40px] text-[18px] hover:bg-gray-100 transition">
-                                        <span>Get Started</span>
-                                        <span className="w-8 h-8 flex items-center justify-center rounded-xl border border-black/10 bg-black">
-                                            <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                                                <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14M12 5l7 7-7 7" />
+                                    <button className="group flex items-center justify-between bg-white text-black px-1 py-[3px] rounded-[9px] w-[179px] h-[40px] text-[18px] hover:bg-gray-100 transition">
+                                        <span className="px-2">Get Started</span>
+                                        <span className="w-8 h-8 flex items-center justify-center rounded-[9px] border border-black/10 bg-black">
+                                            <svg
+                                                xmlns="http://www.w3.org/2000/svg"
+                                                className="w-4 h-4 text-white transition-transform duration-300 group-hover:rotate-45"
+                                                fill="none"
+                                                viewBox="0 0 24 24"
+                                                stroke="currentColor"
+                                                strokeWidth="2"
+                                            >
+                                                <path
+                                                    strokeLinecap="round"
+                                                    strokeLinejoin="round"
+                                                    d="M7 17L17 7M7 7h10v10"
+                                                />
                                             </svg>
                                         </span>
                                     </button>

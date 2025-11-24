@@ -67,14 +67,14 @@ export default function OurServices() {
 
 
         {/* Heading */}
-        <h2 className="text-center text-white font-extrabold text-3xl md:text-[38px] font-mono leading-tight mb-4">
+        <h2 className="text-center text-white text-3xl md:text-[38px] font-heading leading-tight mb-4">
           Comprehensive <span className="text-[#EB0000]">Cybersecurity Solutions</span>
         </h2>
-        <h2 className="text-center text-white font-extrabold text-3xl md:text-[38px] font-mono leading-tight mb-10">
+        <h2 className="text-center text-white text-3xl md:text-[38px] font-heading leading-tight mb-10">
           <span className="text-[#EB0000]">for Individuals</span> and Businesses
         </h2>
 
-        <p className="text-center text-[18px] text-gray-400 max-w-[740px] mx-auto mb-16">
+        <p className="text-center text-[18px] font-light text-gray-300 max-w-[740px] mx-auto mb-16">
           In today's connected world, security is more than a need it's a responsibility. Our services are
           designed to strengthen individuals and organizations against evolving cyber threats.
         </p>
@@ -90,7 +90,7 @@ export default function OurServices() {
                   aria-expanded={activeService === idx}
                 >
                   <div>
-                    <div className="text-white text-[25px] font-[500]">{s.id}. {s.title}</div>
+                    <div className="text-white text-[25px] font-[400]">{s.id}. {s.title}</div>
                     {activeService === idx && (
                       <div className="text-gray-400 text-sm mt-2">
                         {s.desc}

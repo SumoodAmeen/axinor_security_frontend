@@ -49,7 +49,7 @@ export default function Testimonials() {
             </div>
 
 
-            <h2 className="font-mono text-3xl md:text-[38px] font-extrabold text-white leading-tight">
+            <h2 className="font-heading text-3xl md:text-[38px] text-white leading-tight">
               <span className="block"><span className="text-[#EB0000]">Success</span> That</span>
               <span className="block">Speaks for</span>
               <span className="block">Itself.</span>

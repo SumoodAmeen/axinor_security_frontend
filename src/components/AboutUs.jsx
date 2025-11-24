@@ -149,10 +149,10 @@ build a thriving career in cybersecurity.`;
             </div>
 
             {/* Heading */}
-            <h2 className="text-white font-extrabold text-4xl md:text-[38px] font-mono leading-tight mb-4">
+            <h2 className="text-white text-4xl md:text-[38px] font-heading leading-tight mb-4">
                 Empowering the <span className="text-[#EB0000]">Next Generation</span>
             </h2>
-            <h2 className="text-white font-extrabold text-4xl md:text-[38px] font-mono leading-tight mb-10">
+            <h2 className="text-white text-4xl md:text-[38px] font-heading leading-tight mb-10">
                 of Cyber Defenders
             </h2>
 
@@ -163,7 +163,7 @@ build a thriving career in cybersecurity.`;
             <div className="relative z-10 max-w-5xl mx-auto px-6 w-full md:w-[1080px] h-auto md:h-[179px]">
                 <div className="bg-[#F5F5F5]/10 rounded-xl p-6 flex flex-col md:flex-row items-center justify-between text-center backdrop-blur-sm gap-8 md:gap-0">
                     <div className="flex-1">
-                        <div className="text-[65px] font-bold text-white">7+</div>
+                        <div className="text-[65px] text-white font-[600]">7+</div>
                         <div className="text-[16px] text-gray-300 mt-2">Experience In Cyber Security</div>
                     </div>
 
@@ -171,14 +171,14 @@ build a thriving career in cybersecurity.`;
                     <div className="w-full h-px md:w-px md:h-28 bg-white mx-4 hidden md:block" />
 
                     <div className="flex-1">
-                        <div className="text-[65px] font-bold text-white">7+</div>
+                        <div className="text-[65px] text-white font-[600]">7+</div>
                         <div className="text-[16px] text-gray-300 mt-2">Expert Instructors</div>
                     </div>
 
                     <div className="w-full h-px md:w-px md:h-28 bg-white mx-4 hidden md:block" />
 
                     <div className="flex-1">
-                        <div className="text-[65px] font-bold text-white">7+</div>
+                        <div className="text-[65px] text-white font-[600]">7+</div>
                         <div className="text-[16px] text-gray-300 mt-2">Courses Offered</div>
                     </div>
                 </div>

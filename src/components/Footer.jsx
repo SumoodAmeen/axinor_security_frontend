@@ -1,6 +1,9 @@
 import React from "react";
 import { MapPin, Phone, Mail, Instagram, Linkedin, Facebook } from "lucide-react";
-import logo from '../assets/security_logo.svg'
+import logo from '../assets/security_logo.svg';
+import InstagramIcon from '../assets/instagram.svg';
+import LinkedinIcon from '../assets/linkedin.svg';
+import FacebookIcon from '../assets/facebook.svg';
 
 export default function Footer() {
   return (
@@ -32,7 +35,7 @@ export default function Footer() {
 
             {/* Quick Links */}
             <div>
-              <h3 className="text-white font-semibold mb-4">Quick links</h3>
+              <h3 className="text-white mb-4">Quick links</h3>
               <ul className="space-y-3 text-gray-400 text-sm">
                 <li><a href="#home" className="hover:text-red-500 transition">Home</a></li>
                 <li><a href="#courses" className="hover:text-red-500 transition">Courses</a></li>
@@ -43,7 +46,7 @@ export default function Footer() {
 
             {/* Contact */}
             <div>
-              <h3 className="text-white font-semibold mb-4">Contact</h3>
+              <h3 className="text-white mb-4">Contact</h3>
 
               <ul className="space-y-4 text-gray-400 text-sm">
                 <li className="flex items-center gap-3"><MapPin size={18} className="text-red-500" /> Kozhikode, Kerala</li>
@@ -65,9 +68,15 @@ export default function Footer() {
 
           {/* Social Icons */}
           <div className="flex items-center gap-6 text-gray-400">
-            <Instagram size={20} className="hover:text-white transition cursor-pointer" />
-            <Linkedin size={20} className="hover:text-white transition cursor-pointer" />
-            <Facebook size={20} className="hover:text-white transition cursor-pointer" />
+            <a href="#" className="hover:opacity-80 transition">
+              <img src={InstagramIcon} alt="Instagram" className="w-6 h-6" />
+            </a>
+            <a href="#" className="hover:opacity-80 transition">
+              <img src={LinkedinIcon} alt="LinkedIn" className="w-6 h-6" />
+            </a>
+            <a href="#" className="hover:opacity-80 transition">
+              <img src={FacebookIcon} alt="Facebook" className="w-6 h-6" />
+            </a>
           </div>
 
           {/* Copyright */}

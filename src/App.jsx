@@ -9,10 +9,12 @@ import AboutUs from './components/AboutUs'
 import Testimonials from './components/Testimonials'
 import ContactUs from './components/ContactUs'
 import Footer from './components/Footer'
+import FloatingSocialButton from './components/FloatingSocialButton'
 
 const App = () => {
   return (
     <div>
+      <FloatingSocialButton />
       <Navbar />
       <Hero />
       <WhyUs />
