@@ -15,7 +15,7 @@ export default function WhyUs() {
     ];
 
     return (
-        <section id="why-us" className="relative bg-[#101010] text-white overflow-hidden py-20 pb-32">
+        <section id="why-us" className="relative bg-[#101010] text-white overflow-hidden py-16 md:py-20 pb-20 md:pb-32 border-none">
             {/* Gradient overlay for smooth transition */}
             <div
                 className="absolute inset-0 pointer-events-none"
@@ -40,24 +40,24 @@ export default function WhyUs() {
                     {/* Header */}
                     <div className="flex justify-center">
                         <div className="inline-flex items-center mb-6">
-                            <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+                            <div className="w-24 md:w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
                             <div className="text-[12px] px-1 py-1 rounded-[10px] border-[2px] border-white/10 text-white/80 w-[67px] h-[26px] flex items-center justify-center">
                                 Why Us
                             </div>
 
-                            <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
+                            <div className="w-24 md:w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                         </div>
                     </div>
 
-                    <h3 className="text-3xl md:text-[38px] text-center leading-tight tracking-tighter font-heading mb-2 line-height-[50px]">
-                        <span className="block">Building <span className="text-[#EB0000]">Your Career</span> on</span>
+                    <h3 className="text-2xl md:text-[38px] text-center leading-tight tracking-tighter font-heading mb-2 line-height-[50px]">
+                        <span className="block">Building <span className="text-[#EB0000]">Your Future</span> on</span>
                     </h3>
-                    <h3 className="text-3xl md:text-[38px] text-center leading-tight tracking-tighter font-heading mb-12 line-height-[50px]">
+                    <h3 className="text-2xl md:text-[38px] text-center leading-tight tracking-tighter font-heading mb-8 md:mb-12 line-height-[50px]">
                         <span className="block">a Foundation of Security</span>
                     </h3>
 
                     {/* Cards grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[120px] justify-items-center">
+                    <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-2 md:gap-[120px] justify-items-center">
                         {cards.map((card, index) => (
                             <div
                                 key={index}
@@ -66,17 +66,17 @@ export default function WhyUs() {
                                 className="relative"
                             >
                                 <div
-                                    className=" border border-red-900/20 p-4 rounded-xl w-[310px] h-[310px] flex flex-col items-start justify-end text-left shadow-2xl transition-transform duration-500"
+                                    className=" border border-red-900/20 p-3 md:p-4 rounded-xl w-[175px] h-[175px] md:w-[310px] md:h-[310px] flex flex-col items-start justify-end text-left shadow-2xl transition-transform duration-500"
                                     style={{ backgroundColor: '#1C1C1C' }}
                                 >
                                     {/* --- Render the imported image here --- */}
                                     <img
                                         src={card.image}
                                         alt={card.title}
-                                        className={`absolute top-4 left-4 w-[104px] h-[104px] object-contain pointer-events-none transition-all duration-300 ${hoveredCard === index ? 'opacity-100 brightness-200' : 'opacity-60'}`}
+                                        className={`absolute top-3 left-3 md:top-4 md:left-4 w-[75px] h-[75px] md:w-[104px] md:h-[104px] object-contain pointer-events-none transition-all duration-300 ${hoveredCard === index ? 'opacity-100 brightness-200' : 'opacity-60'}`}
                                     />
 
-                                    <p className={`w-[209px] text-[18px] leading-[26px] font-small transition-colors duration-300 ${hoveredCard === index ? 'text-[#F5F5F5]' : 'text-[#5F5F5F]'}`}>{card.description}</p>
+                                    <p className={`w-[130px] md:w-[209px] text-[13px] md:text-[18px] leading-[18px] md:leading-[26px] font-small transition-colors duration-300 ${hoveredCard === index ? 'text-[#F5F5F5]' : 'text-[#5F5F5F]'}`}>{card.description}</p>
 
                                     {/* faint red glow border on hover */}
                                     <div

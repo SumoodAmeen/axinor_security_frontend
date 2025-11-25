@@ -46,66 +46,76 @@ export default function OurServices() {
   const currentImg = activeService == null ? IdleImg : services[activeService].img;
 
   return (
-    <section id="services" className="relative py-24 bg-[#101010] overflow-hidden">
+    <section id="services" className="relative py-16 md:py-24 bg-[#101010] overflow-hidden">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* Small pill */}
         <div className="flex justify-center mb-6">
           <div className="inline-flex items-center">
 
-            <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+            <div className="w-24 md:w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
             <div className="px-1 py-1 text-[12px] rounded-[10px] border-[2px] w-[97px] h-[26px] border-white/20 text-white/80 flex items-center justify-center">
               Our Services
             </div>
 
 
-            <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
+            <div className="w-24 md:w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
 
           </div>
         </div>
 
 
         {/* Heading */}
-        <h2 className="text-center text-white text-3xl md:text-[38px] font-heading leading-tight mb-4">
+        <h2 className="text-center text-white text-xl md:text-[38px] font-heading leading-[1.2] mb-4">
           Comprehensive <span className="text-[#EB0000]">Cybersecurity Solutions</span>
         </h2>
-        <h2 className="text-center text-white text-3xl md:text-[38px] font-heading leading-tight mb-10">
+        <h2 className="text-center text-white text-xl md:text-[38px] font-heading leading-[1.2] mb-10">
           <span className="text-[#EB0000]">for Individuals</span> and Businesses
         </h2>
 
-        <p className="text-center text-[18px] font-light text-gray-300 max-w-[740px] mx-auto mb-16">
+        <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 max-w-[740px] mx-auto mb-16 leading-relaxed">
           In today's connected world, security is more than a need it's a responsibility. Our services are
           designed to strengthen individuals and organizations against evolving cyber threats.
         </p>
 
         <div className="grid grid-cols-1 lg:grid-cols-[60%_40%] gap-10 items-start">
           {/* Left List */}
-          <div className="space-y-4 w-[100%] -ml-16">
+          <div className="space-y-2 md:space-y-4 w-[100%] md:-ml-16">
             {services.map((s, idx) => (
               <div key={s.id}>
                 <button
                   onClick={() => setActiveService(activeService === idx ? null : idx)}
-                  className="w-full flex justify-between text-left py-6 px-4 bg-transparent hover:bg-white/2 transition rounded-md"
+                  className="w-full flex justify-between text-left py-3 px-2 md:py-6 md:px-4 bg-transparent hover:bg-white/2 transition rounded-md"
                   aria-expanded={activeService === idx}
                 >
-                  <div>
-                    <div className="text-white text-[25px] font-[400]">{s.id}. {s.title}</div>
+                  <div className="flex-1">
+                    <div className="text-white text-[13px] md:text-[25px] font-[400] leading-snug md:leading-normal">{s.id}. {s.title}</div>
                     {activeService === idx && (
-                      <div className="text-gray-400 text-sm mt-2">
-                        {s.desc}
-                      </div>
+                      <>
+                        <div className="text-gray-400 text-[14px] md:text-sm mt-2">
+                          {s.desc}
+                        </div>
+                        {/* Mobile image - shown inside accordion when expanded */}
+                        <div className="mt-4 md:hidden flex justify-center">
+                          <img
+                            src={s.img}
+                            alt={s.title}
+                            className="w-[80%] h-auto rounded-lg object-contain"
+                          />
+                        </div>
+                      </>
                     )}
                   </div>
-                  <div className="text-white/80 text-[28px] ml-4">{activeService === idx ? '−' : '+'}</div>
+                  <div className="text-white/80 text-[20px] md:text-[28px] ml-2 md:ml-4">{activeService === idx ? '−' : '+'}</div>
                 </button>
-                <div className="h-px bg-[#8F8686] h-[1px] w-[97%] my-2" />
+                <div className="h-px bg-[#8F8686] h-[1px] w-[97%] my-1 md:my-2" />
               </div>
             ))}
           </div>
 
-          {/* Right Image - changes based on activeService, fades on change */}
-          <div className="flex items-center justify-center">
+          {/* Right Image - hidden on mobile, visible on desktop */}
+          <div className="hidden lg:flex items-center justify-center">
             <div className="flex items-center justify-center">
               <img
                 src={currentImg}

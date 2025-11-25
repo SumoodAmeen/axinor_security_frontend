@@ -7,7 +7,7 @@ import React, { useEffect, useRef, useState } from "react";
  * - On scroll:
  *     - If user scrolls UP while the paragraph is in view, tokens from start -> end turn white.
  *     - If user scrolls DOWN while the paragraph is in view, the white state is removed from end -> start.
- * - Keeps your requested sizing: 24px font-size, 40px line-height.
+ * - Responsive sizing: smaller on mobile, larger on desktop.
  */
 function AnimatedParagraph({ text, className = "" }) {
     const containerRef = useRef(null);
@@ -78,9 +78,8 @@ function AnimatedParagraph({ text, className = "" }) {
     return (
         <p
             ref={containerRef}
-            className={`text-gray-300 max-w-6xl mx-auto mb-16 ${className}`}
+            className={`text-gray-300 max-w-6xl mx-auto ${className}`}
             aria-label="animated paragraph"
-            style={{ fontSize: 24, lineHeight: "40px" }} // exact px sizing you requested
         >
             {tokens.current.map((tok, i) => {
                 const isSpace = /^\s+$/.test(tok.text);
@@ -106,14 +105,10 @@ function AnimatedParagraph({ text, className = "" }) {
  * AboutUs (full component)
  */
 export default function AboutUs() {
-    const paragraphText = `At Axinor Security, we're redefining cybersecurity training by bridging the gap between knowledge and
-real-world experience. Our platform simulates the challenges cyber professionals encounter daily,
-transforming aspiring defenders into industry-ready experts. With immersive hands-on labs, expert-led
-instruction, and cutting-edge curriculum, we equip you with the skills to tackle threats head-on and
-build a thriving career in cybersecurity.`;
+    const paragraphText = `At Axinor Security, we believe cybersecurity is more than a career it's a responsibility. Founded by industry veterans, our academy was built to address one mission: prepare individuals and organizations to defend the digital frontier. Our programs are designed by active professionals who've worked on real incidents, handled data breaches, and secured global networks. We combine theory, practice, and simulation to ensure every learner develops not just knowledge, but confidence in tackling modern cyber threats.`;
 
     return (
-        <section id="about" className="relative py-24 bg-[#101010] text-center">
+        <section id="about" className="relative py-16 md:py-24 bg-[#101010] text-center">
 
             {/* Red Background Glow */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -138,44 +133,61 @@ build a thriving career in cybersecurity.`;
             {/* Small pill with gradient lines */}
             <div className="flex justify-center mb-6">
                 <div className="inline-flex items-center">
-                    <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+                    <div className="w-24 md:w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
                     <div className="text-[12px] w-[77px] h-[26px] px-1 py-1 rounded-[10px] border-[2px] border-white/20 text-white/80 flex items-center justify-center">
                         About Us
                     </div>
 
-                    <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
+                    <div className="w-24 md:w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                 </div>
             </div>
 
             {/* Heading */}
-            <h2 className="text-white text-4xl md:text-[38px] font-heading leading-tight mb-4">
+            <h2 className="text-white text-xl md:text-[38px] font-heading leading-[1.2] mb-4">
                 Empowering the <span className="text-[#EB0000]">Next Generation</span>
             </h2>
-            <h2 className="text-white text-4xl md:text-[38px] font-heading leading-tight mb-10">
+            <h2 className="text-white text-xl md:text-[38px] font-heading leading-[1.2] mb-6 md:mb-10">
                 of Cyber Defenders
             </h2>
 
             {/* Animated Description */}
-            <AnimatedParagraph text={paragraphText} className="text-[18px] md:text-[24px] w-full md:w-[900px] leading-[30px] md:leading-[40px] px-4" />
+            <AnimatedParagraph text={paragraphText} className="text-[18px] md:text-[24px] w-full md:w-[900px] leading-[22px] md:leading-[40px] px-4 mb-8 md:mb-16" />
 
             {/* Stats */}
             <div className="relative z-10 max-w-5xl mx-auto px-6 w-full md:w-[1080px] h-auto md:h-[179px]">
-                <div className="bg-[#F5F5F5]/10 rounded-xl p-6 flex flex-col md:flex-row items-center justify-between text-center backdrop-blur-sm gap-8 md:gap-0">
+                {/* Mobile: 2 stats in one container with separator */}
+                <div className="md:hidden max-w-[380px] mx-auto bg-[#F5F5F5]/10 backdrop-blur-sm rounded-xl border border-white/10 p-4 flex items-center justify-between text-center">
+                    <div className="flex-1">
+                        <div className="text-[40px] text-white font-[600] leading-none">7+</div>
+                        <div className="text-[12px] text-gray-300 mt-2 leading-tight">Experience In Cyber Security</div>
+                    </div>
+
+                    {/* Vertical separator */}
+                    <div className="w-px h-20 bg-white mx-4" />
+
+                    <div className="flex-1">
+                        <div className="text-[40px] text-white font-[600] leading-none">7+</div>
+                        <div className="text-[12px] text-gray-300 mt-2 leading-tight">Experience In Cyber Security</div>
+                    </div>
+                </div>
+
+                {/* Desktop: 3 stats in a row */}
+                <div className="hidden md:flex bg-[#F5F5F5]/10 rounded-xl p-6 items-center justify-between text-center backdrop-blur-sm">
                     <div className="flex-1">
                         <div className="text-[65px] text-white font-[600]">7+</div>
                         <div className="text-[16px] text-gray-300 mt-2">Experience In Cyber Security</div>
                     </div>
 
                     {/* separator */}
-                    <div className="w-full h-px md:w-px md:h-28 bg-white mx-4 hidden md:block" />
+                    <div className="w-px h-28 bg-white mx-4" />
 
                     <div className="flex-1">
                         <div className="text-[65px] text-white font-[600]">7+</div>
                         <div className="text-[16px] text-gray-300 mt-2">Expert Instructors</div>
                     </div>
 
-                    <div className="w-full h-px md:w-px md:h-28 bg-white mx-4 hidden md:block" />
+                    <div className="w-px h-28 bg-white mx-4" />
 
                     <div className="flex-1">
                         <div className="text-[65px] text-white font-[600]">7+</div>

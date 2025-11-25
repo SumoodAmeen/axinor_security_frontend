@@ -3,7 +3,7 @@ import cardBgImage from '../assets/Group_228.webp';
 
 export default function Membership() {
     return (
-        <section id="membership" className="relative py-24 bg-[#101010]">
+        <section id="membership" className="relative py-16 md:py-24 bg-[#101010]">
             {/* optional hidden reference image (useful during dev) */}
             <img src={cardBgImage} alt="reference" className="sr-only" />
 
@@ -30,21 +30,21 @@ export default function Membership() {
             <div className="relative z-10 max-w-6xl mx-auto px-6">
                 <div className="flex justify-center mb-6">
                     <div className="inline-flex items-center">
-                        <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+                        <div className="w-24 md:w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
                         <div className="text-[12px] px-1 py-1 rounded-[10px] border-[2px] w-[98px] h-[26px] border-white/20 text-white/80 flex items-center justify-center">
                             Membership
                         </div>
 
-                        <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
+                        <div className="w-24 md:w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                     </div>
                 </div>
 
-                <h2 className="text-center text-white text-3xl md:text-[38px] font-heading leading-tight mb-4">
+                <h2 className="text-center text-white text-xl md:text-[38px] font-heading leading-tight mb-4">
                     Unlock Exclusive <span className="text-[#EB0000]">Cybersecurity</span> Benefits
                 </h2>
 
-                <p className="text-center text-[18px] font-light text-gray-300 max-w-2xl mx-auto mb-12">
+                <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 max-w-2xl mx-auto mb-8 md:mb-12 px-4 leading-relaxed">
                     Gain access to exclusive resources, community updates, real-time alerts, and member-only cybersecurity insights.
                 </p>
 
@@ -55,7 +55,7 @@ export default function Membership() {
                     <img
                         src={cardBgImage}
                         alt="stacked-cards-bg"
-                        className="pointer-events-none absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-100 blur-sm"
+                        className="pointer-events-none absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-100 blur-sm hidden md:block"
                         style={{
                             width: '100%',
                             maxWidth: 900,
@@ -65,7 +65,7 @@ export default function Membership() {
                     />
 
                     {/* OUTER FRAME: creates the thin black border/padding seen in the design */}
-                    <div className="p-[8px] bg-black rounded-2xl w-full max-w-[450px] h-auto min-h-[544px]" style={{ zIndex: 10 }}>
+                    <div className="p-[5px] md:p-[8px] bg-black rounded-2xl w-full max-w-[280px] md:max-w-[450px] h-auto min-h-[420px] md:min-h-[544px]" style={{ zIndex: 10 }}>
 
                         {/* INNER CARD: gradient panel that sits inside the padded frame */}
                         <div
@@ -80,9 +80,10 @@ export default function Membership() {
                             <img
                                 src={cardBgImage}
                                 alt="card-bg"
-                                className="absolute inset-0 w-full h-full object-cover -z-20 opacity-6"
+                                className="absolute inset-0 w-full h-full object-cover -z-20"
                                 style={{
-                                    filter: 'blur(30px) brightness(0.7)',
+                                    filter: 'blur(20px) brightness(0.7)',
+                                    opacity: 0.15,
                                 }}
                             />
 
@@ -109,19 +110,19 @@ export default function Membership() {
 
                             {/* Content */}
                             {/* Content Wrapper — spacing ONLY for content */}
-                            <div className="flex flex-col gap-10 relative z-10 px-3 py-4">
+                            <div className="flex flex-col gap-6 md:gap-10 relative z-10 px-2 md:px-3 py-3 md:py-4">
 
 
                                 {/* Title */}
-                                <div className="text-[#F5F5F5] py-4 text-[20px]">
+                                <div className="text-[#F5F5F5] py-1 md:py-4 text-[14px] md:text-[20px]">
                                     Axinor Security Membership
                                 </div>
 
                                 {/* Price */}
                                 <div className="flex items-baseline justify-between">
-                                    <div className="flex items-baseline gap-2">
-                                        <div className="text-[64px] text-white/90 font-semibold leading-none">₹ 350</div>
-                                        <div className="text-sm text-white/70">/ month</div>
+                                    <div className="flex items-baseline gap-1 md:gap-2">
+                                        <div className="text-[40px] md:text-[64px] text-white/90 font-semibold leading-none">₹ 350</div>
+                                        <div className="text-[10px] md:text-sm text-white/70">/ month</div>
                                     </div>
                                 </div>
 
@@ -129,33 +130,33 @@ export default function Membership() {
                                 <div className="w-full h-[1px] bg-white/10" />
 
                                 {/* Features */}
-                                <ul className="space-y-6 text-gray-200 text-sm">
-                                    <li className="flex items-start gap-3">
-                                        <span className="flex items-center justify-center w-6 h-6 rounded-full bg-white/10 text-white text-[14px]">✓</span>
+                                <ul className="space-y-3 md:space-y-6 text-gray-200 text-[11px] md:text-sm">
+                                    <li className="flex items-start gap-2 md:gap-3">
+                                        <span className="flex items-center justify-center w-4 h-4 md:w-6 md:h-6 rounded-full bg-white/10 text-white text-[10px] md:text-[14px] flex-shrink-0">✓</span>
                                         <span>Access to private WhatsApp community</span>
                                     </li>
-                                    <li className="flex items-start gap-3">
-                                        <span className="flex items-center justify-center w-6 h-6 rounded-full bg-white/10 text-white text-[14px]">✓</span>
+                                    <li className="flex items-start gap-2 md:gap-3">
+                                        <span className="flex items-center justify-center w-4 h-4 md:w-6 md:h-6 rounded-full bg-white/10 text-white text-[10px] md:text-[14px] flex-shrink-0">✓</span>
                                         <span>Weekly cybersecurity tips & threat alerts</span>
                                     </li>
-                                    <li className="flex items-start gap-3">
-                                        <span className="flex items-center justify-center w-6 h-6 rounded-full bg-white/10 text-white text-[14px]">✓</span>
+                                    <li className="flex items-start gap-2 md:gap-3">
+                                        <span className="flex items-center justify-center w-4 h-4 md:w-6 md:h-6 rounded-full bg-white/10 text-white text-[10px] md:text-[14px] flex-shrink-0">✓</span>
                                         <span>Free study materials and cheat sheets</span>
                                     </li>
-                                    <li className="flex items-start gap-3">
-                                        <span className="flex items-center justify-center w-6 h-6 rounded-full bg-white/10 text-white text-[14px]">✓</span>
+                                    <li className="flex items-start gap-2 md:gap-3">
+                                        <span className="flex items-center justify-center w-4 h-4 md:w-6 md:h-6 rounded-full bg-white/10 text-white text-[10px] md:text-[14px] flex-shrink-0">✓</span>
                                         <span>Priority enrollment for new courses</span>
                                     </li>
                                 </ul>
 
                                 {/* Button */}
                                 <div>
-                                    <button className="group flex items-center justify-between bg-white text-black px-1 py-[3px] rounded-[9px] w-[179px] h-[40px] text-[18px] hover:bg-gray-100 transition">
-                                        <span className="px-2">Get Started</span>
-                                        <span className="w-8 h-8 flex items-center justify-center rounded-[9px] border border-black/10 bg-black">
+                                    <button className="group flex items-center justify-between bg-white text-black px-1 py-[2px] md:py-[3px] rounded-[8px] md:rounded-[9px] w-[120px] md:w-[179px] h-[32px] md:h-[40px] text-[13px] md:text-[18px] hover:bg-gray-100 transition">
+                                        <span className="px-1 md:px-2">Get Started</span>
+                                        <span className="w-6 h-6 md:w-8 md:h-8 flex items-center justify-center rounded-[7px] md:rounded-[9px] border border-black/10 bg-black">
                                             <svg
                                                 xmlns="http://www.w3.org/2000/svg"
-                                                className="w-4 h-4 text-white transition-transform duration-300 group-hover:rotate-45"
+                                                className="w-3 h-3 md:w-4 md:h-4 text-white transition-transform duration-300 group-hover:rotate-45"
                                                 fill="none"
                                                 viewBox="0 0 24 24"
                                                 stroke="currentColor"

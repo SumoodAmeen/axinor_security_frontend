@@ -1,31 +1,25 @@
 import React from 'react'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import WhyUs from './components/WhyUs'
-import OurCourses from './components/OurCourses'
-import OurService from './components/OurService'
-import Membership from './components/Membership'
-import AboutUs from './components/AboutUs'
-import Testimonials from './components/Testimonials'
-import ContactUs from './components/ContactUs'
 import Footer from './components/Footer'
 import FloatingSocialButton from './components/FloatingSocialButton'
-
+import LandingPage from './pages/LandingPage'
+import ContactPage from './pages/ContactPage'
+import CoursesPage from './pages/CoursesPage'
 const App = () => {
   return (
-    <div>
-      <FloatingSocialButton />
-      <Navbar />
-      <Hero />
-      <WhyUs />
-      <OurCourses />
-      <OurService />
-      <Membership />
-      <AboutUs />
-      <Testimonials />
-      <ContactUs />
-      <Footer />
-    </div>
+    <Router>
+      <div>
+        <FloatingSocialButton />
+        <Navbar />
+        <Routes>
+          <Route path="/" element={<LandingPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="/courses" element={<CoursesPage />} />
+        </Routes>
+        <Footer />
+      </div>
+    </Router>
   )
 }
 

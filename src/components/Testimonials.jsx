@@ -35,13 +35,66 @@ export default function Testimonials() {
   const prev = () => setIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
 
   return (
-    <section id="testimonials" className="py-24 bg-[#101010] relative overflow-hidden">
+    <section id="testimonials" className="py-16 md:py-24 bg-[#101010] relative overflow-hidden">
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-[35%_65%] gap-12 items-start">
+        {/* Mobile Layout */}
+        <div className="lg:hidden text-center">
+          {/* Pill with gradient lines - Mobile */}
+          <div className="flex justify-center mb-6">
+            <div className="inline-flex items-center">
+              <div className="w-24 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+
+              <div className="text-[12px] w-[97px] h-[26px] px-1 py-1 rounded-[10px] border-[2px] border-white/20 text-white/80 flex items-center justify-center">
+                Testimonials
+              </div>
+
+              <div className="w-24 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
+            </div>
+          </div>
+
+          {/* Heading - Mobile */}
+          <h2 className="font-heading text-2xl text-white leading-tight mb-8">
+            <span className="text-[#EB0000]">Success</span> That Speaks<br />for Itself.
+          </h2>
+
+          {/* Testimonial Card - Mobile */}
+          <div className="relative rounded-2xl p-6 text-left">
+            {/* Quote mark and Avatar */}
+            <div className="flex items-start gap-3 mb-6">
+              <div className="text-5xl text-white select-none leading-none">❝</div>
+              <img
+                src={testimonials[index].avatar}
+                alt={testimonials[index].name}
+                className="w-12 h-12 rounded-full object-cover border-2 border-white/10"
+              />
+            </div>
+
+            {/* Text content */}
+            <div>
+              <p className="text-white text-[16px] leading-relaxed mb-6">
+                {testimonials[index].content}
+              </p>
+
+              <div className="text-gray-400 text-[14px] mb-8">
+                — <span className="text-gray-400 font-semibold">{testimonials[index].name}</span>, {testimonials[index].role}
+              </div>
+            </div>
+
+            {/* Navigation - Mobile */}
+            <div className="flex items-center justify-center gap-6">
+              <button onClick={prev} className="w-[34px] h-[30px] rounded-md border border-white/20 flex items-center justify-center text-white/90 hover:bg-white/10 transition-colors">🡠</button>
+              <div className="text-white/80">{index + 1}/{testimonials.length}</div>
+              <button onClick={next} className="w-[34px] h-[30px] rounded-md border border-white/30 flex items-center justify-center text-white/90 hover:bg-white/10 transition-colors">🡢</button>
+            </div>
+          </div>
+        </div>
+
+        {/* Desktop Layout */}
+        <div className="hidden lg:grid grid-cols-[35%_65%] gap-12 items-start">
 
           {/* Left: Heading */}
-          <div className="pt-6 lg:-ml-[70px]">
+          <div className="pt-6 -ml-[70px]">
             <div className="mb-6">
               <div className="flex items-center justify-center px-1 w-[97px] h-[26px] py-1 border-[2px] border-white/20 rounded-[10px] text-white/80 text-[12px]">
                 Testimonials

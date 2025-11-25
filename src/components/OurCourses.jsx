@@ -5,7 +5,7 @@ import CardImg from '../assets/courses_card_img.webp';
 // Contact section re-styled to match the provided mock (cards + contact form)
 export default function ContactStyled() {
     return (
-        <section id="courses" className="relative py-20 bg-[#101010]">
+        <section id="courses" className="relative py-16 md:py-20 bg-[#101010]">
             {/* BACKGROUND COLOR (bottom layer) */}
             <div className="absolute inset-0 bg-[#1C1C1C]" />
 
@@ -32,25 +32,27 @@ export default function ContactStyled() {
                 {/* small pill */}
                 <div className="flex justify-center mb-8">
                     <div className="inline-flex items-center">
-                        <div className="w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+                        <div className="w-24 md:w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
                         <div className="text-[12px] px-1 py-1 rounded-[10px] w-[95px] h-[26px] border-[2px] border-white/20 text-white/90 flex items-center justify-center">
                             Our Courses
                         </div>
 
 
-                        <div className="w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
+                        <div className="w-24 md:w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                     </div>
                 </div>
 
                 {/* Heading */}
-                <h2 className="text-center text-white text-3xl md:text-[40px] font-heading leading-tight md:leading-[50px] mb-6">
-                    Training Designed for the Next
-                    <br className="hidden md:block" />
-                    <span className="text-[#EB0000]">Generation of Cyber Experts</span>
+                <h2 className="text-center text-white text-xl md:text-[40px] font-heading leading-tight md:leading-[50px] mb-4 md:mb-6">
+                    Training Designed for
+                    <br />
+                    the Next Generation of
+                    <br />
+                    <span className="text-[#EB0000]">Cyber Experts</span>
                 </h2>
 
-                <p className="text-center text-[18px] font-light text-gray-300 max-w-2xl mx-auto mb-12 leading-[26px]">
+                <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 max-w-2xl mx-auto mb-8 md:mb-12 leading-[22px] md:leading-[26px] px-4 md:px-0">
                     A complete learning journey built to transform curious learners into confident cybersecurity professionals ready to secure the digital future.
                 </p>
 
@@ -59,28 +61,28 @@ export default function ContactStyled() {
                     {[0, 1].map((i) => (
                         <div
                             key={i}
-                            className="bg-[#242323] backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden shadow-2xl h-[529px] max-w-[420px]"
+                            className="bg-[#242323] backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden shadow-2xl h-auto md:h-[529px] w-full md:max-w-[420px]"
                         >
                             <div className="p-3">
                                 {/* image */}
-                                <div className="rounded-md overflow-hidden mb-6 border border-white/10">
-                                    <img src={CardImg} alt="course" className="w-full md:w-[400px] h-auto md:h-[296px] object-cover" />
+                                <div className="rounded-md overflow-hidden mb-4 md:mb-6 border border-white/10">
+                                    <img src={CardImg} alt="course" className="w-full h-[200px] md:w-[400px] md:h-[296px] object-cover" />
                                 </div>
 
-                                <div className="flex items-start justify-between gap-4">
-                                    <div className="flex-1 space-y-3">
-                                        <h4 className="text-white w-full text-[20px] md:w-[254px]">Ethical Hacking & Penetration Testing</h4>
-                                        <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5] mt-2 mb-2"></div>
-                                        <p className="text-gray-400 text-[18px] mt-2">Level: Intermediate–Advanced</p>
+                                <div className="flex items-start justify-between gap-2 md:gap-4">
+                                    <div className="flex-1 space-y-1 md:space-y-3">
+                                        <h4 className="text-white w-full text-[16px] md:text-[20px] leading-[20px] md:leading-normal md:w-[254px]">Ethical Hacking & Penetration Testing</h4>
+                                        <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5] mt-1 mb-1 md:mt-2 md:mb-2"></div>
+                                        <p className="text-gray-400 text-[14px] md:text-[18px] mt-1 md:mt-2 whitespace-nowrap">Level: Intermediate–Advanced</p>
                                     </div>
 
-                                    <div className="text-gray-400 text-[14px] text-right">Duration: 5 Months</div>
+                                    <div className="text-gray-400 text-[12px] md:text-[14px] text-right whitespace-nowrap">Duration: 5 Months</div>
                                 </div>
 
-                                <div className="h-px bg-white/6 my-4" />
+                                <div className="h-px bg-white/6 my-3 md:my-4" />
 
                                 <div className="flex items-center justify-between">
-                                    <button className="px-4 py-2 w-[175px] h-[40px] rounded-xl border border-white/20 justify-center text-white text-[16px] hover:bg-white/5 transition">
+                                    <button className="px-3 md:px-4 py-2 w-[130px] md:w-[175px] h-[36px] md:h-[40px] rounded-xl border border-white/20 justify-center text-white text-[13px] md:text-[16px] hover:bg-white/5 transition">
                                         Explore Course
                                     </button>
                                 </div>

@@ -12,7 +12,7 @@ export default function Navbar() {
    ${active === name ? "bg-[#383838] text-white" : "text-white/80"}`;
 
   return (
-    <nav className="fixed top-0 w-full bg-transparent z-50 pt-6 pb-4">
+    <nav className="fixed top-0 w-full bg-transparent z-[100] pt-6 pb-4">
       <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-[70px] flex items-center justify-between">
         {/* Left Logo */}
         <div className="flex items-center gap-2">
