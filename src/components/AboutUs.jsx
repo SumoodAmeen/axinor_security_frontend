@@ -133,13 +133,13 @@ export default function AboutUs() {
             {/* Small pill with gradient lines */}
             <div className="flex justify-center mb-6">
                 <div className="inline-flex items-center">
-                    <div className="w-24 md:w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+                    <div className="w-24 md:w-24 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
                     <div className="text-[12px] w-[77px] h-[26px] px-1 py-1 rounded-[10px] border-[2px] border-white/20 text-white/80 flex items-center justify-center">
                         About Us
                     </div>
 
-                    <div className="w-24 md:w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
+                    <div className="w-24 md:w-24 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                 </div>
             </div>
 

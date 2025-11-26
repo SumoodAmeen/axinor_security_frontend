@@ -13,7 +13,7 @@ export default function Contact() {
     return (
         <section
             id="contact"
-            className="relative overflow-hidden rounded-b-3xl z-10"
+            className="relative overflow-hidden rounded-b-[40px] z-10"
             aria-label="Contact"
         >
             {/* gradient overlay (red glow from bottom) */}
@@ -30,13 +30,13 @@ export default function Contact() {
                 {/* pill with gradient lines */}
                 <div className="flex justify-center mb-6">
                     <div className="inline-flex items-center">
-                        <div className="w-24 md:w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+                        <div className="w-24 md:w-24 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
                         <div className="text-[12px] px-1 py-1 w-[69px] h-[26px] rounded-[10px] border-[2px] border-white/20 text-white/80 flex items-center justify-center">
                             Contact
                         </div>
 
-                        <div className="w-24 md:w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
+                        <div className="w-24 md:w-24 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                     </div>
                 </div>
 

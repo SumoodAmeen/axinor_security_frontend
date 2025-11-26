@@ -1,9 +1,11 @@
 import React from "react";
-import { MapPin, Phone, Mail, Instagram, Linkedin, Facebook } from "lucide-react";
 import logo from '../assets/security_logo.svg';
 import InstagramIcon from '../assets/instagram.svg';
 import LinkedinIcon from '../assets/linkedin.svg';
 import FacebookIcon from '../assets/facebook.svg';
+import CallIcon from '../assets/call.svg';
+import MailIcon from '../assets/mail.svg';
+import LocationIcon from '../assets/location.svg';
 
 export default function Footer() {
   return (
@@ -35,7 +37,7 @@ export default function Footer() {
 
             {/* Quick Links */}
             <div>
-              <h3 className="text-white mb-4">Quick links</h3>
+              <p className="text-white font-medium mb-4">Quick links</p>
               <ul className="space-y-3 text-gray-400 text-sm">
                 <li><a href="#home" className="hover:text-red-500 transition">Home</a></li>
                 <li><a href="#courses" className="hover:text-red-500 transition">Courses</a></li>
@@ -46,12 +48,21 @@ export default function Footer() {
 
             {/* Contact */}
             <div>
-              <h3 className="text-white mb-4">Contact</h3>
+              <p className="text-white font-medium mb-4">Contact</p>
 
               <ul className="space-y-4 text-gray-400 text-sm">
-                <li className="flex items-center gap-3"><MapPin size={18} className="text-red-500" /> Kozhikode, Kerala</li>
-                <li className="flex items-center gap-3"><Phone size={18} className="text-red-500" /> +91 987543322</li>
-                <li className="flex items-center gap-3"><Mail size={18} className="text-red-500" /> Axinor@gmail</li>
+                <li className="flex items-center gap-3">
+                  <img src={LocationIcon} alt="Location" className="w-[18px] h-[18px] brightness-0 invert" />
+                  Kozhikode, Kerala
+                </li>
+                <li className="flex items-center gap-3">
+                  <img src={CallIcon} alt="Phone" className="w-[18px] h-[18px] brightness-0 invert" />
+                  +91 987543322
+                </li>
+                <li className="flex items-center gap-3">
+                  <img src={MailIcon} alt="Mail" className="w-[18px] h-[18px] brightness-0 invert" />
+                  Axinor@gmail
+                </li>
               </ul>
             </div>
 
@@ -79,10 +90,7 @@ export default function Footer() {
             </a>
           </div>
 
-          {/* Copyright */}
-          <p className="text-gray-500 text-sm text-center">
-            © {new Date().getFullYear()} Axinor Technologies. All rights reserved.
-          </p>
+
 
           {/* Terms / Privacy */}
           <div className="text-gray-500 text-sm flex gap-4">
@@ -90,6 +98,11 @@ export default function Footer() {
             <span>/</span>
             <a href="#" className="hover:text-white transition">Privacy Policy</a>
           </div>
+
+          {/* Copyright */}
+          <p className="text-gray-500 text-sm text-center">
+            © {new Date().getFullYear()} Axinor Technologies. All rights reserved.
+          </p>
 
         </div>
       </div>

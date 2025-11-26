@@ -1,6 +1,8 @@
 import React from 'react';
 import NodesImage from '../../assets/nodes.svg';
-import { Phone, Mail, MapPin } from 'lucide-react';
+import CallIcon from '../../assets/call.svg';
+import MailIcon from '../../assets/mail.svg';
+import LocationIcon from '../../assets/location.svg';
 
 export default function ContactUsSection() {
     return (
@@ -10,7 +12,7 @@ export default function ContactUsSection() {
                 <img
                     src={NodesImage}
                     alt="Nodes"
-                    className="w-full h-full object-cover opacity-30 md:opacity-40"
+                    className="nodes-image w-full h-full object-cover opacity-30 md:opacity-40"
                     style={{
                         maskImage: 'linear-gradient(to right, black 0%, transparent 100%)',
                         WebkitMaskImage: 'linear-gradient(to right, black 0%, transparent 100%)'
@@ -22,33 +24,33 @@ export default function ContactUsSection() {
             <div
                 className="absolute top-0 left-0 w-[300px] h-[300px] md:w-[600px] md:h-[600px] pointer-events-none"
                 style={{
-                    background: 'radial-gradient(circle at top left, rgba(220, 38, 38, 0.25), transparent 70%)',
+                    background: 'radial-gradient(circle at top left, rgba(238, 27, 27, 0.25), transparent 70%)',
                     filter: 'blur(60px)',
                 }}
             />
 
             {/* Content Container */}
-            <div className="relative z-10 max-w-[1400px] mx-auto px-6 w-full text-center">
+            <div className="relative z-10 max-w-[1400px] mx-auto px-6 pt-20 w-full text-center">
 
                 {/* Pill */}
                 <div className="flex justify-center mb-8">
                     <div className="inline-flex items-center">
-                        <div className="w-16 md:w-32 h-[1px] bg-gradient-to-r from-transparent to-white/40 mr-4" />
-                        <div className="px-4 py-1 rounded-full border border-white/20 text-white/80 text-[12px] md:text-[12px] tracking-wide">
+                        <div className="w-24 md:w-24 h-[2px] bg-gradient-to-r from-transparent to-white/40 mr-4" />
+                        <div className="px-4 py-1 rounded-xl border border-white/20 text-white/80 text-[12px] md:text-[12px] tracking-wide">
                             Contact Us
                         </div>
-                        <div className="w-16 md:w-32 h-[1px] bg-gradient-to-l from-transparent to-white/40 ml-4" />
+                        <div className="w-24 md:w-24 h-[2px] bg-gradient-to-l from-transparent to-white/40 ml-4" />
                     </div>
                 </div>
 
                 {/* Heading */}
-                <h1 className="text-3xl md:text-[50px] font-heading font-bold text-white mb-6 leading-tight">
+                <h1 className="text-[30px] md:text-[50px] font-heading font-bold text-white mb-6 leading-tight">
                     Connect with Our <br className="hidden md:block" />
                     <span className="text-[#EB0000]">Cybersecurity</span> Team
                 </h1>
 
                 {/* Description */}
-                <p className="text-[#F5F5F5] text-sm md:text-[18px] max-w-2xl mx-auto mb-16 leading-relaxed">
+                <p className="text-[#F5F5F5] text-[12px] md:text-[18px] max-w-[550px] mx-auto mb-16 leading-relaxed">
                     Whether you're looking to join a course or strengthen your
                     organization's security, our team is ready to assist you.
                 </p>
@@ -56,52 +58,76 @@ export default function ContactUsSection() {
                 {/* Cards Grid */}
                 <div className="flex flex-col md:flex-row justify-center gap-6 flex-wrap">
                     {/* Call Us Card */}
-                    <div className="bg-[#242323] border border-white/5 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
+                    <div className="bg-[#242323] border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
                         <div className="flex items-center gap-3 mb-6">
-                            <Phone className="w-6 h-6 text-[#EB0000]" />
-                            <h3 className="text-gray-400 text-[18px]">Call Us At</h3>
+                            <img src={CallIcon} alt="Call" className="w-5 h-5 md:w-6 md:h-6" />
+                            <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Call Us At</p>
                         </div>
-                        <div className="text-white text-[20px] font-light mb-1">+91 98754 33221</div>
-                        <div className="text-white text-[20px] font-light mb-8">+91 98754 33212</div>
+                        <div className="text-white text-[16px] md:text-[20px] font-light mb-1">+91 98754 33221</div>
+                        <div className="text-white text-[16px] md:text-[20px] font-light mb-8">+91 98754 33212</div>
 
-                        <div className="flex items-center justify-between text-[16px] text-[#F5F5F5] mt-auto">
+                        <div className="flex items-center justify-between text-[12px] md:text-[16px] text-[#F5F5F5] mt-auto">
                             <span>Available On :</span>
-                            <span className="bg-[#1A1A1A] px-3 py-1 rounded text-gray-300">Mon-Sat, 9 AM to 6 PM.</span>
+                            <span className="bg-[#393939] px-2 py-1 md:px-3 md:py-1 rounded-xl text-[12px] md:text-base">Mon-Sat, 9 AM to 6 PM.</span>
                         </div>
                     </div>
 
                     {/* Mail Us Card */}
-                    <div className="bg-[#242323] border border-white/5 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
+                    <div className="bg-[#242323] border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
                         <div className="flex items-center gap-3 mb-6">
-                            <Mail className="w-6 h-6 text-[#EB0000]" />
-                            <h3 className="text-gray-400 text-[18px]">Mail Us At</h3>
+                            <img src={MailIcon} alt="Mail" className="w-5 h-5 md:w-6 md:h-6" />
+                            <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Mail Us At</p>
                         </div>
-                        <div className="text-white text-[20px] mb-8">support@axinorsecurity.com</div>
+                        <div className="text-white text-[16px] md:text-[20px] mb-8">support@axinorsecurity.com</div>
 
-                        <div className="text-[15px] text-[#F5F5F5] mt-auto pt-8">
+                        <div className="text-[12px] md:text-[15px] text-[#F5F5F5] mt-auto pt-8">
                             For admissions, support, and general inquiries.
                         </div>
                     </div>
 
                     {/* Find Us Card */}
-                    <div className="bg-[#242323] border border-white/5 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
+                    <div className="bg-[#242323] border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
                         <div className="flex items-center gap-3 mb-6">
-                            <MapPin className="w-6 h-6 text-[#EB0000]" />
-                            <h3 className="text-gray-400 text-[18px]">Find Us At</h3>
+                            <img src={LocationIcon} alt="Location" className="w-5 h-5 md:w-6 md:h-6" />
+                            <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Find Us At</p>
                         </div>
-                        <div className="text-white text-[20px] mb-8">
+                        <div className="text-white text-[16px] md:text-[20px] mb-8">
                             7 th Floor , Hilite Business Park ,<br />
                             Tower 2<br />
                             Kozhikode , Kerala , India
                         </div>
 
-                        <div className="flex items-center justify-between text-[16px] text-[#F5F5F5] mt-auto">
+                        <div className="flex items-center justify-between text-[12px] md:text-[16px] text-[#F5F5F5] mt-auto">
                             <span>Open On :</span>
-                            <span className="bg-[#1A1A1A] px-3 py-1 rounded text-gray-300">Mon-Sat, 9 AM to 6 PM.</span>
+                            <span className="bg-[#393939] px-2 py-0 md:px-3 md:py-0 rounded-xl text-[12px] md:text-base text-gray-300">Mon-Sat, 9 AM to 6 PM.</span>
                         </div>
                     </div>
                 </div>
             </div>
+            {/* Local styles for blinking nodes */}
+            <style>{`
+                .nodes-image {
+                    animation: blinkNodes 2.5s ease-in-out infinite;
+                }
+
+                @keyframes blinkNodes {
+                    0%, 100% {
+                        opacity: 0.3;
+                        filter: brightness(1);
+                    }
+                    50% {
+                        opacity: 0.6;
+                        filter: brightness(1.3) drop-shadow(0 0 8px rgba(235, 0, 0, 0.6));
+                    }
+                }
+
+                @media (prefers-reduced-motion: reduce) {
+                    .nodes-image {
+                        animation: none !important;
+                        opacity: 0.4;
+                    }
+                }
+            `}</style>
         </section>
     );
 }

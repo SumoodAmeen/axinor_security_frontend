@@ -30,13 +30,13 @@ export default function Membership() {
             <div className="relative z-10 max-w-6xl mx-auto px-6">
                 <div className="flex justify-center mb-6">
                     <div className="inline-flex items-center">
-                        <div className="w-24 md:w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+                        <div className="w-24 md:w-24 md:h-[2px] h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
                         <div className="text-[12px] px-1 py-1 rounded-[10px] border-[2px] w-[98px] h-[26px] border-white/20 text-white/80 flex items-center justify-center">
                             Membership
                         </div>
 
-                        <div className="w-24 md:w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
+                        <div className="w-24 md:w-24 md:h-[2px] h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                     </div>
                 </div>
 

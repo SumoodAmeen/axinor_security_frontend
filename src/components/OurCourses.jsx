@@ -32,14 +32,14 @@ export default function ContactStyled() {
                 {/* small pill */}
                 <div className="flex justify-center mb-8">
                     <div className="inline-flex items-center">
-                        <div className="w-24 md:w-48 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
+                        <div className="w-24 md:w-24 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
                         <div className="text-[12px] px-1 py-1 rounded-[10px] w-[95px] h-[26px] border-[2px] border-white/20 text-white/90 flex items-center justify-center">
                             Our Courses
                         </div>
 
 
-                        <div className="w-24 md:w-48 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
+                        <div className="w-24 md:w-24 h-[2px] ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
                     </div>
                 </div>
 
