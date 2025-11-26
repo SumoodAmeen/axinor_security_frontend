@@ -6,31 +6,25 @@ import GlobeIcon from '../../assets/golbe.svg';
 
 export default function HeroSection() {
     return (
-        <section className="relative min-h-screen bg-[#1C1C1C] overflow-hidden">
+        <section className="relative min-h-[55vh] md:min-h-screen bg-[#1C1C1C] overflow-hidden">
             {/* Background Image with Overlay */}
             <div
                 className="absolute inset-0 bg-cover bg-center bg-no-repeat"
                 style={{
                     backgroundImage: `url(${courses})`,
-                    opacity: '0.4'
+                    opacity: '0.9'
                 }}
             />
 
             {/* Dark Overlay */}
-            <div className="absolute inset-0 bg-black/50" />
+            <div className="absolute inset-0 bg-black/15 md:bg-black/50" />
 
             {/* Content Container */}
             <div className="relative z-10">
                 {/* Hero Content */}
-                <div className="flex flex-col items-center justify-center min-h-screen px-6 text-center">
+                <div className="flex flex-col items-center justify-center min-h-[55vh] md:min-h-screen px-6 pb-8 md:pb-0 text-center">
                     {/* Badge - Different text for mobile and desktop */}
                     <div className="mb-8 md:mb-10">
-                        {/* Mobile Badge - EHPT */}
-                        <div className="inline-flex md:hidden items-center gap-3 px-5 py-2 border border-white/30 rounded-full">
-                            <span className="text-white text-[11px] tracking-widest font-medium">
-                                EHPT
-                            </span>
-                        </div>
                         {/* Desktop Badge - Full Text */}
                         <div className="flex justify-center mb-6">
                             <div className="inline-flex items-center">
@@ -46,37 +40,37 @@ export default function HeroSection() {
                     </div>
 
                     {/* Main Heading */}
-                    <h1 className="text-[32px] md:text-[40px] lg:text-[40px] font-bold text-white mb-8 md:mb-10 max-w-4xl leading-tight">
+                    <h1 className="text-[20px] md:text-[40px] lg:text-[40px] font-bold text-white mb-6 md:mb-10 max-w-4xl leading-tight">
                         Ethical Hacking &<br />
                         <span className="text-[#EB0000]">Penetration</span> Testing
                     </h1>
 
-                    {/* Info Cards - Mobile: Vertical Stack in Single Container, Desktop: Horizontal */}
-                    {/* Mobile View - Single Container with Dividers */}
-                    <div className="md:hidden w-full max-w-md mb-10">
-                        <div className="bg-white/5 backdrop-blur-sm border border-white/20 rounded-[20px] border-[0.8px] border-[#424141] overflow-hidden">
+                    {/* Info Cards - Mobile: Horizontal Layout, Desktop: Horizontal */}
+                    {/* Mobile View - Horizontal Container with Vertical Dividers */}
+                    <div className="md:hidden w-full max-w-[320px] mb-6">
+                        <div className="bg-white/5 backdrop-blur-sm border border-white/20 rounded-[15px] border-[0.8px] border-[#424141] overflow-hidden flex items-center justify-between px-2 py-3">
                             {/* 10 Modules */}
-                            <div className="flex flex-col items-center justify-center py-5 px-6">
-                                <img src={ModuleIcon} alt="Modules" className="w-7 h-7 mb-3" />
-                                <span className="text-[#F5F5F5] font-light text-[20px]">10 Modules</span>
+                            <div className="flex flex-col items-center justify-center flex-1">
+                                <img src={ModuleIcon} alt="Modules" className="w-4 h-4 mb-1.5" />
+                                <span className="text-[#F5F5F5] font-light text-[9px] whitespace-nowrap">10 Modules</span>
                             </div>
 
-                            {/* Divider */}
-                            <div className="h-px bg-white/20" />
+                            {/* Vertical Divider */}
+                            <div className="w-px h-10 bg-white/20" />
 
                             {/* 2 Months */}
-                            <div className="flex flex-col items-center justify-center py-5 px-6">
-                                <img src={CalendarIcon} alt="Duration" className="w-7 h-7 mb-3" />
-                                <span className="text-[#F5F5F5] font-medium text-[20px]">2 Months</span>
+                            <div className="flex flex-col items-center justify-center flex-1">
+                                <img src={CalendarIcon} alt="Duration" className="w-4 h-4 mb-1.5" />
+                                <span className="text-[#F5F5F5] font-medium text-[9px] whitespace-nowrap">2 Months</span>
                             </div>
 
-                            {/* Divider */}
-                            <div className="h-px bg-white/20" />
+                            {/* Vertical Divider */}
+                            <div className="w-px h-10 bg-white/20" />
 
                             {/* Online/Offline */}
-                            <div className="flex flex-col items-center justify-center py-5 px-6">
-                                <img src={GlobeIcon} alt="Mode" className="w-7 h-7 mb-3" />
-                                <span className="text-[#F5F5F5] font-medium text-[20px]">Online / Offline</span>
+                            <div className="flex flex-col items-center justify-center flex-1">
+                                <img src={GlobeIcon} alt="Mode" className="w-4 h-4 mb-1.5" />
+                                <span className="text-[#F5F5F5] font-medium text-[9px] whitespace-nowrap">Online / Offline</span>
                             </div>
                         </div>
                     </div>
@@ -113,12 +107,12 @@ export default function HeroSection() {
                     </div>
 
 
-                    {/* CTA Buttons - Vertical on Mobile, Horizontal on Desktop */}
-                    <div className="flex flex-col md:flex-row gap-4 mt-4 w-full md:w-auto max-w-md md:max-w-none">
-                        <button className="bg-white w-[206px] h-[45px] text-black px-[58px] py-[7px] rounded-xl font-light hover:bg-gray-100 transition text-[15px]">
+                    {/* CTA Buttons - Side by Side on Both Mobile and Desktop */}
+                    <div className="flex flex-row gap-3 md:gap-4 mt-4 justify-center">
+                        <button className="bg-white w-[130px] md:w-[206px] h-[36px] md:h-[45px] text-black px-4 md:px-[58px] py-2 md:py-[7px] rounded-xl font-light hover:bg-gray-100 transition text-[12px] md:text-[15px]">
                             Enroll Now
                         </button>
-                        <button className="bg-transparent w-[162px] h-[45px] text-white px-[34px] py-[8px] rounded-xl font-light border border-white/30 hover:bg-white/10 transition text-[15px]">
+                        <button className="bg-transparent w-[120px] md:w-[162px] h-[36px] md:h-[45px] text-white px-3 md:px-[34px] py-2 md:py-[8px] rounded-xl font-light border border-white/30 hover:bg-white/10 transition text-[12px] md:text-[15px]">
                             Know More
                         </button>
                     </div>
@@ -126,7 +120,7 @@ export default function HeroSection() {
             </div>
 
             {/* Gradient overlay at bottom for smooth transition */}
-            <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-b from-transparent to-black/1 pointer-events-none z-20" />
+            <div className="absolute bottom-0 left-0 right-0 h-32 md:h-32 bg-gradient-to-b from-transparent to-black/40 md:to-black/1 pointer-events-none z-20" />
         </section>
     );
 }

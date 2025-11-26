@@ -83,36 +83,36 @@ export default function CourseOverview() {
     };
 
     return (
-        <section className="bg-[#101010] text-white py-16 md:py-24 px-6 md:px-[70px] lg:px-[70px] relative" >
+        <section className="bg-[#101010] text-white py-8 md:py-16 lg:py-24 px-4 md:px-6 lg:px-[70px] relative" >
             {/* Gradient overlay for smooth transition */}
-            < div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-black/40 to-[#101010] pointer-events-none" />
+            <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-black/40 to-[#101010] pointer-events-none" />
 
             <div className="w-full relative z-10">
-                <div className="flex flex-col lg:flex-row justify-between gap-12 w-full">
+                <div className="flex flex-col lg:flex-row justify-between gap-8 md:gap-12 w-full">
                     {/* Left Side - Course Overview & Syllabus */}
-                    <div className="space-y-8">
+                    <div className="space-y-6 md:space-y-8 w-full lg:w-auto">
                         {/* Course Overview */}
                         <div>
-                            <h2 className="text-3xl md:text-[25px] lg:text-[25px] font-bold mb-6">
+                            <h2 className="text-[16px] md:text-3xl lg:text-[25px] font-bold mb-3 md:mb-6">
                                 Course <span className="text-[#EB0000]">Overview</span>
                             </h2>
-                            <p className="text-gray-400 text-[18px] w-[605px] md:text-base leading-relaxed">
+                            <p className="text-gray-400 text-[10px] md:text-[18px] lg:text-[18px] w-full md:w-[605px] leading-relaxed">
                                 This program trains you to identify, analyze, and exploit vulnerabilities in real systems using professional tools and ethical methodologies. It blends hands-on labs, real industry case studies, and guided simulations to build practical hacking and security testing skills used by SOC teams and penetration testers.
                             </p>
                         </div>
 
                         {/* Syllabus */}
                         <div>
-                            <div className="flex items-center justify-between mb-6">
-                                <h3 className="text-2xl md:text-[25px] font-bold">Syllabus</h3>
-                                <button className="flex items-center gap-2 text-[14px] text-gray-400 hover:text-white transition-colors whitespace-nowrap">
+                            <div className="flex items-center justify-between mb-4 md:mb-6">
+                                <h3 className="text-[16px] md:text-2xl lg:text-[25px] font-bold">Syllabus</h3>
+                                <button className="flex items-center gap-1 md:gap-2 text-[10px] md:text-[14px] text-gray-400 hover:text-white transition-colors whitespace-nowrap">
                                     Download Syllabus
-                                    <Download size={18} />
+                                    <Download size={14} className="md:w-[18px] md:h-[18px]" />
                                 </button>
                             </div>
 
                             {/* Module List */}
-                            <div className="space-y-[25px]">
+                            <div className="space-y-3 md:space-y-[25px]">
                                 {modules.map((module) => (
                                     <div
                                         key={module.id}
@@ -121,19 +121,19 @@ export default function CourseOverview() {
                                         {/* Module Header */}
                                         <button
                                             onClick={() => toggleModule(module.id)}
-                                            className="w-[670px] h-[80px] flex items-center justify-between p-4 md:p-5 bg-[#1C1C1C] rounded-lg"
+                                            className="w-full md:w-[670px] h-[50px] md:h-[80px] flex items-center justify-between p-3 md:p-4 lg:p-5 bg-[#1C1C1C] rounded-lg hover:bg-[#252525] transition-colors"
                                         >
                                             <div className="text-left">
-                                                <span className="text-[14px] text-gray-500 block mb-1">
+                                                <span className="text-[10px] md:text-[14px] text-gray-500 block mb-0.5 md:mb-1">
                                                     Module {module.id}
                                                 </span>
-                                                <span className="text-[18px] md:text-base font-medium text-white">
+                                                <span className="text-[12px] md:text-[18px] lg:text-base font-medium text-white">
                                                     {module.title}
                                                 </span>
                                             </div>
                                             <Plus
-                                                size={20}
-                                                className={`text-[#EB0000] transition-transform duration-300 ${expandedModule === module.id ? 'rotate-45' : ''
+                                                size={16}
+                                                className={`md:w-5 md:h-5 text-[#EB0000] transition-transform duration-300 flex-shrink-0 ${expandedModule === module.id ? 'rotate-45' : ''
                                                     }`}
                                             />
                                         </button>
@@ -143,14 +143,14 @@ export default function CourseOverview() {
                                             className={`overflow-hidden transition-all duration-300 ${expandedModule === module.id ? 'max-h-96' : 'max-h-0'
                                                 }`}
                                         >
-                                            <div className="p-4 md:p-5 bg-black border-t border-gray-800">
-                                                <ul className="space-y-2">
+                                            <div className="p-3 md:p-4 lg:p-5 bg-black border-t border-gray-800">
+                                                <ul className="space-y-1.5 md:space-y-2">
                                                     {module.topics.map((topic, index) => (
                                                         <li
                                                             key={index}
-                                                            className="text-sm text-gray-400 flex items-start gap-2"
+                                                            className="text-[10px] md:text-sm text-gray-400 flex items-start gap-2"
                                                         >
-                                                            <span className="text-[#EB0000] mt-1">•</span>
+                                                            <span className="text-[#EB0000] mt-0.5 md:mt-1">•</span>
                                                             <span>{topic}</span>
                                                         </li>
                                                     ))}
@@ -164,21 +164,21 @@ export default function CourseOverview() {
                     </div>
 
                     {/* Right Side - Enroll Now Form */}
-                    <div className="lg:sticky lg:top-24 w-[551px] h-[665px] lg:mt-[60px]">
-                        <div className="bg-[#1C1C1C] rounded-2xl p-1 md:p-8">
-                            <h3 className="text-2xl md:text-[24px] font-bold mb-2 text-[#EB0000]">
+                    <div className="lg:sticky lg:top-24 w-full md:w-[551px] lg:w-[551px] md:h-[665px] lg:mt-[60px]">
+                        <div className="bg-[#1C1C1C] rounded-xl md:rounded-2xl p-4 md:p-6 lg:p-8">
+                            <h3 className="text-[16px] md:text-2xl lg:text-[24px] font-bold mb-2 text-[#EB0000]">
                                 Enroll Now
                             </h3>
-                            <p className="text-[#F5F5F5] text-[16px] mb-8">
+                            <p className="text-[#F5F5F5] text-[10px] md:text-[16px] mb-4 md:mb-8">
                                 Fill out the form and our team will get back to you shortly.
                             </p>
 
-                            <form onSubmit={handleSubmit} className="space-y-6">
+                            <form onSubmit={handleSubmit} className="space-y-4 md:space-y-6">
                                 {/* Full Name */}
                                 <div>
                                     <label
                                         htmlFor="fullName"
-                                        className="block text-[16px] text-[#F5F5F5] mb-2"
+                                        className="block text-[12px] md:text-[16px] text-[#F5F5F5] mb-1 md:mb-2"
                                     >
                                         Full Name
                                     </label>
@@ -188,7 +188,7 @@ export default function CourseOverview() {
                                         name="fullName"
                                         value={formData.fullName}
                                         onChange={handleInputChange}
-                                        className="w-[491px] h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
+                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
                                         placeholder=""
                                         required
                                     />
@@ -198,7 +198,7 @@ export default function CourseOverview() {
                                 <div>
                                     <label
                                         htmlFor="email"
-                                        className="block text-[16px] text-[#F5F5F5] mb-2"
+                                        className="block text-[12px] md:text-[16px] text-[#F5F5F5] mb-1 md:mb-2"
                                     >
                                         E-mail
                                     </label>
@@ -208,7 +208,7 @@ export default function CourseOverview() {
                                         name="email"
                                         value={formData.email}
                                         onChange={handleInputChange}
-                                        className="w-[491px] h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
+                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
                                         placeholder=""
                                         required
                                     />
@@ -218,7 +218,7 @@ export default function CourseOverview() {
                                 <div>
                                     <label
                                         htmlFor="phoneNumber"
-                                        className="block text-[16px] text-[#F5F5F5] mb-2"
+                                        className="block text-[12px] md:text-[16px] text-[#F5F5F5] mb-1 md:mb-2"
                                     >
                                         Phone Number
                                     </label>
@@ -228,7 +228,7 @@ export default function CourseOverview() {
                                         name="phoneNumber"
                                         value={formData.phoneNumber}
                                         onChange={handleInputChange}
-                                        className="w-[491px] h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
+                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
                                         placeholder=""
                                         required
                                     />
@@ -238,7 +238,7 @@ export default function CourseOverview() {
                                 <div>
                                     <label
                                         htmlFor="course"
-                                        className="block text-[16px] text-[#F5F5F5] mb-2"
+                                        className="block text-[12px] md:text-[16px] text-[#F5F5F5] mb-1 md:mb-2"
                                     >
                                         Course
                                     </label>
@@ -248,7 +248,7 @@ export default function CourseOverview() {
                                         name="course"
                                         value={formData.course}
                                         onChange={handleInputChange}
-                                        className="w-[491px] h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-4 py-3 text-white placeholder-[#EB0000] focus:outline-none focus:border-[#EB0000] transition-colors"
+                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-[#EB0000] focus:outline-none focus:border-[#EB0000] transition-colors"
                                         placeholder="Ethical Hacking and penetration tester"
                                         required
                                     />
@@ -257,18 +257,18 @@ export default function CourseOverview() {
                                 {/* Submit Button */}
                                 <button
                                     type="submit"
-                                    className="w-[144px] h-[40px] bg-white text-black font-light py-3 px-6 rounded-[12px] hover:bg-gray-100 transition-colors flex items-center text-[18px] justify-center gap-2 group"
+                                    className="w-[100px] md:w-[144px] h-[32px] md:h-[40px] bg-white text-black font-light py-2 md:py-3 px-4 md:px-6 rounded-[12px] hover:bg-gray-100 transition-colors flex items-center text-[12px] md:text-[18px] justify-center gap-1 md:gap-2 group"
                                 >
                                     Submit
                                     <ArrowRight
-                                        size={18}
-                                        className="transition-transform duration-300 group-hover:rotate-45"
+                                        size={14}
+                                        className="md:w-[18px] md:h-[18px] transition-transform duration-300 group-hover:rotate-45"
                                     />
                                 </button>
                             </form>
                         </div>
-                        <div className="flex items-center gap-2 text-[16px] text-[#F5F5F5] mt-6">
-                            <img src={WarningIcon} alt="Warning" className="w-4 h-4" />
+                        <div className="flex items-center gap-2 text-[10px] md:text-[16px] text-[#F5F5F5] mt-3 md:mt-6">
+                            <img src={WarningIcon} alt="Warning" className="w-3 h-3 md:w-4 md:h-4" />
                             We respect your privacy. Your information is never shared.
                         </div>
                     </div>

@@ -100,17 +100,82 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile Dropdown */}
+      {/* Mobile Full-Screen Menu */}
       {isOpen && (
-        <div className="md:hidden bg-black !bg-black hover:shadow-[0_0_10px_white] backdrop-blur-md border-t border-white/10 py-4 space-y-2 text-center">
-          <a href="#home" className="block text-gray-300 hover:text-white">Home</a>
-          <a href="#courses" className="block text-gray-300 hover:text-white">Courses</a>
-          <a href="#services" className="block text-gray-300 hover:text-white">Services</a>
-          <a href="#about" className="block text-gray-300 hover:text-white">About Us</a>
-          <a href="#contact" className="block text-gray-300 hover:text-white">Contact</a>
-          <button className="bg-white text-black w-40 mx-auto py-3 rounded-xl border border-white/20 shadow-lg hover:-rotate-12 transition-transform duration-300 mt-3">
-            Get Started
-          </button>
+        <div className="md:hidden fixed inset-0 bg-[#0A0A0A] z-[200] flex flex-col">
+          {/* Top Section - Logo and Close Button */}
+          <div className="flex items-center justify-between px-6 pt-6 pb-8">
+            <img src={Logo} alt="Axinor Logo" className="h-8 w-auto" />
+            <button
+              onClick={() => setIsOpen(false)}
+              className="text-white"
+              aria-label="Close menu"
+            >
+              <X size={24} />
+            </button>
+          </div>
+
+          {/* Menu Items */}
+          <div className="flex-1 flex flex-col px-6">
+            <a
+              href="#home"
+              onClick={() => {
+                setActive("home");
+                setIsOpen(false);
+              }}
+              className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+            >
+              Home
+            </a>
+            <a
+              href="#courses"
+              onClick={() => {
+                setActive("courses");
+                setIsOpen(false);
+              }}
+              className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+            >
+              Courses
+            </a>
+            <a
+              href="#services"
+              onClick={() => {
+                setActive("services");
+                setIsOpen(false);
+              }}
+              className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+            >
+              Services
+            </a>
+            <a
+              href="#about"
+              onClick={() => {
+                setActive("about");
+                setIsOpen(false);
+              }}
+              className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+            >
+              About Us
+            </a>
+            <a
+              href="#contact"
+              onClick={() => {
+                setActive("contact");
+                setIsOpen(false);
+              }}
+              className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+            >
+              Contact
+            </a>
+
+            {/* Copyright Text */}
+            <div className="mt-8 text-gray-500 text-[12px] font-light">
+              © 2025 Axinor Technologies. All rights reserved.
+            </div>
+          </div>
+
+          {/* Red Gradient at Bottom */}
+          <div className="h-48 bg-gradient-to-t from-red-900/60 via-red-900/20 to-transparent pointer-events-none" />
         </div>
       )}
     </nav>
