@@ -4,180 +4,180 @@ import Logo from '../assets/security_logo.svg';
 
 // Standalone Navbar component (save as src/components/Navbar.jsx)
 export default function Navbar() {
-  const [isOpen, setIsOpen] = useState(false);
-  const [active, setActive] = useState("home");
+    const [isOpen, setIsOpen] = useState(false);
+    const [active, setActive] = useState("home");
 
-  const linkClasses = (name) =>
-    `transition px-2 py-1 rounded-xl font-light
+    const linkClasses = (name) =>
+        `transition px-2 py-1 rounded-xl font-light
    ${active === name ? "bg-[#383838] text-white" : "text-white/80"}`;
 
-  return (
-    <nav className="fixed top-0 w-full bg-transparent z-[100] pt-6 pb-4">
-      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-[70px] flex items-center justify-between">
-        {/* Left Logo */}
-        <div className="flex items-center gap-2">
-          <img src={Logo} alt="Axinor Logo" className="h-10 w-auto md:h-12" />
-        </div>
+    return (
+        <nav className="fixed top-0 w-full bg-transparent z-[100] pt-6 pb-4">
+            <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-[70px] flex items-center justify-between">
+                {/* Left Logo */}
+                <div className="flex items-center gap-2">
+                    <img src={Logo} alt="Axinor Logo" className="h-10 w-auto md:h-12" />
+                </div>
 
-        {/* Center Menu */}
-        <div className="hidden md:flex items-center text-[16px] space-x-2 bg-[#252525] backdrop-blur-md px-2 py-1 rounded-xl border border-white/10 shadow-lg w-[448px] h-[48px]">
-          <a
-            href="#home"
-            onClick={() => setActive("home")}
-            className={linkClasses("home")}
-          >
-            Home
-          </a>
+                {/* Center Menu */}
+                <div className="hidden md:flex items-center text-[16px] space-x-2 bg-[#252525] backdrop-blur-md px-2 py-1 rounded-xl border border-white/10 shadow-lg w-[448px] h-[48px]">
+                    <a
+                        href="#home"
+                        onClick={() => setActive("home")}
+                        className={linkClasses("home")}
+                    >
+                        Home
+                    </a>
 
-          <a
-            href="#courses"
-            onClick={() => setActive("courses")}
-            className={linkClasses("courses")}
-          >
-            Courses
-          </a>
+                    <a
+                        href="#courses"
+                        onClick={() => setActive("courses")}
+                        className={linkClasses("courses")}
+                    >
+                        Courses
+                    </a>
 
-          <a
-            href="#services"
-            onClick={() => setActive("services")}
-            className={linkClasses("services")}
-          >
-            Services
-          </a>
+                    <a
+                        href="#services"
+                        onClick={() => setActive("services")}
+                        className={linkClasses("services")}
+                    >
+                        Services
+                    </a>
 
-          <a
-            href="#about"
-            onClick={() => setActive("about")}
-            className={linkClasses("about")}
-          >
-            About Us
-          </a>
+                    <a
+                        href="#about"
+                        onClick={() => setActive("about")}
+                        className={linkClasses("about")}
+                    >
+                        About Us
+                    </a>
 
-          <a
-            href="#contact"
-            onClick={() => setActive("contact")}
-            className={linkClasses("contact")}
-          >
-            Contact
-          </a>
-        </div>
+                    <a
+                        href="#contact"
+                        onClick={() => setActive("contact")}
+                        className={linkClasses("contact")}
+                    >
+                        Contact
+                    </a>
+                </div>
 
-        {/* Right Button */}
-        <button className="hidden md:flex group bg-white text-black text-[16px] font-medium px-1 py-1 rounded-xl shadow-lg 
+                {/* Right Button */}
+                <button className="hidden md:flex group bg-white text-black text-[16px] font-medium px-1 py-1 rounded-xl shadow-lg 
         transition items-center justify-between gap-3 w-auto min-w-[160px] h-[44px]">
 
-          <span className="flex-1 text-left pl-4">
-            Get Started
-          </span>
+                    <span className="flex-1 text-left pl-4">
+                        Get Started
+                    </span>
 
-          <span className="bg-black rounded-lg flex items-center justify-center 
+                    <span className="bg-black rounded-lg flex items-center justify-center 
         transition-transform duration-300 w-[36px] h-[36px]">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="w-4 h-4 text-white transition-transform duration-300 group-hover:rotate-45"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2"
-                d="M7 17L17 7M7 7h10v10"
-              />
-            </svg>
-          </span>
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            className="w-4 h-4 text-white transition-transform duration-300 group-hover:rotate-45"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                        >
+                            <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                strokeWidth="2"
+                                d="M7 17L17 7M7 7h10v10"
+                            />
+                        </svg>
+                    </span>
 
-        </button>
+                </button>
 
-        {/* Mobile Menu Button */}
-        <button
-          className="md:hidden text-white"
-          onClick={() => setIsOpen((v) => !v)}
-          aria-label={isOpen ? 'Close menu' : 'Open menu'}
-        >
-          {isOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
-      </div>
-
-      {/* Mobile Full-Screen Menu */}
-      {isOpen && (
-        <div className="md:hidden fixed inset-0 bg-[#0A0A0A] z-[200] flex flex-col">
-          {/* Top Section - Logo and Close Button */}
-          <div className="flex items-center justify-between px-6 pt-6 pb-8">
-            <img src={Logo} alt="Axinor Logo" className="h-8 w-auto" />
-            <button
-              onClick={() => setIsOpen(false)}
-              className="text-white"
-              aria-label="Close menu"
-            >
-              <X size={24} />
-            </button>
-          </div>
-
-          {/* Menu Items */}
-          <div className="flex-1 flex flex-col px-6">
-            <a
-              href="#home"
-              onClick={() => {
-                setActive("home");
-                setIsOpen(false);
-              }}
-              className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
-            >
-              Home
-            </a>
-            <a
-              href="#courses"
-              onClick={() => {
-                setActive("courses");
-                setIsOpen(false);
-              }}
-              className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
-            >
-              Courses
-            </a>
-            <a
-              href="#services"
-              onClick={() => {
-                setActive("services");
-                setIsOpen(false);
-              }}
-              className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
-            >
-              Services
-            </a>
-            <a
-              href="#about"
-              onClick={() => {
-                setActive("about");
-                setIsOpen(false);
-              }}
-              className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
-            >
-              About Us
-            </a>
-            <a
-              href="#contact"
-              onClick={() => {
-                setActive("contact");
-                setIsOpen(false);
-              }}
-              className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
-            >
-              Contact
-            </a>
-
-            {/* Copyright Text */}
-            <div className="mt-8 text-gray-500 text-[12px] font-light">
-              © 2025 Axinor Technologies. All rights reserved.
+                {/* Mobile Menu Button */}
+                <button
+                    className="md:hidden text-white"
+                    onClick={() => setIsOpen((v) => !v)}
+                    aria-label={isOpen ? 'Close menu' : 'Open menu'}
+                >
+                    {isOpen ? <X size={24} /> : <Menu size={24} />}
+                </button>
             </div>
-          </div>
 
-          {/* Red Gradient at Bottom */}
-          <div className="h-48 bg-gradient-to-t from-red-900/60 via-red-900/20 to-transparent pointer-events-none" />
-        </div>
-      )}
-    </nav>
-  );
+            {/* Mobile Full-Screen Menu */}
+            {isOpen && (
+                <div className="md:hidden fixed inset-0 bg-[#0A0A0A] z-[200] flex flex-col">
+                    {/* Top Section - Logo and Close Button */}
+                    <div className="flex items-center justify-between px-6 pt-6 pb-8">
+                        <img src={Logo} alt="Axinor Logo" className="h-8 w-auto" />
+                        <button
+                            onClick={() => setIsOpen(false)}
+                            className="text-white"
+                            aria-label="Close menu"
+                        >
+                            <X size={24} />
+                        </button>
+                    </div>
+
+                    {/* Menu Items */}
+                    <div className="flex-1 flex flex-col px-6">
+                        <a
+                            href="#home"
+                            onClick={() => {
+                                setActive("home");
+                                setIsOpen(false);
+                            }}
+                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+                        >
+                            Home
+                        </a>
+                        <a
+                            href="#courses"
+                            onClick={() => {
+                                setActive("courses");
+                                setIsOpen(false);
+                            }}
+                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+                        >
+                            Courses
+                        </a>
+                        <a
+                            href="#services"
+                            onClick={() => {
+                                setActive("services");
+                                setIsOpen(false);
+                            }}
+                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+                        >
+                            Services
+                        </a>
+                        <a
+                            href="#about"
+                            onClick={() => {
+                                setActive("about");
+                                setIsOpen(false);
+                            }}
+                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+                        >
+                            About Us
+                        </a>
+                        <a
+                            href="#contact"
+                            onClick={() => {
+                                setActive("contact");
+                                setIsOpen(false);
+                            }}
+                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+                        >
+                            Contact
+                        </a>
+
+                        {/* Copyright Text */}
+                        <div className="mt-8 text-gray-500 text-[12px] font-light">
+                            © 2025 Axinor Technologies. All rights reserved.
+                        </div>
+                    </div>
+
+                    {/* Red Gradient at Bottom */}
+                    <div className="h-48 bg-gradient-to-t from-red-900/60 via-red-900/20 to-transparent pointer-events-none" />
+                </div>
+            )}
+        </nav>
+    );
 }
