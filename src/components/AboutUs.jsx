@@ -173,7 +173,7 @@ export default function AboutUs() {
                 </div>
 
                 {/* Desktop: 3 stats in a row */}
-                <div className="hidden md:flex bg-[#F5F5F5]/10 rounded-xl p-6 items-center justify-between text-center backdrop-blur-sm">
+                <div className="hidden md:flex bg-[#F5F5F5]/10 opacity-[0.7] rounded-xl p-6 items-center justify-between text-center backdrop-blur-sm">
                     <div className="flex-1">
                         <div className="text-[65px] text-white font-[600]">7+</div>
                         <div className="text-[16px] text-gray-300 mt-2">Experience In Cyber Security</div>

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import Logo from '../assets/security_logo.svg';
 
@@ -8,7 +9,7 @@ export default function Navbar() {
     const [active, setActive] = useState("home");
 
     const linkClasses = (name) =>
-        `transition px-2 py-1 rounded-xl font-light
+        `transition px-[8px] py-[3px] rounded-[10px] font-light
    ${active === name ? "bg-[#383838] text-white" : "text-white/80"}`;
 
     return (
@@ -21,13 +22,13 @@ export default function Navbar() {
 
                 {/* Center Menu */}
                 <div className="hidden md:flex items-center text-[16px] space-x-2 bg-[#252525] backdrop-blur-md px-2 py-1 rounded-xl border border-white/10 shadow-lg w-[448px] h-[48px]">
-                    <a
-                        href="#home"
+                    <Link
+                        to="/"
                         onClick={() => setActive("home")}
                         className={linkClasses("home")}
                     >
                         Home
-                    </a>
+                    </Link>
 
                     <a
                         href="#courses"
@@ -53,13 +54,13 @@ export default function Navbar() {
                         About Us
                     </a>
 
-                    <a
-                        href="#contact"
+                    <Link
+                        to="/contact"
                         onClick={() => setActive("contact")}
                         className={linkClasses("contact")}
                     >
                         Contact
-                    </a>
+                    </Link>
                 </div>
 
                 {/* Right Button */}
@@ -74,7 +75,7 @@ export default function Navbar() {
         transition-transform duration-300 w-[36px] h-[36px]">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
-                            className="w-4 h-4 text-white transition-transform duration-300 group-hover:rotate-45"
+                            className="w-5 h-5 text-white transition-transform duration-300 group-hover:rotate-45"
                             fill="none"
                             viewBox="0 0 24 24"
                             stroke="currentColor"
@@ -117,8 +118,8 @@ export default function Navbar() {
 
                     {/* Menu Items */}
                     <div className="flex-1 flex flex-col px-6">
-                        <a
-                            href="#home"
+                        <Link
+                            to="/"
                             onClick={() => {
                                 setActive("home");
                                 setIsOpen(false);
@@ -126,7 +127,7 @@ export default function Navbar() {
                             className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
                         >
                             Home
-                        </a>
+                        </Link>
                         <a
                             href="#courses"
                             onClick={() => {
@@ -157,8 +158,8 @@ export default function Navbar() {
                         >
                             About Us
                         </a>
-                        <a
-                            href="#contact"
+                        <Link
+                            to="/contact"
                             onClick={() => {
                                 setActive("contact");
                                 setIsOpen(false);
@@ -166,7 +167,7 @@ export default function Navbar() {
                             className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
                         >
                             Contact
-                        </a>
+                        </Link>
 
                         {/* Copyright Text */}
                         <div className="mt-8 text-gray-500 text-[12px] font-light">
