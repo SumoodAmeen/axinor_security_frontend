@@ -4,12 +4,12 @@ import WarningIcon from '../../assets/warning.svg';
 
 export default function ContactForm() {
     return (
-        <section className="bg-[#101010] py-20 flex justify-center items-center min-h-screen">
+        <section className="bg-[#101010] py-20 flex justify-center items-center min-h-screen px-4">
             {/* Main Container */}
-            <div className="w-[1300px] h-[844px] bg-[#1C1C1C] rounded-[30px] px-6 py-4 pt-10 flex flex-row gap-12 items-start shadow-2xl border border-white/5">
+            <div className="w-full max-w-[90%] md:w-[1300px] md:h-[844px] bg-[#1C1C1C] rounded-[20px] md:rounded-[30px] px-4 md:px-6 py-6 md:py-4 md:pt-10 flex flex-row gap-12 items-start shadow-2xl border border-white/5">
 
-                {/* Map Section - Left Side */}
-                <div className="flex flex-col shrink-0 space-y-2">
+                {/* Map Section - Left Side - Hidden on Mobile */}
+                <div className="hidden md:flex flex-col shrink-0 space-y-2">
                     <h2 className="text-[24px] font-heading font-bold text-white mb-6 pl-2">
                         Visit Our Office
                     </h2>
@@ -37,48 +37,48 @@ export default function ContactForm() {
 
                 {/* Form Section - Right Side */}
                 <div className="flex flex-col flex-grow pt-2">
-                    <h2 className="text-[24px] font-heading font-bold text-[#EB0000] mb-4">
+                    <h2 className="text-[20px] md:text-[24px] font-heading font-bold text-[#EB0000] mb-3 md:mb-4">
                         Send Us a Message
                     </h2>
-                    <p className="text-[#F5F5F5] text-[16px] mb-8">
+                    <p className="text-[#F5F5F5] text-[14px] md:text-[16px] mb-6 md:mb-8">
                         Fill out the form and our team will get back to you shortly.
                     </p>
 
-                    <form className="space-y-8 w-full">
-                        <div className="grid grid-cols-2 gap-5">
+                    <form className="space-y-5 md:space-y-8 w-full">
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
                             {/* Full Name */}
                             <div className="space-y-2">
-                                <label className="text-[#F5F5F5] text-[16px] tracking-wider font-light">Full Name</label>
+                                <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Full Name</label>
                                 <input
                                     type="text"
-                                    className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-4 py-3 text-white text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
+                                    className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
                                 />
                             </div>
 
                             {/* Phone Number */}
                             <div className="space-y-2">
-                                <label className="text-[#F5F5F5] text-[16px] tracking-wider font-light">Phone Number</label>
+                                <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Phone Number</label>
                                 <input
                                     type="tel"
-                                    className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-4 py-3 text-white text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
+                                    className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
                                 />
                             </div>
                         </div>
 
                         {/* Email */}
                         <div className="space-y-2">
-                            <label className="text-[#F5F5F5] text-[16px] tracking-wider font-light">E-mail</label>
+                            <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">E-mail</label>
                             <input
                                 type="email"
-                                className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-4 py-3 text-white text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
+                                className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
                             />
                         </div>
 
                         {/* Inquiry Type */}
                         <div className="space-y-2">
-                            <label className="text-[#F5F5F5] text-[16px] tracking-wider font-light">Select Inquiry Type</label>
+                            <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Select Inquiry Type</label>
                             <div className="relative">
-                                <select className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-4 py-3 text-white text-base appearance-none focus:outline-none focus:border-red-600 transition cursor-pointer">
+                                <select className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base appearance-none focus:outline-none focus:border-red-600 transition cursor-pointer">
                                     <option>General Inquiry</option>
                                     <option>Course Details</option>
                                     <option>Business Partnership</option>
@@ -92,11 +92,11 @@ export default function ContactForm() {
 
                         {/* Message */}
                         <div className="space-y-2">
-                            <label className="text-[#F5F5F5] text-[16px] tracking-wider font-light">Message</label>
+                            <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Message</label>
                             <textarea
-                                rows="4"
+                                rows="3"
                                 placeholder="Type any message"
-                                className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-4 py-3 text-white text-base focus:outline-none focus:border-red-600 transition resize-none placeholder-gray-600"
+                                className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition resize-none placeholder-gray-600 md:rows-4"
                             ></textarea>
                         </div>
 
