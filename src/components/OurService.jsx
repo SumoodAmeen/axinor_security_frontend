@@ -67,30 +67,27 @@ export default function OurServices() {
 
 
         {/* Heading */}
-        <h2 className="text-center text-white text-[22px] md:text-[38px] font-heading leading-[1.2] mb-4">
-          Comprehensive <span className="text-[#EB0000]">Cybersecurity Solutions</span>
-        </h2>
-        <h2 className="text-center text-white text-[22px] md:text-[38px] font-heading leading-[1.2] mb-10">
-          <span className="text-[#EB0000]">for Individuals</span> and Businesses
+        <h2 className="text-center text-white text-[22px] md:text-[38px] font-heading leading-[1.2] mb-4 w-[400px] md:w-[996px] relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:mx-auto">
+          Comprehensive <span className="text-[#EB0000]">Cybersecurity Solutions for Individuals</span> and Businesses
         </h2>
 
-        <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 max-w-[740px] mx-auto mb-16 leading-relaxed">
+        <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 w-[364px] md:w-[740px] mb-16 leading-relaxed relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:mx-auto">
           In today's connected world, security is more than a need it's a responsibility. Our services are
           designed to strengthen individuals and organizations against evolving cyber threats.
         </p>
 
         <div className="grid grid-cols-1 lg:grid-cols-[60%_40%] gap-10 items-start">
           {/* Left List */}
-          <div className="space-y-2 md:space-y-4 w-[100%] md:-ml-16">
+          <div className="space-y-2 md:space-y-4 w-[370px] md:w-[100%] md:-ml-16 relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0">
             {services.map((s, idx) => (
               <div key={s.id}>
                 <button
                   onClick={() => setActiveService(activeService === idx ? null : idx)}
-                  className="w-full flex justify-between text-left py-3 px-2 md:py-6 md:px-4 bg-transparent hover:bg-white/2 transition rounded-md"
+                  className="w-full flex justify-between text-left py-3 px-0 md:py-6 md:px-4 bg-transparent hover:bg-white/2 transition rounded-md"
                   aria-expanded={activeService === idx}
                 >
                   <div className="flex-1">
-                    <div className="text-white text-[13px] md:text-[25px] font-[400] leading-snug md:leading-normal">{s.id}. {s.title}</div>
+                    <div className="text-white text-[15px] md:text-[25px] font-[400] leading-snug md:leading-normal">{s.id}. {s.title}</div>
                     {activeService === idx && (
                       <>
                         <div className="text-gray-400 text-[14px] md:text-sm mt-2">
