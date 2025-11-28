@@ -41,7 +41,7 @@ export default function Contact() {
                 </div>
 
                 {/* heading */}
-                <h2 className="text-2xl md:text-[38px] font-heading leading-tight text-white mb-6">
+                <h2 className="text-[22px] md:text-[38px] font-heading leading-tight text-white mb-6">
                     <span>Get in Touch</span>
                     {' '}
                     <span className="text-[#EB0000]">With Us</span>
@@ -97,3 +97,4 @@ export default function Contact() {
         </section>
     );
 }
+

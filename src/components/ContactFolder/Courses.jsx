@@ -16,6 +16,7 @@ export default function HeroSection() {
                 }}
             />
 
+
             {/* Dark Overlay */}
             <div className="absolute inset-0 bg-black/15 md:bg-black/50" />
 

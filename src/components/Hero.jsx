@@ -102,14 +102,14 @@ export default function Hero() {
       <div className="relative z-20 max-w-6xl mx-auto px-6 py-20 md:pt-[300px] md:pb-[150px]">
         <div className="flex items-center justify-center mb-4 md:mb-6">
           <div className="w-24 md:w-24 h-[1px] md:h-[2px] mr-2 md:mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
-          <div className="inline-flex items-center justify-center px-1 border-[1.5px] md:border-[2px] border-white/30 text-[10px] md:text-[12px] rounded-[8px] md:rounded-[10px] text-white/90 w-[90px] md:w-[111px] h-[22px] md:h-[26px]">
+          <div className="inline-flex items-center justify-center px-1 border-[1.5px] md:border-[2px] border-white/30 text-[9.23px] md:text-[12px] rounded-[8px] md:rounded-[10px] text-white/90 w-[85.38px] md:w-[111px] h-[20px] md:h-[26px]">
             Hack For Good
           </div>
 
           <div className="w-24 md:w-24 h-[1px] md:h-[2px] ml-2 md:ml-4" style={{ background: 'linear-gradient(to left, transparent, rgba(255,255,255,0.6))' }} />
         </div>
 
-        <h1 className="mx-auto text-white text-[24px] md:text-[58px] leading-[30px] md:leading-[70px] font-heading">
+        <h1 className="mx-auto w-[362px] md:w-[899px] text-white text-[28px] md:text-[58px] leading-[34px] md:leading-[70px] font-heading">
           <span className="block">Where Cybersecurity</span>
           <span className="block">Skills Meet <span className="text-[#EB0000]">Real</span></span>
           <span className="block">
@@ -117,18 +117,18 @@ export default function Hero() {
           </span>
         </h1>
 
-        <p className="mt-6 md:mt-8 text-[#F5F5F5] max-w-full md:max-w-[711px] mx-auto leading-relaxed text-[14px] md:text-[18px] font-light px-2 md:px-0">
+        <p className="mt-6 md:mt-8 text-[#F5F5F5] max-w-full md:w-[731px] w-[353px] mx-auto leading-relaxed text-[16px] md:text-[18px] font-light px-2 md:px-0">
           Cybercrime never sleeps and neither do we. Join a new wave of professionals trained to predict, prevent,
           and outsmart online threats through real-world projects and expert mentorship.
         </p>
 
         <div className="mt-8 md:mt-12 flex flex-row items-center justify-center gap-3 md:gap-6">
-          <button className="flex items-center justify-center px-3 md:px-8 py-3 rounded-xl border border-white text-[13px] md:text-[18px] text-white font-medium hover:bg-white hover:text-black transition w-[140px] md:w-[179px] h-[45px]">
+          <button className="flex items-center justify-center px-3 md:px-8 py-3 rounded-xl border border-white text-[14px] md:text-[18px] text-white font-medium hover:bg-white hover:text-black transition w-[139px] md:w-[179px] h-[40px] md:h-[45px]">
             Get Started
           </button>
 
 
-          <button className="flex items-center justify-center px-2 md:px-1 py-3 rounded-xl bg-white text-black text-[13px] md:text-[18px] font-[500] shadow-md hover:translate-y-[-2px] transition-transform w-[180px] md:w-[240px] h-[45px]">
+          <button className="flex items-center justify-center px-2 md:px-1 py-3 rounded-xl bg-white text-black text-[14px] md:text-[18px] font-[500] shadow-md hover:translate-y-[-2px] transition-transform w-[186px] md:w-[240px] h-[40px] md:h-[45px]">
             Explore Our Courses
           </button>
         </div>
@@ -136,13 +136,13 @@ export default function Hero() {
         {/* Social Icons */}
         <div className="mt-8 md:mt-10 flex items-center justify-center gap-5 md:gap-6">
           <a href="#" className="hover:opacity-90 transition hover:scale-110 duration-300">
-            <img src={InstagramIcon} alt="Instagram" className="w-6 h-6 md:w-7 md:h-7 opacity-90 hover:opacity-100" />
+            <img src={InstagramIcon} alt="Instagram" className="w-[30px] h-[30px] md:w-7 md:h-7 opacity-90 hover:opacity-100" />
           </a>
           <a href="#" className="hover:opacity-90 transition hover:scale-110 duration-300">
-            <img src={LinkedinIcon} alt="LinkedIn" className="w-6 h-6 md:w-7 md:h-7 opacity-90 hover:opacity-100" />
+            <img src={LinkedinIcon} alt="LinkedIn" className="w-[30px] h-[30px] md:w-7 md:h-7 opacity-90 hover:opacity-100" />
           </a>
           <a href="#" className="hover:opacity-90 transition hover:scale-110 duration-300">
-            <img src={FacebookIcon} alt="Facebook" className="w-6 h-6 md:w-7 md:h-7 opacity-90 hover:opacity-100" />
+            <img src={FacebookIcon} alt="Facebook" className="w-[30px] h-[30px] md:w-7 md:h-7 opacity-90 hover:opacity-100" />
           </a>
         </div>
       </div>

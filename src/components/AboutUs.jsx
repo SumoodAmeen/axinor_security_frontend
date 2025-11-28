@@ -144,10 +144,10 @@ export default function AboutUs() {
             </div>
 
             {/* Heading */}
-            <h2 className="text-white text-xl md:text-[38px] font-heading leading-[1.2] mb-4">
+            <h2 className="text-white text-[22px] md:text-[38px] font-heading leading-[1.2] mb-4">
                 Empowering the <span className="text-[#EB0000]">Next Generation</span>
             </h2>
-            <h2 className="text-white text-xl md:text-[38px] font-heading leading-[1.2] mb-6 md:mb-10">
+            <h2 className="text-white text-[22px] md:text-[38px] font-heading leading-[1.2] mb-6 md:mb-10">
                 of Cyber Defenders
             </h2>
 

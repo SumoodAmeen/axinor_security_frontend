@@ -41,7 +41,7 @@ export default function Membership() {
                     </div>
                 </div>
 
-                <h2 className="text-center text-white text-xl md:text-[38px] font-heading leading-tight mb-4">
+                <h2 className="text-center text-white text-[22px] md:text-[38px] font-heading leading-tight mb-4">
                     Unlock Exclusive <span className="text-[#EB0000]">Cybersecurity</span> Benefits
                 </h2>
 

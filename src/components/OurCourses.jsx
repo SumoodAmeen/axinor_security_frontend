@@ -44,15 +44,12 @@ export default function ContactStyled() {
                 </div>
 
                 {/* Heading */}
-                <h2 className="text-center text-white text-xl md:text-[40px] font-heading leading-tight md:leading-[50px] mb-4 md:mb-6">
-                    Training Designed for
-                    <br />
-                    the Next Generation of
-                    <br />
-                    <span className="text-[#EB0000]">Cyber Experts</span>
+                <h2 className="text-center text-white text-[22px] md:text-[40px] font-heading leading-tight md:leading-[50px] mb-4 md:mb-6 w-full md:w-[900px] mx-auto">
+                    Training Designed for the Next Generation of
+                    <span className="text-[#EB0000]"> Cyber Experts</span>
                 </h2>
 
-                <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 max-w-2xl mx-auto mb-8 md:mb-12 leading-[22px] md:leading-[26px] px-4 md:px-0">
+                <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 w-[377px] md:w-[717px] mb-8 md:mb-12 leading-[22px] md:leading-[26px] md:px-0 relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:mx-auto">
                     A complete learning journey built to transform curious learners into confident cybersecurity professionals ready to secure the digital future.
                 </p>
 
@@ -61,22 +58,22 @@ export default function ContactStyled() {
                     {[0, 1].map((i) => (
                         <div
                             key={i}
-                            className="bg-[#242323] backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden shadow-2xl h-auto md:h-[529px] w-full md:max-w-[420px]"
+                            className="bg-[#242323] backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden shadow-2xl h-[389.49px] md:h-[529px] w-[310px] md:w-[420px]"
                         >
                             <div className="p-3">
                                 {/* image */}
                                 <div className="rounded-md overflow-hidden mb-4 md:mb-6 border border-white/10">
-                                    <img src={CardImg} alt="course" className="w-full h-[200px] md:w-[400px] md:h-[296px] object-cover" />
+                                    <img src={CardImg} alt="course" className="w-[295.24px] h-[217.94px] md:w-[400px] md:h-[296px] object-cover" />
                                 </div>
 
-                                <div className="flex items-start justify-between gap-2 md:gap-4">
+                                <div className="flex items-start justify-between gap-0 md:gap-0">
                                     <div className="flex-1 space-y-1 md:space-y-3">
-                                        <h4 className="text-white w-full text-[16px] md:text-[20px] leading-[20px] md:leading-normal md:w-[254px]">Ethical Hacking & Penetration Testing</h4>
+                                        <h4 className="text-white w-full text-[14px] md:text-[20px] leading-[20px] md:leading-normal md:w-[254px]">Ethical Hacking & Penetration Testing</h4>
                                         <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5]/30 opacity-70 mt-1 mb-1 md:mt-2 md:mb-2"></div>
-                                        <p className="text-gray-400 text-[14px] md:text-[18px] mt-1 md:mt-2 whitespace-nowrap">Level: Intermediate–Advanced</p>
+                                        <p className="text-gray-400 text-[13.27px] md:text-[18px] mt-1 md:mt-2 whitespace-nowrap">Level: Intermediate–Advanced</p>
                                     </div>
 
-                                    <div className="text-gray-400 text-[12px] md:text-[14px] text-right whitespace-nowrap">Duration: 5 Months</div>
+                                    <div className="text-gray-400 text-[11px] md:text-[14px] text-right whitespace-nowrap w-auto -ml-[30px] md:-ml-[160px]">Duration: 5 Months</div>
                                 </div>
 
                                 <div className="h-px bg-white/6 my-3 md:my-4" />
