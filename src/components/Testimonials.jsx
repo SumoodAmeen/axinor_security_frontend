@@ -118,9 +118,9 @@ export default function Testimonials() {
               <div className="relative">
                 {/* Navigation */}
                 <div className="flex items-center gap-6 mb-12">
-                  <button onClick={prev} className="w-[34px] h-[30px] rounded-md border border-white/20 flex items-center justify-center text-white/90 hover:bg-white/10 transition-colors">🡠</button>
+                  <button onClick={prev} className="w-[34px] h-[30px] rounded-md border border-white/20 flex items-center justify-center text-white/90 hover:bg-white hover:text-black transition-colors">🡠</button>
                   <div className="text-white/80">{index + 1}/{testimonials.length}</div>
-                  <button onClick={next} className="w-[34px] h-[30px] rounded-md border border-white/30 flex items-center justify-center text-white/90 hover:bg-white/10 transition-colors">🡢</button>
+                  <button onClick={next} className="w-[34px] h-[30px] rounded-md border border-white/30 flex items-center justify-center text-white/90 hover:bg-white hover:text-black transition-colors">🡢</button>
                 </div>
 
                 {/* Avatar */}
@@ -140,7 +140,7 @@ export default function Testimonials() {
                   </p>
 
                   <div className="mt-6 text-gray-400">
-                    — <span className="text-gray-400 font-semibold">{testimonials[index].name}</span>, {testimonials[index].role}
+                    — <span className="text-gray-400 font-semibold">{testimonials[index].name}</span>, <span className="ml-3">{testimonials[index].role}</span>
                   </div>
                 </div>
               </div>

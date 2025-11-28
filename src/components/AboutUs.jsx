@@ -113,9 +113,9 @@ export default function AboutUs() {
             {/* Red Background Glow */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden">
                 <div
-                    className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full md:w-[1200px] h-[700px] opacity-40 blur-[90px]"
+                    className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full md:w-[1350px] h-[550px] opacity-40 blur-[90px]"
                     style={{
-                        background: "radial-gradient(circle, rgba(255,0,0,0.45), transparent 70%)",
+                        background: "radial-gradient(circle, rgba(255, 0, 0, 0.8), transparent 70%)",
                     }}
                 />
 
@@ -152,7 +152,7 @@ export default function AboutUs() {
             </h2>
 
             {/* Animated Description */}
-            <AnimatedParagraph text={paragraphText} className="text-[18px] md:text-[24px] w-full md:w-[900px] leading-[22px] md:leading-[40px] px-4 mb-8 md:mb-16" />
+            <AnimatedParagraph text={paragraphText} className="text-[18px] md:text-[24px] w-full md:w-[1119px] leading-[22px] md:leading-[40px] px-4 mb-8 md:mb-16" />
 
             {/* Stats */}
             <div className="relative z-10 max-w-5xl mx-auto px-6 w-full md:w-[1080px] h-auto md:h-[179px]">
@@ -173,21 +173,21 @@ export default function AboutUs() {
                 </div>
 
                 {/* Desktop: 3 stats in a row */}
-                <div className="hidden md:flex bg-[#F5F5F5]/10 opacity-[0.7] rounded-xl p-6 items-center justify-between text-center backdrop-blur-sm">
+                <div className="hidden md:flex bg-white/10 rounded-xl p-6 items-center justify-between text-center backdrop-blur-sm">
                     <div className="flex-1">
                         <div className="text-[65px] text-white font-[600]">7+</div>
                         <div className="text-[16px] text-gray-300 mt-2">Experience In Cyber Security</div>
                     </div>
 
                     {/* separator */}
-                    <div className="w-px h-28 bg-white mx-4" />
+                    <div className="w-px h-32 bg-white/20 mx-4" />
 
                     <div className="flex-1">
                         <div className="text-[65px] text-white font-[600]">7+</div>
                         <div className="text-[16px] text-gray-300 mt-2">Expert Instructors</div>
                     </div>
 
-                    <div className="w-px h-28 bg-white mx-4" />
+                    <div className="w-px h-32 bg-white/20 mx-4" />
 
                     <div className="flex-1">
                         <div className="text-[65px] text-white font-[600]">7+</div>

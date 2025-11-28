@@ -1,5 +1,6 @@
 import React from 'react';
 import cardBgImage from '../assets/Group_228.webp';
+import pointIcon from '../assets/point.svg';
 
 export default function Membership() {
     return (
@@ -10,9 +11,9 @@ export default function Membership() {
             {/* Red Background Glow - matching AboutUs section */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden">
                 <div
-                    className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full md:w-[1200px] h-[700px] opacity-40 blur-[90px]"
+                    className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full md:w-[1200px] h-[550px] opacity-40 blur-[90px]"
                     style={{
-                        background: "radial-gradient(circle, rgba(255,0,0,0.45), transparent 70%)",
+                        background: "radial-gradient(circle, rgba(255, 0, 0, 0.98), transparent 80%)",
                     }}
                 />
 
@@ -55,7 +56,7 @@ export default function Membership() {
                     <img
                         src={cardBgImage}
                         alt="stacked-cards-bg"
-                        className="pointer-events-none absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-100 blur-sm hidden md:block"
+                        className="pointer-events-none absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 hidden md:block"
                         style={{
                             width: '100%',
                             maxWidth: 900,
@@ -65,7 +66,7 @@ export default function Membership() {
                     />
 
                     {/* OUTER FRAME: creates the thin black border/padding seen in the design */}
-                    <div className="p-[5px] md:p-[8px] bg-black rounded-2xl w-full max-w-[280px] md:max-w-[450px] h-auto min-h-[420px] md:min-h-[544px]" style={{ zIndex: 10 }}>
+                    <div className="p-[5px] md:p-[8px] bg-[#101010] rounded-2xl border border-[#F5F5F5]/30 w-full max-w-[280px] md:max-w-[450px] h-auto min-h-[420px] md:min-h-[544px]" style={{ zIndex: 10 }}>
 
                         {/* INNER CARD: gradient panel that sits inside the padded frame */}
                         <div
@@ -91,7 +92,7 @@ export default function Membership() {
                             <div
                                 className="absolute inset-0 -z-10"
                                 style={{
-                                    background: 'linear-gradient(135deg, rgba(255, 0, 0, 0.91) 0%, rgba(0,0,0,0.85) 45%)',
+                                    background: 'linear-gradient(145deg, rgba(255, 0, 0, 1) 0%, rgba(16, 16, 16) 50%)',
                                 }}
                             />
 
@@ -132,19 +133,19 @@ export default function Membership() {
                                 {/* Features */}
                                 <ul className="space-y-3 md:space-y-6 text-gray-200 text-[11px] md:text-sm">
                                     <li className="flex items-start gap-2 md:gap-3">
-                                        <span className="flex items-center justify-center w-4 h-4 md:w-6 md:h-6 rounded-full bg-white/10 text-white text-[10px] md:text-[14px] flex-shrink-0">✓</span>
+                                        <img src={pointIcon} alt="check" className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0" />
                                         <span>Access to private WhatsApp community</span>
                                     </li>
                                     <li className="flex items-start gap-2 md:gap-3">
-                                        <span className="flex items-center justify-center w-4 h-4 md:w-6 md:h-6 rounded-full bg-white/10 text-white text-[10px] md:text-[14px] flex-shrink-0">✓</span>
+                                        <img src={pointIcon} alt="check" className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0" />
                                         <span>Weekly cybersecurity tips & threat alerts</span>
                                     </li>
                                     <li className="flex items-start gap-2 md:gap-3">
-                                        <span className="flex items-center justify-center w-4 h-4 md:w-6 md:h-6 rounded-full bg-white/10 text-white text-[10px] md:text-[14px] flex-shrink-0">✓</span>
+                                        <img src={pointIcon} alt="check" className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0" />
                                         <span>Free study materials and cheat sheets</span>
                                     </li>
                                     <li className="flex items-start gap-2 md:gap-3">
-                                        <span className="flex items-center justify-center w-4 h-4 md:w-6 md:h-6 rounded-full bg-white/10 text-white text-[10px] md:text-[14px] flex-shrink-0">✓</span>
+                                        <img src={pointIcon} alt="check" className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0" />
                                         <span>Priority enrollment for new courses</span>
                                     </li>
                                 </ul>

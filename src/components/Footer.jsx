@@ -10,7 +10,7 @@ import LocationIcon from '../assets/location.svg';
 export default function Footer() {
   return (
     <footer className="bg-[#0C0C0C] pt-16 pb-8 border-t border-white/5 -mt-10 relative z-0">
-      <div className="max-w-7xl mx-auto px-4">
+      <div className="max-w-[1400px] mx-auto px-4">
 
         {/* Top Section */}
         {/* Top Section */}
@@ -21,7 +21,7 @@ export default function Footer() {
             <img
               src={logo}
               alt="Axinor Logo"
-              className="h-[40px] w-auto md:h-[50px] md:w-[185px] mb-6 object-contain opacity-90"
+              className="h-[40px] w-auto md:h-[50px] md:w-[185px] mb-6 object-contain"
             />
 
             <p className="text-gray-400 text-[16px] leading-relaxed max-w-[573px]">
@@ -92,17 +92,17 @@ export default function Footer() {
 
 
 
+          {/* Copyright */}
+          <p className="text-gray-500  flex text-sm">
+            © {new Date().getFullYear()} Axinor Technologies. All rights reserved.
+          </p>
+
           {/* Terms / Privacy */}
-          <div className="text-gray-500 text-sm flex gap-4">
+          <div className="text-gray-500 text-sm gap-4  text-center">
             <a href="#" className="hover:text-white transition">Terms & Condition</a>
             <span>/</span>
             <a href="#" className="hover:text-white transition">Privacy Policy</a>
           </div>
-
-          {/* Copyright */}
-          <p className="text-gray-500 text-sm text-center">
-            © {new Date().getFullYear()} Axinor Technologies. All rights reserved.
-          </p>
 
         </div>
       </div>

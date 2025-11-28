@@ -48,7 +48,7 @@ export default function Contact() {
                 </h2>
 
                 {/* short description */}
-                <p className="max-w-md mx-auto font-light text-gray-300 text-[14px] md:text-[16px] mb-8 leading-relaxed">
+                <p className="max-w-[501px] mx-auto font-light text-gray-300 text-[14px] md:text-[16px] mb-8 leading-relaxed">
                     Have questions about a course or need help securing your organization? Reach out to our team will guide you .
                 </p>
 
@@ -64,7 +64,7 @@ export default function Contact() {
                         <span className="w-[32px] h-[30px] md:w-[37px] md:h-[34px] rounded-xl border border-black/10 bg-black flex items-center justify-center">
                             <svg
                                 xmlns="http://www.w3.org/2000/svg"
-                                className="w-3.5 h-3.5 md:w-4 md:h-4 text-white transition-transform duration-300 group-hover:rotate-45"
+                                className="w-3.5 h-3.5 md:w-5 md:h-5 text-white transition-transform duration-300 group-hover:rotate-45"
                                 fill="none"
                                 viewBox="0 0 24 24"
                                 stroke="currentColor"
