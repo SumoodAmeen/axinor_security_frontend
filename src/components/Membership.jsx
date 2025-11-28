@@ -41,11 +41,11 @@ export default function Membership() {
                     </div>
                 </div>
 
-                <h2 className="text-center text-white text-[22px] md:text-[38px] font-heading leading-tight mb-4">
+                <h2 className="text-center text-white text-[22px] md:text-[38px] font-heading leading-tight mb-4 w-[400px] md:w-auto relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:mx-auto">
                     Unlock Exclusive <span className="text-[#EB0000]">Cybersecurity</span> Benefits
                 </h2>
 
-                <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 max-w-2xl mx-auto mb-8 md:mb-12 px-4 leading-relaxed">
+                <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 w-[364px] md:w-[750px] mb-8 md:mb-12 leading-relaxed relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:mx-auto">
                     Gain access to exclusive resources, community updates, real-time alerts, and member-only cybersecurity insights.
                 </p>
 
@@ -66,7 +66,7 @@ export default function Membership() {
                     />
 
                     {/* OUTER FRAME: creates the thin black border/padding seen in the design */}
-                    <div className="p-[5px] md:p-[8px] bg-[#101010] rounded-2xl border border-[#F5F5F5]/30 w-full max-w-[280px] md:max-w-[450px] h-auto min-h-[420px] md:min-h-[544px]" style={{ zIndex: 10 }}>
+                    <div className="p-[5px] md:p-[8px] bg-[#101010] rounded-2xl border border-[#F5F5F5]/30 w-[309.49px] md:w-[450px] h-[387.49px] md:min-h-[544px]" style={{ zIndex: 10 }}>
 
                         {/* INNER CARD: gradient panel that sits inside the padded frame */}
                         <div
@@ -115,14 +115,14 @@ export default function Membership() {
 
 
                                 {/* Title */}
-                                <div className="text-[#F5F5F5] py-1 md:py-4 text-[14px] md:text-[20px]">
+                                <div className="text-[#F5F5F5] py-1 md:py-4 text-[13.74px] md:text-[20px]">
                                     Axinor Security Membership
                                 </div>
 
                                 {/* Price */}
                                 <div className="flex items-baseline justify-between">
                                     <div className="flex items-baseline gap-1 md:gap-2">
-                                        <div className="text-[40px] md:text-[64px] text-white/90 font-semibold leading-none">₹ 350</div>
+                                        <div className="text-[43.97px] md:text-[64px] text-white/90 font-semibold leading-none">₹ 350</div>
                                         <div className="text-[10px] md:text-sm text-white/70">/ month</div>
                                     </div>
                                 </div>
@@ -131,7 +131,7 @@ export default function Membership() {
                                 <div className="w-full h-[1px] bg-white/10" />
 
                                 {/* Features */}
-                                <ul className="space-y-3 md:space-y-6 text-gray-200 text-[11px] md:text-sm">
+                                <ul className="space-y-3 md:space-y-6 text-gray-200 text-[10px] md:text-sm">
                                     <li className="flex items-start gap-2 md:gap-3">
                                         <img src={pointIcon} alt="check" className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0" />
                                         <span>Access to private WhatsApp community</span>
@@ -152,7 +152,7 @@ export default function Membership() {
 
                                 {/* Button */}
                                 <div>
-                                    <button className="group flex items-center justify-between bg-white text-black px-1 py-[2px] md:py-[3px] rounded-[8px] md:rounded-[9px] w-[120px] md:w-[179px] h-[32px] md:h-[40px] text-[13px] md:text-[18px] hover:bg-gray-100 transition">
+                                    <button className="group flex items-center justify-between bg-white text-black px-1 py-[2px] md:py-[3px] rounded-[8px] md:rounded-[9px] w-[122.98px] md:w-[179px] h-[27.48px] md:h-[40px] text-[13px] md:text-[18px] hover:bg-gray-100 transition">
                                         <span className="px-1 md:px-2">Get Started</span>
                                         <span className="w-6 h-6 md:w-8 md:h-8 flex items-center justify-center rounded-[7px] md:rounded-[9px] border border-black/10 bg-black">
                                             <svg
