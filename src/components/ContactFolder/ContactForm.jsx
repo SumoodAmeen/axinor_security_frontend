@@ -51,7 +51,7 @@ export default function ContactForm() {
                                 <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Full Name</label>
                                 <input
                                     type="text"
-                                    className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
+                                    className="w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
                                 />
                             </div>
 
@@ -60,7 +60,7 @@ export default function ContactForm() {
                                 <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Phone Number</label>
                                 <input
                                     type="tel"
-                                    className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
+                                    className="w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
                                 />
                             </div>
                         </div>
@@ -70,15 +70,15 @@ export default function ContactForm() {
                             <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">E-mail</label>
                             <input
                                 type="email"
-                                className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
+                                className="w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
                             />
                         </div>
 
                         {/* Inquiry Type */}
-                        <div className="space-y-2">
+                        <div className="space-y-6">
                             <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Select Inquiry Type</label>
                             <div className="relative">
-                                <select className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base appearance-none focus:outline-none focus:border-red-600 transition cursor-pointer">
+                                <select className="w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base appearance-none focus:outline-none focus:border-red-600 transition cursor-pointer">
                                     <option>General Inquiry</option>
                                     <option>Course Details</option>
                                     <option>Business Partnership</option>
@@ -96,7 +96,7 @@ export default function ContactForm() {
                             <textarea
                                 rows="3"
                                 placeholder="Type any message"
-                                className="w-full bg-[#1A1A1A] border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition resize-none placeholder-gray-600 md:rows-4"
+                                className="w-full md:w-full md:h-[130px] bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition resize-none placeholder-gray-600 md:rows-4"
                             ></textarea>
                         </div>
 

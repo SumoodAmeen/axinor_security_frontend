@@ -52,15 +52,15 @@ export default function Footer() {
 
               <ul className="space-y-4 text-gray-400 text-sm">
                 <li className="flex items-center gap-3">
-                  <img src={LocationIcon} alt="Location" className="w-[18px] h-[18px] brightness-0 invert" />
+                  <img src={LocationIcon} alt="Location" className="w-[15px] h-[15px] brightness-0 invert" />
                   Kozhikode, Kerala
                 </li>
                 <li className="flex items-center gap-3">
-                  <img src={CallIcon} alt="Phone" className="w-[18px] h-[18px] brightness-0 invert" />
+                  <img src={CallIcon} alt="Phone" className="w-[15px] h-[15px] brightness-0 invert" />
                   +91 987543322
                 </li>
                 <li className="flex items-center gap-3">
-                  <img src={MailIcon} alt="Mail" className="w-[18px] h-[18px] brightness-0 invert" />
+                  <img src={MailIcon} alt="Mail" className="w-[15px] h-[15px] brightness-0 invert" />
                   Axinor@gmail
                 </li>
               </ul>

@@ -8,11 +8,11 @@ export default function ContactUsSection() {
     return (
         <section className="relative bg-[#101010] min-h-screen flex flex-col items-center justify-center py-20 overflow-hidden">
             {/* Background Nodes - Left Side */}
-            <div className="absolute top-0 left-0 h-full w-full md:w-1/2 pointer-events-none overflow-hidden">
+            <div className="absolute top-0 left-0 h-full w-[80%] md:w-[40%] pointer-events-none overflow-hidden">
                 <img
                     src={NodesImage}
                     alt="Nodes"
-                    className="nodes-image w-full h-full object-cover opacity-30 md:opacity-40"
+                    className="nodes-image w-full h-full object-cover opacity-70 md:opacity-70"
                     style={{
                         maskImage: 'linear-gradient(to right, black 0%, transparent 100%)',
                         WebkitMaskImage: 'linear-gradient(to right, black 0%, transparent 100%)'
@@ -22,10 +22,10 @@ export default function ContactUsSection() {
 
             {/* Red Gradient - Top Left */}
             <div
-                className="absolute top-0 left-0 w-[300px] h-[300px] md:w-[600px] md:h-[600px] pointer-events-none"
+                className="absolute top-0 left-0 w-[300px] h-[300px] md:w-[150px] md:h-[700px] pointer-events-none"
                 style={{
-                    background: 'radial-gradient(circle at top left, rgba(238, 27, 27, 0.25), transparent 70%)',
-                    filter: 'blur(60px)',
+                    background: 'radial-gradient(circle at top left, rgba(255, 0, 0, 0.59), transparent 70%)',
+                    filter: 'blur(80px)',
                 }}
             />
 
@@ -36,7 +36,7 @@ export default function ContactUsSection() {
                 <div className="flex justify-center mb-8">
                     <div className="inline-flex items-center">
                         <div className="w-24 md:w-24 h-[2px] bg-gradient-to-r from-transparent to-white/40 mr-4" />
-                        <div className="px-4 py-1 rounded-xl border border-white/20 text-white/80 text-[12px] md:text-[12px] tracking-wide">
+                        <div className="px-4 py-1 rounded-xl border-[2px] border-white/40 text-white/80 text-[12px] md:text-[12px] tracking-wide">
                             Contact Us
                         </div>
                         <div className="w-24 md:w-24 h-[2px] bg-gradient-to-l from-transparent to-white/40 ml-4" />
@@ -58,7 +58,7 @@ export default function ContactUsSection() {
                 {/* Cards Grid */}
                 <div className="flex flex-col md:flex-row justify-center gap-6 flex-wrap">
                     {/* Call Us Card */}
-                    <div className="bg-[#242323] border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
+                    <div className="bg-[#242323]/60 border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
                         <div className="flex items-center gap-3 mb-6">
                             <img src={CallIcon} alt="Call" className="w-5 h-5 md:w-6 md:h-6" />
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Call Us At</p>
@@ -73,7 +73,7 @@ export default function ContactUsSection() {
                     </div>
 
                     {/* Mail Us Card */}
-                    <div className="bg-[#242323] border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
+                    <div className="bg-[#242323]/60 border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
                         <div className="flex items-center gap-3 mb-6">
                             <img src={MailIcon} alt="Mail" className="w-5 h-5 md:w-6 md:h-6" />
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Mail Us At</p>
@@ -86,12 +86,12 @@ export default function ContactUsSection() {
                     </div>
 
                     {/* Find Us Card */}
-                    <div className="bg-[#242323] border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
+                    <div className="bg-[#242323]/60 border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
                         <div className="flex items-center gap-3 mb-6">
                             <img src={LocationIcon} alt="Location" className="w-5 h-5 md:w-6 md:h-6" />
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Find Us At</p>
                         </div>
-                        <div className="text-white text-[16px] md:text-[20px] mb-8">
+                        <div className="text-white text-[16px] md:text-[20px] mb-5">
                             7 th Floor , Hilite Business Park ,<br />
                             Tower 2<br />
                             Kozhikode , Kerala , India
@@ -99,7 +99,7 @@ export default function ContactUsSection() {
 
                         <div className="flex items-center justify-between text-[12px] md:text-[16px] text-[#F5F5F5] mt-auto">
                             <span>Open On :</span>
-                            <span className="bg-[#393939] px-2 py-0 md:px-3 md:py-0 rounded-xl text-[12px] md:text-base text-gray-300">Mon-Sat, 9 AM to 6 PM.</span>
+                            <span className="bg-[#393939] px-2 py-1 md:px-3 md:py-1 rounded-xl text-[12px] md:text-base text-gray-300">Mon-Sat, 9 AM to 6 PM.</span>
                         </div>
                     </div>
                 </div>
@@ -112,12 +112,12 @@ export default function ContactUsSection() {
 
                 @keyframes blinkNodes {
                     0%, 100% {
-                        opacity: 0.3;
-                        filter: brightness(1);
+                        opacity: 0.5;
+                        filter: brightness(1.2);
                     }
                     50% {
-                        opacity: 0.6;
-                        filter: brightness(1.3) drop-shadow(0 0 8px rgba(235, 0, 0, 0.6));
+                        opacity: 0.8;
+                        filter: brightness(1.8) drop-shadow(0 0 15px rgba(255, 0, 0, 0.9)) drop-shadow(0 0 25px rgba(235, 0, 0, 0.6));
                     }
                 }
 
