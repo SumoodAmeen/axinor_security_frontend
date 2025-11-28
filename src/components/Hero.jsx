@@ -6,25 +6,23 @@ import LinkedinIcon from '../assets/linkedin.svg';
 import FacebookIcon from '../assets/facebook.svg';
 
 export default function Hero() {
-  const rows = 20;
-  const cols = 30;
-  const total = rows * cols;
-  const cells = Array.from({ length: total }, (_, i) => i);
   const containerRef = useRef(null);
 
   useEffect(() => {
+    const container = containerRef.current;
+
     // Wait one RAF then add the 'sync-start' class in the next RAF to ensure
     // all DOM is painted then we trigger the animation start in a single frame.
     requestAnimationFrame(() => {
       // extra RAF reduces chance of stagger due to style recalculation
       requestAnimationFrame(() => {
-        containerRef.current?.classList.add('sync-start');
+        container?.classList.add('sync-start');
       });
     });
 
     // Optional: cleanup if component unmounts
     return () => {
-      containerRef.current?.classList.remove('sync-start');
+      container?.classList.remove('sync-start');
     };
   }, []);
 
