@@ -24,7 +24,7 @@ export default function Footer() {
               className="h-[40px] w-auto md:h-[50px] md:w-[185px] mb-6 object-contain"
             />
 
-            <p className="text-gray-400 text-[16px] leading-relaxed max-w-[573px]">
+            <p className="text-gray-400 md:text-[16px] text-[14px] leading-relaxed max-w-[573px]">
               At Axinor Security, we combine expert-led training with real-world
               security solutions to build skilled cyber professionals and
               strengthen the defenses of organizations across industries.

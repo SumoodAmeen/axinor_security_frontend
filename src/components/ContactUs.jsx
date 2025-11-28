@@ -48,7 +48,7 @@ export default function Contact() {
                 </h2>
 
                 {/* short description */}
-                <p className="max-w-[501px] mx-auto font-light text-gray-300 text-[14px] md:text-[16px] mb-8 leading-relaxed">
+                <p className="w-[336px] md:w-[501px] mx-auto font-light text-gray-300 text-[14px] md:text-[16px] mb-8 leading-relaxed">
                     Have questions about a course or need help securing your organization? Reach out to our team will guide you .
                 </p>
 
