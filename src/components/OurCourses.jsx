@@ -1,9 +1,11 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import Background from '../assets/Tunnel.webp';
 import CardImg from '../assets/courses_card_img.webp';
 
 // Contact section re-styled to match the provided mock (cards + contact form)
 export default function ContactStyled() {
+    const navigate = useNavigate();
     return (
         <section id="courses" className="relative py-16 md:py-20 bg-[#101010]">
             {/* BACKGROUND COLOR (bottom layer) */}
@@ -79,7 +81,10 @@ export default function ContactStyled() {
                                 <div className="h-px bg-white/6 my-3 md:my-4" />
 
                                 <div className="flex items-center justify-between">
-                                    <button className="px-3 md:px-4 py-2 w-[130px] md:w-[175px] h-[36px] md:h-[40px] rounded-xl border border-white/60 justify-center text-white text-[13px] md:text-[16px] hover:bg-white hover:text-black hover:border-black transition">
+                                    <button
+                                        onClick={() => navigate('/courses')}
+                                        className="px-3 md:px-4 py-2 w-[130px] md:w-[175px] h-[36px] md:h-[40px] rounded-xl border border-white/60 justify-center text-white text-[13px] md:text-[16px] hover:bg-white hover:text-black hover:border-black transition"
+                                    >
                                         Explore Course
                                     </button>
 
