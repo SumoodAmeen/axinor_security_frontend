@@ -82,7 +82,7 @@ export default function WhyUs() {
                                     <div
                                         className="absolute inset-0 rounded-xl pointer-events-none"
                                         style={{
-                                            boxShadow: hoveredCard === index ? '0 10px 40px rgba(139, 0, 0, 0.6), inset 0 0 0 2px rgba(139, 0, 0, 0.6)' : 'none',
+                                            boxShadow: hoveredCard === index ? '0 5px 15px rgba(139, 0, 0, 0.6), inset 0 0 0 2px rgba(139, 0, 0, 0.6)' : 'none',
                                         }}
                                     />
                                 </div>

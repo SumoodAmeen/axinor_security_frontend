@@ -55,7 +55,7 @@ export default function OurServices() {
 
             <div className="w-24 md:w-24 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
-            <div className="px-1 py-1 text-[12px] rounded-[10px] border-[2px] w-[97px] h-[26px] border-white/20 text-white/80 flex items-center justify-center">
+            <div className="px-1 py-1 text-[12px] rounded-[10px] border-[2px] w-[97px] h-[26px] border-white/40 text-white/80 flex items-center justify-center">
               Our Services
             </div>
 

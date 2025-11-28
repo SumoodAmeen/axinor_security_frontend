@@ -34,7 +34,7 @@ export default function ContactStyled() {
                     <div className="inline-flex items-center">
                         <div className="w-24 md:w-24 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
-                        <div className="text-[12px] px-1 py-1 rounded-[10px] w-[95px] h-[26px] border-[2px] border-white/20 text-white/90 flex items-center justify-center">
+                        <div className="text-[12px] px-1 py-1 rounded-[10px] w-[95px] h-[26px] border-[2px] border-white/40 text-white/90 flex items-center justify-center">
                             Our Courses
                         </div>
 
@@ -72,7 +72,7 @@ export default function ContactStyled() {
                                 <div className="flex items-start justify-between gap-2 md:gap-4">
                                     <div className="flex-1 space-y-1 md:space-y-3">
                                         <h4 className="text-white w-full text-[16px] md:text-[20px] leading-[20px] md:leading-normal md:w-[254px]">Ethical Hacking & Penetration Testing</h4>
-                                        <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5] mt-1 mb-1 md:mt-2 md:mb-2"></div>
+                                        <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5] opacity-50 mt-1 mb-1 md:mt-2 md:mb-2"></div>
                                         <p className="text-gray-400 text-[14px] md:text-[18px] mt-1 md:mt-2 whitespace-nowrap">Level: Intermediate–Advanced</p>
                                     </div>
 
@@ -82,9 +82,10 @@ export default function ContactStyled() {
                                 <div className="h-px bg-white/6 my-3 md:my-4" />
 
                                 <div className="flex items-center justify-between">
-                                    <button className="px-3 md:px-4 py-2 w-[130px] md:w-[175px] h-[36px] md:h-[40px] rounded-xl border border-white/20 justify-center text-white text-[13px] md:text-[16px] hover:bg-white/5 transition">
+                                    <button className="px-3 md:px-4 py-2 w-[130px] md:w-[175px] h-[36px] md:h-[40px] rounded-xl border border-white/60 justify-center text-white text-[13px] md:text-[16px] hover:bg-white hover:text-black hover:border-black transition">
                                         Explore Course
                                     </button>
+
                                 </div>
                             </div>
                         </div>

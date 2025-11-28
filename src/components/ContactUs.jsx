@@ -32,7 +32,7 @@ export default function Contact() {
                     <div className="inline-flex items-center">
                         <div className="w-24 md:w-24 h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
-                        <div className="text-[12px] px-1 py-1 w-[69px] h-[26px] rounded-[10px] border-[2px] border-white/20 text-white/80 flex items-center justify-center">
+                        <div className="text-[12px] px-1 py-1 w-[69px] h-[26px] rounded-[10px] border-[2px] border-white/40 text-white/80 flex items-center justify-center">
                             Contact
                         </div>
 

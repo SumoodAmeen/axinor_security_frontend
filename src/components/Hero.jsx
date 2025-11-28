@@ -125,9 +125,10 @@ export default function Hero() {
         </p>
 
         <div className="mt-8 md:mt-12 flex flex-row items-center justify-center gap-3 md:gap-6">
-          <button className="flex items-center justify-center px-3 md:px-8 py-3 rounded-xl border border-white text-[13px] md:text-[18px] text-white font-medium hover:bg-white/5 transition w-[140px] md:w-[179px] h-[45px]">
+          <button className="flex items-center justify-center px-3 md:px-8 py-3 rounded-xl border border-white text-[13px] md:text-[18px] text-white font-medium hover:bg-white hover:text-black transition w-[140px] md:w-[179px] h-[45px]">
             Get Started
           </button>
+
 
           <button className="flex items-center justify-center px-2 md:px-1 py-3 rounded-xl bg-white text-black text-[13px] md:text-[18px] font-[500] shadow-md hover:translate-y-[-2px] transition-transform w-[180px] md:w-[240px] h-[45px]">
             Explore Our Courses
