@@ -144,15 +144,12 @@ export default function AboutUs() {
             </div>
 
             {/* Heading */}
-            <h2 className="text-white text-[22px] md:text-[38px] font-heading leading-[1.2] mb-4">
-                Empowering the <span className="text-[#EB0000]">Next Generation</span>
-            </h2>
-            <h2 className="text-white text-[22px] md:text-[38px] font-heading leading-[1.2] mb-6 md:mb-10">
-                of Cyber Defenders
+            <h2 className="text-center text-white text-[22px] md:text-[38px] md:w-[775px] w-[315px] font-heading leading-[1.2] mb-4 mx-auto">
+                Empowering the <span className="text-[#EB0000]">Next Generation </span>of Cyber Defenders
             </h2>
 
             {/* Animated Description */}
-            <AnimatedParagraph text={paragraphText} className="text-[18px] md:text-[24px] w-full md:w-[1119px] leading-[22px] md:leading-[40px] px-4 mb-8 md:mb-16" />
+            <AnimatedParagraph text={paragraphText} className="text-[16px] md:text-[24px] w-full md:w-[1119px] leading-[22px] md:leading-[40px] px-4 mb-8 md:mb-16" />
 
             {/* Stats */}
             <div className="relative z-10 max-w-5xl mx-auto px-6 w-full md:w-[1080px] h-auto md:h-[179px]">

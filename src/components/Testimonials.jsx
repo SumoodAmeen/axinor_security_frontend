@@ -54,7 +54,7 @@ export default function Testimonials() {
           </div>
 
           {/* Heading - Mobile */}
-          <h2 className="font-heading text-2xl text-white leading-tight mb-8">
+          <h2 className="font-heading w-[315px] md:w-[454px] text-2xl text-white leading-tight mb-8">
             <span className="text-[#EB0000]">Success</span> That Speaks<br />for Itself.
           </h2>
 
