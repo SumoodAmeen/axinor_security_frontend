@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { Download, Plus, ArrowRight } from 'lucide-react';
+import { Download, Plus } from 'lucide-react';
 import WarningIcon from '../../assets/warning.svg';
+import { ArrowUpRight } from 'lucide-react';
 
 export default function CourseOverview() {
     const [expandedModule, setExpandedModule] = useState(null);
@@ -188,7 +189,7 @@ export default function CourseOverview() {
                                         name="fullName"
                                         value={formData.fullName}
                                         onChange={handleInputChange}
-                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
+                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#F5F5F5]/10 border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
                                         placeholder=""
                                         required
                                     />
@@ -208,7 +209,7 @@ export default function CourseOverview() {
                                         name="email"
                                         value={formData.email}
                                         onChange={handleInputChange}
-                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
+                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#F5F5F5]/10 border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
                                         placeholder=""
                                         required
                                     />
@@ -228,7 +229,7 @@ export default function CourseOverview() {
                                         name="phoneNumber"
                                         value={formData.phoneNumber}
                                         onChange={handleInputChange}
-                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
+                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#F5F5F5]/10 border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
                                         placeholder=""
                                         required
                                     />
@@ -248,7 +249,7 @@ export default function CourseOverview() {
                                         name="course"
                                         value={formData.course}
                                         onChange={handleInputChange}
-                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#151515] border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-[#EB0000] focus:outline-none focus:border-[#EB0000] transition-colors"
+                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#F5F5F5]/10 border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-[#EB0000] focus:outline-none focus:border-[#EB0000] transition-colors"
                                         placeholder="Ethical Hacking and penetration tester"
                                         required
                                     />
@@ -257,13 +258,15 @@ export default function CourseOverview() {
                                 {/* Submit Button */}
                                 <button
                                     type="submit"
-                                    className="w-[100px] md:w-[144px] h-[32px] md:h-[40px] bg-white text-black font-light py-2 md:py-3 px-4 md:px-6 rounded-[12px] hover:bg-gray-100 transition-colors flex items-center text-[12px] md:text-[18px] justify-center gap-1 md:gap-2 group"
+                                    className="group flex items-center gap-4 bg-white text-black px-1 py-2 rounded-xl font-medium hover:bg-gray-100 w-[144px] h-[40px] transition text-base"
                                 >
-                                    Submit
-                                    <ArrowRight
-                                        size={14}
-                                        className="md:w-[18px] md:h-[18px] transition-transform duration-300 group-hover:rotate-45"
-                                    />
+                                    <span className="px-3">Submit</span>
+                                    <span className="bg-black text-white p-1 rounded-lg w-[37px] h-[34px] flex items-center justify-center">
+                                        <ArrowUpRight
+                                            size={18}
+                                            className="group-hover:rotate-45 transition-transform duration-300"
+                                        />
+                                    </span>
                                 </button>
                             </form>
                         </div>

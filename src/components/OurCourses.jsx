@@ -72,7 +72,7 @@ export default function ContactStyled() {
                                 <div className="flex items-start justify-between gap-2 md:gap-4">
                                     <div className="flex-1 space-y-1 md:space-y-3">
                                         <h4 className="text-white w-full text-[16px] md:text-[20px] leading-[20px] md:leading-normal md:w-[254px]">Ethical Hacking & Penetration Testing</h4>
-                                        <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5] opacity-50 mt-1 mb-1 md:mt-2 md:mb-2"></div>
+                                        <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5]/30 opacity-70 mt-1 mb-1 md:mt-2 md:mb-2"></div>
                                         <p className="text-gray-400 text-[14px] md:text-[18px] mt-1 md:mt-2 whitespace-nowrap">Level: Intermediate–Advanced</p>
                                     </div>
 

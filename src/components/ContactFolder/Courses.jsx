@@ -30,7 +30,7 @@ export default function HeroSection() {
                             <div className="inline-flex items-center">
                                 <div className="w-24 md:w-24 md:h-[2px] h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
-                                <div className="text-[12px] px-1 py-1 w-[206px] h-[26px] rounded-[10px] border-[2px] border-white/20 text-white/80 flex items-center justify-center">
+                                <div className="text-[12px] px-1 py-1 w-[206px] h-[26px] rounded-[10px] border-[2px] border-white/40 text-white/80 flex items-center justify-center">
                                     Axinor Security Ethical Hacker
                                 </div>
 
@@ -48,7 +48,7 @@ export default function HeroSection() {
                     {/* Info Cards - Mobile: Horizontal Layout, Desktop: Horizontal */}
                     {/* Mobile View - Horizontal Container with Vertical Dividers */}
                     <div className="md:hidden w-full max-w-[320px] mb-6">
-                        <div className="bg-white/5 backdrop-blur-sm border border-white/20 rounded-[15px] border-[0.8px] border-[#424141] overflow-hidden flex items-center justify-between px-2 py-3">
+                        <div className="bg-white/5 backdrop-blur-sm border border-white/20 rounded-[15px] border-[0.8px] border-[#424141] overflow-hidden flex items-center justify-between px-2 py-1">
                             {/* 10 Modules */}
                             <div className="flex flex-col items-center justify-center flex-1">
                                 <img src={ModuleIcon} alt="Modules" className="w-4 h-4 mb-1.5" />
@@ -56,7 +56,7 @@ export default function HeroSection() {
                             </div>
 
                             {/* Vertical Divider */}
-                            <div className="w-px h-10 bg-white/20" />
+                            <div className="w-px h-14 bg-white/20" />
 
                             {/* 2 Months */}
                             <div className="flex flex-col items-center justify-center flex-1">
@@ -65,7 +65,7 @@ export default function HeroSection() {
                             </div>
 
                             {/* Vertical Divider */}
-                            <div className="w-px h-10 bg-white/20" />
+                            <div className="w-px h-14 bg-white/20" />
 
                             {/* Online/Offline */}
                             <div className="flex flex-col items-center justify-center flex-1">
@@ -77,7 +77,7 @@ export default function HeroSection() {
 
                     {/* Desktop View - Single Container with Dividers */}
                     <div className="hidden md:flex justify-center mb-10">
-                        <div className="flex items-center justify-between w-[900px] h-[105px] bg-white/5 border-[0.8px] border-[#424141] backdrop-blur-sm rounded-xl px-12">
+                        <div className="flex items-center justify-between w-[900px] h-[105px] bg-white/5 border-[0.8px] border-[#424141] backdrop-blur-sm rounded-[20px] px-12">
 
                             {/* 10 Modules */}
                             <div className="flex items-center gap-3">
@@ -109,10 +109,10 @@ export default function HeroSection() {
 
                     {/* CTA Buttons - Side by Side on Both Mobile and Desktop */}
                     <div className="flex flex-row gap-3 md:gap-4 mt-4 justify-center">
-                        <button className="bg-white w-[130px] md:w-[206px] h-[36px] md:h-[45px] text-black px-4 md:px-[58px] py-2 md:py-[7px] rounded-xl font-light hover:bg-gray-100 transition text-[12px] md:text-[15px]">
+                        <button className="bg-white w-[130px] md:w-[206px] h-[36px] md:h-[45px] text-black px-4 md:px-[20px] py-2 md:py-[7px] rounded-xl font-medium hover:bg-gray-100 transition text-[12px] md:text-[18px]">
                             Enroll Now
                         </button>
-                        <button className="bg-transparent w-[120px] md:w-[162px] h-[36px] md:h-[45px] text-white px-3 md:px-[34px] py-2 md:py-[8px] rounded-xl font-light border border-white/30 hover:bg-white/10 transition text-[12px] md:text-[15px]">
+                        <button className="bg-transparent w-[120px] md:w-[162px] h-[36px] md:h-[45px] text-white px-3 md:px-[20px] py-2 md:py-[8px] rounded-xl font-medium border border-white/30 hover:bg-white/10 transition text-[12px] md:text-[18px]">
                             Know More
                         </button>
                     </div>
@@ -120,7 +120,7 @@ export default function HeroSection() {
             </div>
 
             {/* Gradient overlay at bottom for smooth transition */}
-            <div className="absolute bottom-0 left-0 right-0 h-32 md:h-32 bg-gradient-to-b from-transparent to-black/40 md:to-black/1 pointer-events-none z-20" />
+            <div className="absolute bottom-0 left-0 right-0 h-32 md:h-32 bg-gradient-to-b from-transparent to-[#101010]/40 md:to-black/1 pointer-events-none z-20" />
         </section>
     );
 }
