@@ -2,11 +2,13 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import Logo from '../assets/security_logo.svg';
+import ContactModal from './ContactModal';
 
 // Standalone Navbar component (save as src/components/Navbar.jsx)
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
     const [active, setActive] = useState("home");
+    const [isModalOpen, setIsModalOpen] = useState(false);
 
     const linkClasses = (name) =>
         `transition px-[8px] py-[3px] rounded-[10px] font-light
@@ -17,7 +19,7 @@ export default function Navbar() {
             <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-[70px] flex items-center justify-between">
                 {/* Left Logo */}
                 <div className="flex items-center gap-2">
-                    <img src={Logo} alt="Axinor Logo" className="h-10 w-auto md:h-12" />
+                    <a href='/'><img src={Logo} alt="Security Logo" className="h-10 w-auto md:h-12" /></a>
                 </div>
 
                 {/* Center Menu */}
@@ -64,7 +66,9 @@ export default function Navbar() {
                 </div>
 
                 {/* Right Button */}
-                <button className="hidden md:flex group bg-white text-black text-[16px] font-medium px-1 py-1 rounded-xl shadow-lg 
+                <button
+                    onClick={() => setIsModalOpen(true)}
+                    className="hidden md:flex group bg-white text-black text-[16px] font-medium px-1 py-1 rounded-xl shadow-lg 
         transition items-center justify-between gap-3 w-auto min-w-[160px] h-[44px]">
 
                     <span className="flex-1 text-left pl-4">
@@ -179,6 +183,9 @@ export default function Navbar() {
                     <div className="h-48 bg-gradient-to-t from-red-900/60 via-red-900/20 to-transparent pointer-events-none" />
                 </div>
             )}
+
+            {/* Contact Modal */}
+            <ContactModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
         </nav>
     );
 }

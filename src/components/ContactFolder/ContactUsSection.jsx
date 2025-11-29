@@ -36,7 +36,7 @@ export default function ContactUsSection() {
                 <div className="flex justify-center mb-8">
                     <div className="inline-flex items-center">
                         <div className="w-24 md:w-24 h-[2px] bg-gradient-to-r from-transparent to-white/40 mr-4" />
-                        <div className="px-4 py-1 rounded-xl border-[2px] border-white/40 text-white/80 text-[12px] md:text-[12px] tracking-wide">
+                        <div className="px-4 py-1 rounded-xl border-[2px] border-white/40 text-white/80 text-[9.23px] md:text-[12px] tracking-wide">
                             Contact Us
                         </div>
                         <div className="w-24 md:w-24 h-[2px] bg-gradient-to-l from-transparent to-white/40 ml-4" />

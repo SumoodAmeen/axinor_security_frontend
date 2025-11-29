@@ -4,9 +4,9 @@ import WarningIcon from '../../assets/warning.svg';
 
 export default function ContactForm() {
     return (
-        <section className="bg-[#101010] py-20 flex justify-center items-center min-h-screen px-4">
+        <section id="contact-form" className="bg-[#101010] py-20 flex justify-center items-center min-h-screen px-4">
             {/* Main Container */}
-            <div className="w-full max-w-[90%] md:w-[1300px] md:h-[844px] bg-[#1C1C1C] rounded-[20px] md:rounded-[30px] px-4 md:px-6 py-6 md:py-4 md:pt-10 flex flex-row gap-12 items-start shadow-2xl border border-white/5">
+            <div className="w-full max-w-[95%] md:w-[1300px] md:h-[844px] bg-[#1C1C1C] rounded-[20px] md:rounded-[30px] px-4 md:px-6 py-4 md:py-4 md:pt-10 flex flex-row gap-12 items-start shadow-2xl border border-white/5">
 
                 {/* Map Section - Left Side - Hidden on Mobile */}
                 <div className="hidden md:flex flex-col shrink-0 space-y-2">
@@ -44,8 +44,8 @@ export default function ContactForm() {
                         Fill out the form and our team will get back to you shortly.
                     </p>
 
-                    <form className="space-y-5 md:space-y-8 w-full">
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
+                    <form className="space-y-3 md:space-y-8 w-full">
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-5">
                             {/* Full Name */}
                             <div className="space-y-2">
                                 <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Full Name</label>

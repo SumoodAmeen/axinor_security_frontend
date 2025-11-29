@@ -1,4 +1,5 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 
 /**
  * Contact section styled to match the reference:
@@ -10,6 +11,7 @@ import React from 'react';
  */
 
 export default function Contact() {
+    const navigate = useNavigate();
     return (
         <section
             id="contact"
@@ -55,6 +57,7 @@ export default function Contact() {
                 {/* CTA (centered). arrow inside circle rotates on hover */}
                 <div className="flex justify-center">
                     <button
+                        onClick={() => navigate('/contact', { state: { scrollToForm: true } })}
                         className="group inline-flex items-center justify-between w-auto md:w-[179px] h-[36px] md:h-[40px] bg-white text-black px-1 py-2 md:py-3 rounded-xl text-[16px] md:text-[18px] shadow-lg border border-white/10 hover:shadow-xl transition"
                         aria-label="Get Started"
                     >
