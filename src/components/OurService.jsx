@@ -67,7 +67,7 @@ export default function OurServices() {
 
 
         {/* Heading */}
-        <h2 className="text-center text-white text-[22px] md:text-[38px] font-heading leading-[1.2] mb-4 w-[400px] md:w-[996px] relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:mx-auto">
+        <h2 className="text-center text-white text-[22px] md:text-[38px] font-heading leading-[1.2] mb-4 w-[360px] md:w-[996px] relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:mx-auto">
           Comprehensive <span className="text-[#EB0000]">Cybersecurity Solutions for Individuals</span> and Businesses
         </h2>
 
