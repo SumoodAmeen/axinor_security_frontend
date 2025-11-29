@@ -78,7 +78,7 @@ export default function OurServices() {
 
         <div className="grid grid-cols-1 lg:grid-cols-[60%_40%] gap-10 items-start">
           {/* Left List */}
-          <div className="space-y-2 md:space-y-4 w-[370px] md:w-[100%] md:-ml-16 relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0">
+          <div className="space-y-2 md:space-y-4 w-[360px] md:w-[100%] md:-ml-16 relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0">
             {services.map((s, idx) => (
               <div key={s.id}>
                 <button
