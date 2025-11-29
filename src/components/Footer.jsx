@@ -32,7 +32,7 @@ export default function Footer() {
           </div>
 
           {/* RIGHT — Quick Links + Contact (2-column grid) */}
-          <div className="grid grid-cols-2 gap-12 justify-self-end">
+          <div className="grid grid-cols-2 gap-0 md:gap-12 justify-self-start md:justify-self-end">
 
 
             {/* Quick Links */}
@@ -51,17 +51,17 @@ export default function Footer() {
               <p className="text-white font-medium mb-4">Contact</p>
 
               <ul className="space-y-4 text-gray-400 text-sm">
-                <li className="flex items-center gap-3">
-                  <img src={LocationIcon} alt="Location" className="w-[15px] h-[15px] brightness-0 invert" />
-                  Kozhikode, Kerala
+                <li className="flex items-start gap-2 md:gap-3">
+                  <img src={LocationIcon} alt="Location" className="w-[15px] h-[15px] brightness-0 invert flex-shrink-0 mt-0.5" />
+                  <span className="break-words">HiLITE Business Park - Tower 2, 7th floor (MPM-X205), Poovangal, Kozhikode, Pantheerankavu, Kerala 673014</span>
                 </li>
-                <li className="flex items-center gap-3">
+                <li className="flex items-center gap-2 md:gap-3">
                   <img src={CallIcon} alt="Phone" className="w-[15px] h-[15px] brightness-0 invert" />
                   +91 987543322
                 </li>
-                <li className="flex items-center gap-3">
+                <li className="flex items-center gap-2 md:gap-3">
                   <img src={MailIcon} alt="Mail" className="w-[15px] h-[15px] brightness-0 invert" />
-                  Axinor@gmail
+                  sec@axinorsecurity.com
                 </li>
               </ul>
             </div>
