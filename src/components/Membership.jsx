@@ -122,7 +122,7 @@ export default function Membership() {
                                 {/* Price */}
                                 <div className="flex items-baseline justify-between">
                                     <div className="flex items-baseline gap-1 md:gap-2">
-                                        <div className="text-[43.97px] md:text-[64px] text-white/90 font-semibold leading-none">₹ 350</div>
+                                        <div className="text-[43.97px] md:text-[64px] text-white/90 font-semibold leading-none">₹ 200</div>
                                         <div className="text-[10px] md:text-sm text-white/70">/ month</div>
                                     </div>
                                 </div>

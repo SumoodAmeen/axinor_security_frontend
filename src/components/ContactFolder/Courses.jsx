@@ -92,7 +92,7 @@ export default function HeroSection() {
                             {/* 2 Months */}
                             <div className="flex items-center gap-3">
                                 <img src={CalendarIcon} alt="Duration" className="w-6 h-6" />
-                                <span className="text-white font-light text-[20px]">2 Months</span>
+                                <span className="text-white font-light text-[20px]">1 Months</span>
                             </div>
 
                             {/* Divider */}

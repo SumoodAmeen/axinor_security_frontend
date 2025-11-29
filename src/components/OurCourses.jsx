@@ -70,12 +70,12 @@ export default function ContactStyled() {
 
                                 <div className="flex items-start justify-between gap-0 md:gap-0">
                                     <div className="flex-1 space-y-1 md:space-y-3">
-                                        <h4 className="text-white w-full text-[14px] md:text-[20px] leading-[20px] md:leading-normal md:w-[254px]">Ethical Hacking & Penetration Testing</h4>
+                                        <h4 className="text-white w-full text-[14px] md:text-[20px] leading-[20px] md:leading-normal md:w-[254px]">Axinor Junior Cyber Defender</h4>
                                         <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5]/30 opacity-70 mt-1 mb-1 md:mt-2 md:mb-2"></div>
-                                        <p className="text-gray-400 text-[13.27px] md:text-[18px] mt-1 md:mt-2 whitespace-nowrap">Level: Intermediate–Advanced</p>
+                                        <p className="text-gray-400 text-[13.27px] md:text-[18px] mt-1 md:mt-2 whitespace-nowrap">Level: Beginner</p>
                                     </div>
 
-                                    <div className="text-gray-400 text-[11px] md:text-[14px] text-right whitespace-nowrap w-auto -ml-[30px] md:-ml-[160px]">Duration: 5 Months</div>
+                                    <div className="text-gray-400 text-[11px] md:text-[14px] text-right whitespace-nowrap w-auto -ml-[30px] md:-ml-[160px]">Duration: 1 Months</div>
                                 </div>
 
                                 <div className="h-px bg-white/6 my-3 md:my-4" />
