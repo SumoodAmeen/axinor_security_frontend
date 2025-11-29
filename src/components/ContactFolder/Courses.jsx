@@ -21,7 +21,7 @@ export default function HeroSection() {
             <div className="absolute inset-0 bg-black/15 md:bg-black/50" />
 
             {/* Content Container */}
-            <div className="relative z-10">
+            <div className="relative z-10 pt-20 md:pt-0">
                 {/* Hero Content */}
                 <div className="flex flex-col items-center justify-center min-h-[55vh] md:min-h-screen px-6 pb-8 md:pb-0 text-center">
                     {/* Badge - Different text for mobile and desktop */}
@@ -31,7 +31,7 @@ export default function HeroSection() {
                             <div className="inline-flex items-center">
                                 <div className="w-24 md:w-24 md:h-[2px] h-[2px] mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
 
-                                <div className="text-[12px] px-1 py-1 w-[206px] h-[26px] rounded-[10px] border-[2px] border-white/40 text-white/80 flex items-center justify-center">
+                                <div className="md:text-[12px] text-[9px] px-1 py-1 md:w-[206px] md:h-[26px] w-[156px] h-[20px] rounded-[10px] border-[2px] border-white/40 text-white/80 flex items-center justify-center">
                                     Axinor Security Ethical Hacker
                                 </div>
 
