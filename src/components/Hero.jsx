@@ -71,6 +71,14 @@ export default function Hero() {
         aria-hidden="true"
       />
 
+      {/* Animated packet overlays */}
+      <div className="absolute inset-0 pointer-events-none packet-lines" style={{ zIndex: 8 }} aria-hidden="true">
+        <div className="packet-line packet-line--red packet-line--one" />
+        <div className="packet-line packet-line--blue packet-line--two" />
+        <div className="packet-line packet-line--red packet-line--three" />
+        <div className="packet-line packet-line--blue packet-line--four" />
+      </div>
+
       {/* Background image (on top of dots) */}
       <div
         className="absolute inset-0 bg-no-repeat py-40 md:py-[405px]"
@@ -93,8 +101,6 @@ export default function Hero() {
       >
         <div className="w-full h-full bg-gradient-to-b from-black to-[#101010]" />
       </div>
-
-
 
       {/* Gradient overlay for smooth transition to next section */}
       <div
@@ -169,6 +175,37 @@ export default function Hero() {
           animation: blinkNodes 2.5s ease-in-out infinite;
         }
 
+        .packet-lines {
+          position: absolute;
+          inset: -10% 0;
+          overflow: hidden;
+        }
+
+        .packet-line {
+          position: absolute;
+          left: -20%;
+          width: 140%;
+          height: 2px;
+          background-size: 80px 2px;
+          background-repeat: repeat-x;
+          opacity: 0.7;
+          mix-blend-mode: screen;
+          animation: packetDrift 8s linear infinite;
+        }
+
+        .packet-line--red {
+          background-image: radial-gradient(circle, rgba(235, 0, 0, 0.95) 0%, rgba(235, 0, 0, 0.2) 55%, transparent 70%);
+        }
+
+        .packet-line--blue {
+          background-image: radial-gradient(circle, rgba(4, 173, 227, 0.9) 0%, rgba(4, 173, 227, 0.15) 55%, transparent 70%);
+        }
+
+        .packet-line--one { top: 32%; animation-duration: 7s; }
+        .packet-line--two { top: 45%; animation-duration: 9s; animation-direction: reverse; }
+        .packet-line--three { top: 58%; animation-duration: 6s; }
+        .packet-line--four { top: 70%; animation-duration: 10s; animation-direction: reverse; }
+
         @keyframes blinkNodes {
           0%, 100% {
             opacity: 0.6;
@@ -180,10 +217,18 @@ export default function Hero() {
           }
         }
 
+        @keyframes packetDrift {
+          from { background-position: 0 0; }
+          to { background-position: -80px 0; }
+        }
+
         @media (prefers-reduced-motion: reduce) {
-          .nodes-image {
+          .nodes-image,
+          .packet-line {
             animation: none !important;
-            opacity: 0.8;
+          }
+          .packet-line {
+            opacity: 0.4;
           }
         }
       `}</style>

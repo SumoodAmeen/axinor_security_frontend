@@ -62,7 +62,7 @@ export default function HeroSection() {
                             {/* 2 Months */}
                             <div className="flex flex-col items-center justify-center flex-1">
                                 <img src={CalendarIcon} alt="Duration" className="w-4 h-4 mb-1.5" />
-                                <span className="text-[#F5F5F5] font-medium text-[9px] whitespace-nowrap">2 Months</span>
+                                <span className="text-[#F5F5F5] font-medium text-[9px] whitespace-nowrap">1 Month</span>
                             </div>
 
                             {/* Vertical Divider */}
@@ -92,7 +92,7 @@ export default function HeroSection() {
                             {/* 2 Months */}
                             <div className="flex items-center gap-3">
                                 <img src={CalendarIcon} alt="Duration" className="w-6 h-6" />
-                                <span className="text-white font-light text-[20px]">1 Months</span>
+                                <span className="text-white font-light text-[20px]">1 Month</span>
                             </div>
 
                             {/* Divider */}

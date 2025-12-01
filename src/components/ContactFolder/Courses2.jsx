@@ -80,10 +80,10 @@ export default function HeroSection() {
                     <div className="hidden md:flex justify-center mb-10">
                         <div className="flex items-center justify-between w-[900px] h-[105px] bg-white/5 border-[0.8px] border-[#424141] backdrop-blur-sm rounded-[20px] px-12">
 
-                            {/* 10 Modules */}
+                            {/* 9 Modules */}
                             <div className="flex items-center gap-3">
                                 <img src={ModuleIcon} alt="Modules" className="w-6 h-6" />
-                                <span className="text-white font-light text-[20px]">10 Modules</span>
+                                <span className="text-white font-light text-[20px]">9 Modules</span>
                             </div>
 
                             {/* Divider */}
@@ -92,7 +92,7 @@ export default function HeroSection() {
                             {/* 2 Months */}
                             <div className="flex items-center gap-3">
                                 <img src={CalendarIcon} alt="Duration" className="w-6 h-6" />
-                                <span className="text-white font-light text-[20px]">1 Months</span>
+                                <span className="text-white font-light text-[20px]">3 Months</span>
                             </div>
 
                             {/* Divider */}

@@ -1,0 +1,54 @@
+<svg width="800" height="520" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Cyber security neon lock</title>
+  <desc id="desc">Stylised neon padlock surrounded by red and blue circuitry on a dark background.</desc>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#09111d" />
+      <stop offset="55%" stop-color="#0c1625" />
+      <stop offset="100%" stop-color="#020306" />
+    </radialGradient>
+    <linearGradient id="lockStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eb3b5a" />
+      <stop offset="50%" stop-color="#f5f5f5" />
+      <stop offset="100%" stop-color="#0abde3" />
+    </linearGradient>
+    <linearGradient id="circuitRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eb3b5a" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#eb3b5a" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="circuitBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0abde3" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#0abde3" stop-opacity="0.9" />
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur" />
+      <feMerge>
+        <feMergeNode in="coloredBlur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="520" fill="#020306" />
+  <circle cx="400" cy="260" r="220" fill="url(#glow)" />
+  <circle cx="400" cy="260" r="195" stroke="url(#lockStroke)" stroke-width="2" fill="none" opacity="0.8" />
+  <circle cx="400" cy="260" r="165" stroke="url(#lockStroke)" stroke-width="1" stroke-dasharray="8 10" fill="none" opacity="0.5" />
+  <g stroke-width="4" stroke-linecap="round" fill="none" filter="url(#softGlow)">
+    <path d="M45 250 h180" stroke="url(#circuitRed)" />
+    <path d="M50 270 h120" stroke="url(#circuitRed)" />
+    <path d="M80 290 h140" stroke="url(#circuitRed)" />
+    <path d="M755 250 h-180" stroke="url(#circuitBlue)" />
+    <path d="M750 230 h-120" stroke="url(#circuitBlue)" />
+    <path d="M720 210 h-140" stroke="url(#circuitBlue)" />
+  </g>
+  <g fill="none" stroke="url(#lockStroke)" stroke-width="8" filter="url(#softGlow)">
+    <path d="M330 210 v-40 a70 70 0 0 1 140 0 v40" />
+    <rect x="300" y="210" width="200" height="170" rx="36" />
+    <path d="M390 260 a10 10 0 1 1 20 0 v60" stroke-width="10" stroke-linecap="round" />
+  </g>
+  <g stroke-width="3" stroke-linecap="round" fill="none" opacity="0.8">
+    <path d="M120 180 h60" stroke="#eb3b5a" />
+    <path d="M620 340 h60" stroke="#0abde3" />
+    <path d="M150 360 h40" stroke="#eb3b5a" />
+    <path d="M600 180 h40" stroke="#0abde3" />
+  </g>
+</svg>

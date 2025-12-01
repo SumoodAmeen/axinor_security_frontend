@@ -25,7 +25,7 @@ export default function Navbar() {
             } else {
                 setActive('home');
             }
-        } else if (path === '/courses') {
+        } else if (path.startsWith('/courses')) {
             setActive('courses');
         } else if (path === '/contact') {
             setActive('contact');

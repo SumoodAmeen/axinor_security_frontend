@@ -14,14 +14,16 @@ export default function ContactStyled() {
             title: 'Axinor Junior Cyber Defender',
             level: 'Beginner',
             duration: '1 Month',
-            image: CardImg
+            image: CardImg,
+            path: '/courses/junior'
         },
         {
             id: 2,
             title: 'Axinor Offensive Cyber Defender',
             level: 'Advanced',
             duration: '3 Months',
-            image: CardImg
+            image: CardImg,
+            path: '/courses/advanced'
         }
     ];
 
@@ -101,7 +103,7 @@ export default function ContactStyled() {
 
                                 <div className="flex items-center justify-between">
                                     <button
-                                        onClick={() => navigate('/courses')}
+                                        onClick={() => navigate(course.path || '/courses')}
                                         className="px-3 md:px-4 py-2 w-[130px] md:w-[175px] h-[36px] md:h-[40px] rounded-xl border border-white/60 justify-center text-white text-[13px] md:text-[16px] hover:bg-white hover:text-black hover:border-black transition"
                                     >
                                         Explore Course

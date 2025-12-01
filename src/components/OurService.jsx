@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import IdleImg from '../assets/services_img.webp';
+import IdleImg from '../assets/services_idle_padlock.svg';
 import CyberTrainingImg from "../assets/Cybersecurity Training & Certification.png";
 import VulnerabilityTestingImg from "../assets/Vulnerability Assessment & Penetration Testing.png";
 import SecurityOpsImg from "../assets/Security Operations & Threat Monitoring.png";
