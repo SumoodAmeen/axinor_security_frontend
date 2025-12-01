@@ -15,54 +15,130 @@ export default function CourseOverview() {
     const modules = [
         {
             id: 1,
-            title: 'Introduction to Ethical Hacking',
+            title: 'Cyber Security Introduction & Fundamentals',
             topics: [
-                'Understanding cybersecurity fundamentals',
-                'Types of hackers and hacking',
-                'Legal and ethical considerations',
-                'Setting up your lab environment'
+                'What Is Cyber Security?',
+                'Understanding Hacking (Types of Hackers)',
+                'What Is Malware?',
+                'Common Cyber Threats',
+                'CIA Triad',
+                'Cyber Ethics & Legal Boundaries'
             ]
         },
         {
             id: 2,
-            title: 'Front-End with React',
+            title: 'Computer & Operating System Fundamentals',
             topics: [
-                'React fundamentals and components',
-                'State management and hooks',
-                'Building interactive UIs',
-                'Best practices and optimization'
+                'Computer Components',
+                'Software Types',
+                'Operating System Basics',
+                'System Security Concepts'
             ]
         },
         {
             id: 3,
-            title: 'Back-End with Node.js & Express',
+            title: 'Networking Fundamentals',
             topics: [
-                'Node.js runtime and architecture',
-                'Express framework basics',
-                'RESTful API development',
-                'Middleware and routing'
+                'Network Basics',
+                'OSI & TCP/IP Models',
+                'Key Terms',
+                'TCP 3-Way Handshake',
+                'Network Devices',
+                'Network Security'
             ]
         },
         {
             id: 4,
-            title: 'Database with MongoDB',
+            title: 'Safe Lab Setup (Virtualization)',
             topics: [
-                'NoSQL database concepts',
-                'MongoDB CRUD operations',
-                'Schema design and modeling',
-                'Aggregation and indexing'
+                'Why Virtualization Matters',
+                'Virtualization Tools',
+                'VM Types for Security',
+                'Networking Modes',
+                'Safe Lab Rules'
             ]
         },
         {
             id: 5,
-            title: 'Project & Deployment',
+            title: 'Introduction to Linux for Security',
             topics: [
-                'Full-stack project integration',
-                'Testing and debugging',
-                'Deployment strategies',
-                'Production best practices'
+                'Why Linux',
+                'Linux File System',
+                'Essential Terminal Commands',
+                'Processes & Services',
+                'Networking in Linux',
+                'Package Management',
+                'Permissions & Ownership',
+                'Shell Scripting Basics'
             ]
-        }
+        },
+        {
+            id: 6,
+            title: 'Web & Internet Security Basics',
+            topics: [
+                'How the Internet Works',
+                'Web Protocols',
+                'Web Technologies',
+                'Web App Architecture',
+                'Web Attack Concepts',
+                'Browser Security',
+                'Safe Browsing Practices',
+            ]
+        },
+        {
+            id: 7,
+            title: 'Web & Internet Security Basics',
+            topics: [
+                'Network Scanning (Nmap)',
+                'Packet Capture (Wireshark, Tcpdump)',
+                'Vulnerability Scanners',
+                'Web Testing Tools',
+                'Password & Hash Tools',
+                'Exploitation Frameworks',
+                'Enumeration Tools',
+                'OSINT Tools',
+                'Log Analysis',
+                'File Forensics'
+            ]
+        },
+        {
+            id: 8,
+            title: 'Wireless Hacking & Pentesting',
+            topics: [
+                'Wireless Fundamentals',
+                'Wi-Fi Security Standards',
+                'Wireless Attack Concepts',
+                'Aircrack-ng Suite',
+                'hcxtools',
+                'Wifite',
+                'Bettercap',
+                'MDK4 Attacks',
+                'Wi-Fi Attack Labs',
+                'Wireless Defense Techniques'
+            ]
+        },
+        {
+            id: 9,
+            title: 'Building Security Automation Tools with AI',
+            topics: [
+                'Why Automate',
+                'Automation Building Blocks',
+                'Workflow Design',
+                'Example Projects',
+                'Script Safeguards'
+            ]
+        },
+        {
+            id: 10,
+            title: 'Capture the Flag (CTF) Readiness',
+            topics: [
+                'Why CTFs Matter',
+                'CTF Categories',
+                'CTF Toolkit',
+                'Workflow & Time Management',
+                'Writing & Sharing Write-ups'
+            ]
+        },
     ];
 
     const toggleModule = (moduleId) => {
