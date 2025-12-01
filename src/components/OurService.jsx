@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import IdleImg from '../assets/services_img.webp';
-import Img1 from '../assets/services_img.webp';
-import Img2 from '../assets/services_img.webp';
-import Img3 from '../assets/services_img.webp';
-import Img4 from '../assets/services_img.webp';
-import Img5 from '../assets/services_img.webp';
+import CyberTrainingImg from "../assets/Cybersecurity Training & Certification.png";
+import VulnerabilityTestingImg from "../assets/Vulnerability Assessment & Penetration Testing.png";
+import SecurityOpsImg from "../assets/Security Operations & Threat Monitoring.png";
+import CloudSecurityImg from "../assets/Cloud Security & Data Protection - Cybersecurity in Cloud Computing Stock Photo _ Adobe Stock 2.png";
+import SecurityAwarenessImg from "../assets/Security Awareness & Corporate Workshops.png";
 
 // Redesigned OurServices component with dynamic right-side image per active item
 export default function OurServices() {
@@ -15,31 +15,31 @@ export default function OurServices() {
       id: 1,
       title: 'Cybersecurity Training & Certification',
       desc: 'Gain in-depth cybersecurity skills through structured training programs designed to meet industry standards. Our certification pathways equip you with the knowledge, tools, and hands-on experience needed to excel in real-world security environments and stand out to employers.',
-      img: Img1,
+      img: CyberTrainingImg,
     },
     {
       id: 2,
       title: 'Vulnerability Assessment & Penetration Testing',
       desc: 'We conduct thorough vulnerability assessments and controlled penetration testing to identify security gaps across your systems, applications, and network. Our detailed reports provide clear, actionable insights to help you strengthen your security posture and prevent real-world cyber threats.',
-      img: Img2,
+      img: VulnerabilityTestingImg,
     },
     {
       id: 3,
       title: 'Security Operations & Threat Monitoring',
       desc: 'We provide continuous security operations and real-time threat monitoring to safeguard your digital infrastructure. Our team proactively detects, analyzes, and responds to suspicious activities, ensuring rapid incident mitigation and uninterrupted protection for your business.',
-      img: Img3,
+      img: SecurityOpsImg,
     },
     {
       id: 4,
       title: 'Cloud Security & Compliance Consulting',
       desc: 'We help businesses secure their cloud environments with tailored security controls, risk assessments, and compliance guidance. Our experts ensure your cloud infrastructure aligns with industry standards and regulatory requirements, reducing vulnerabilities and strengthening operational resilience.',
-      img: Img4,
+      img: CloudSecurityImg,
     },
     {
       id: 5,
       title: 'Security Awareness & Corporate Workshops',
       desc: 'We deliver interactive security awareness programs and corporate workshops designed to educate teams on modern cyber threats, safe practices, and incident response. Our sessions empower your staff to become the first line of defense against cyberattacks.',
-      img: Img5,
+      img: SecurityAwarenessImg,
     },
   ];
 
