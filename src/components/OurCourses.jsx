@@ -6,6 +6,25 @@ import CardImg from '../assets/courses_card_img.webp';
 // Contact section re-styled to match the provided mock (cards + contact form)
 export default function ContactStyled() {
     const navigate = useNavigate();
+
+    // Course data array
+    const courses = [
+        {
+            id: 1,
+            title: 'Axinor Junior Cyber Defender',
+            level: 'Beginner',
+            duration: '1 Month',
+            image: CardImg
+        },
+        {
+            id: 2,
+            title: 'Axinor Offensive Cyber Defender',
+            level: 'Advanced',
+            duration: '3 Months',
+            image: CardImg
+        }
+    ];
+
     return (
         <section id="courses" className="relative py-16 md:py-20 bg-[#101010]">
             {/* BACKGROUND COLOR (bottom layer) */}
@@ -57,25 +76,25 @@ export default function ContactStyled() {
 
                 {/* Cards grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[420px_420px] gap-6 mb-12 justify-center justify-items-center">
-                    {[0, 1].map((i) => (
+                    {courses.map((course) => (
                         <div
-                            key={i}
+                            key={course.id}
                             className="bg-[#242323] backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden shadow-2xl h-[389.49px] md:h-[529px] w-[310px] md:w-[420px]"
                         >
                             <div className="p-3">
                                 {/* image */}
                                 <div className="rounded-md overflow-hidden mb-4 md:mb-6 border border-white/10">
-                                    <img src={CardImg} alt="course" className="w-[295.24px] h-[217.94px] md:w-[400px] md:h-[296px] object-cover" />
+                                    <img src={course.image} alt={course.title} className="w-[295.24px] h-[217.94px] md:w-[400px] md:h-[296px] object-cover" />
                                 </div>
 
                                 <div className="flex items-start justify-between gap-0 md:gap-0">
                                     <div className="flex-1 space-y-1 md:space-y-3">
-                                        <h4 className="text-white w-full text-[14px] md:text-[20px] leading-[20px] md:leading-normal md:w-[254px]">Axinor Junior Cyber Defender</h4>
+                                        <h4 className="text-white w-full text-[14px] md:text-[20px] leading-[20px] md:leading-normal md:w-[254px]">{course.title}</h4>
                                         <div className="w-full md:w-[400px] h-[0.5px] bg-[#F5F5F5]/30 opacity-70 mt-1 mb-1 md:mt-2 md:mb-2"></div>
-                                        <p className="text-gray-400 text-[13.27px] md:text-[18px] mt-1 md:mt-2 whitespace-nowrap">Level: Beginner</p>
+                                        <p className="text-gray-400 text-[13.27px] md:text-[18px] mt-1 md:mt-2 whitespace-nowrap">Level: {course.level}</p>
                                     </div>
 
-                                    <div className="text-gray-400 text-[11px] md:text-[14px] text-right whitespace-nowrap w-auto -ml-[30px] md:-ml-[160px]">Duration: 1 Months</div>
+                                    <div className="text-gray-400 text-[11px] md:text-[14px] text-right whitespace-nowrap w-auto -ml-[30px] md:-ml-[160px]">Duration: {course.duration}</div>
                                 </div>
 
                                 <div className="h-px bg-white/6 my-3 md:my-4" />

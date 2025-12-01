@@ -7,6 +7,7 @@ import ScrollToTop from './components/ScrollToTop'
 import LandingPage from './pages/LandingPage'
 import ContactPage from './pages/ContactPage'
 import CoursesPage from './pages/CoursesPage'
+import CoursesAdvanced from './pages/CoursesAdvanced'
 
 const App = () => {
   return (
@@ -19,6 +20,7 @@ const App = () => {
           <Route path="/" element={<LandingPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/courses" element={<CoursesPage />} />
+          <Route path="/courses/advanced" element={<CoursesAdvanced />} />
         </Routes>
         <Footer />
       </div>

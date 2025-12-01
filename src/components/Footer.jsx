@@ -79,14 +79,11 @@ export default function Footer() {
 
           {/* Social Icons */}
           <div className="flex items-center gap-6 text-gray-400">
-            <a href="#" className="hover:opacity-80 transition">
+            <a href="https://www.instagram.com/axinorsec?igsh=dDFnMzJ2cjd6NHgz" className="hover:opacity-80 transition">
               <img src={InstagramIcon} alt="Instagram" className="w-6 h-6" />
             </a>
-            <a href="#" className="hover:opacity-80 transition">
+            <a href="https://www.linkedin.com/company/axinor-security/" className="hover:opacity-80 transition">
               <img src={LinkedinIcon} alt="LinkedIn" className="w-6 h-6" />
-            </a>
-            <a href="#" className="hover:opacity-80 transition">
-              <img src={FacebookIcon} alt="Facebook" className="w-6 h-6" />
             </a>
           </div>
 

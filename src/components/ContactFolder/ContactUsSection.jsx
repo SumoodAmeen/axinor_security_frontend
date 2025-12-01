@@ -78,7 +78,7 @@ export default function ContactUsSection() {
                             <img src={MailIcon} alt="Mail" className="w-5 h-5 md:w-6 md:h-6" />
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Mail Us At</p>
                         </div>
-                        <div className="text-white text-[16px] md:text-[20px] mb-8">support@axinorsecurity.com</div>
+                        <div className="text-white text-[16px] md:text-[20px] mb-8">sec@axinorsecurity.com</div>
 
                         <div className="text-[12px] md:text-[15px] text-[#F5F5F5] mt-auto pt-8">
                             For admissions, support, and general inquiries.
@@ -92,8 +92,8 @@ export default function ContactUsSection() {
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Find Us At</p>
                         </div>
                         <div className="text-white text-[16px] md:text-[20px] mb-5">
-                            7 th Floor , Hilite Business Park ,<br />
-                            Tower 2<br />
+                            Hilite Business Park , 7 th Floor ,<br /> Tower 2
+                            <br />
                             Kozhikode , Kerala , India
                         </div>
 

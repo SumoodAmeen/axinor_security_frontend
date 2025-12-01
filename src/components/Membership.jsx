@@ -66,7 +66,7 @@ export default function Membership() {
                     />
 
                     {/* OUTER FRAME: creates the thin black border/padding seen in the design */}
-                    <div className="p-[5px] md:p-[8px] bg-[#101010] rounded-2xl border border-[#F5F5F5]/30 w-[309.49px] md:w-[450px] h-[387.49px] md:min-h-[544px]" style={{ zIndex: 10 }}>
+                    <div className="p-[5px] md:p-[8px] bg-[#101010] rounded-2xl border border-[#F5F5F5]/30 w-[309.49px] md:w-[450px] h-[387.49px] md:min-h-[590px]" style={{ zIndex: 10 }}>
 
                         {/* INNER CARD: gradient panel that sits inside the padded frame */}
                         <div
@@ -116,7 +116,7 @@ export default function Membership() {
 
                                 {/* Title */}
                                 <div className="text-[#F5F5F5] py-1 md:py-4 text-[13.74px] md:text-[20px]">
-                                    Axinor Security Membership
+                                    Axinor Security Hub Membership
                                 </div>
 
                                 {/* Price */}
@@ -131,7 +131,7 @@ export default function Membership() {
                                 <div className="w-full h-[1px] bg-white/10" />
 
                                 {/* Features */}
-                                <ul className="space-y-3 md:space-y-6 text-gray-200 text-[10px] md:text-sm">
+                                <ul className="space-y-3 md:space-y-4 text-gray-200 text-[10px] md:text-sm">
                                     <li className="flex items-start gap-2 md:gap-3">
                                         <img src={pointIcon} alt="check" className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0" />
                                         <span>Access to private WhatsApp community</span>
@@ -146,7 +146,15 @@ export default function Membership() {
                                     </li>
                                     <li className="flex items-start gap-2 md:gap-3">
                                         <img src={pointIcon} alt="check" className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0" />
-                                        <span>Priority enrollment for new courses</span>
+                                        <span>Priority enrollment and discounts for courses</span>
+                                    </li>
+                                    <li className="flex items-start gap-2 md:gap-3">
+                                        <img src={pointIcon} alt="check" className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0" />
+                                        <span>Free Access to Offline Events</span>
+                                    </li>
+                                    <li className="flex items-start gap-2 md:gap-3">
+                                        <img src={pointIcon} alt="check" className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0" />
+                                        <span>Weekly Live CTF's</span>
                                     </li>
                                 </ul>
 

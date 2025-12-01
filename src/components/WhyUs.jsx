@@ -9,7 +9,7 @@ export default function WhyUs() {
 
     const cards = [
         { description: 'Real-World Training Environment', image: Vector1 },
-        { description: 'Globally Recognized Certifications', image: Vector2 },
+        { description: 'Community & Networking Opportunities', image: Vector2 },
         { description: 'Expert Mentorship & Career Guidance', image: Vector3 },
         { description: 'Industry-Driven Curriculum', image: Vector4 }
     ];

@@ -1,14 +1,36 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import Logo from '../assets/security_logo.svg';
 import ContactModal from './ContactModal';
 
 // Standalone Navbar component (save as src/components/Navbar.jsx)
 export default function Navbar() {
+    const location = useLocation();
     const [isOpen, setIsOpen] = useState(false);
     const [active, setActive] = useState("home");
     const [isModalOpen, setIsModalOpen] = useState(false);
+
+    // Update active state based on current route
+    useEffect(() => {
+        const path = location.pathname;
+        if (path === '/') {
+            // On home page, check for hash
+            if (location.hash === '#courses') {
+                setActive('courses');
+            } else if (location.hash === '#services') {
+                setActive('services');
+            } else if (location.hash === '#about') {
+                setActive('about');
+            } else {
+                setActive('home');
+            }
+        } else if (path === '/courses') {
+            setActive('courses');
+        } else if (path === '/contact') {
+            setActive('contact');
+        }
+    }, [location]);
 
     const linkClasses = (name) =>
         `transition px-[8px] py-[3px] rounded-[10px] font-light

@@ -1,12 +1,14 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import HeroImage from '../assets/hero_cover.webp';
 import NodesImage from '../assets/nodes.svg';
 import InstagramIcon from '../assets/instagram.svg';
 import LinkedinIcon from '../assets/linkedin.svg';
 import FacebookIcon from '../assets/facebook.svg';
+import ContactModal from './ContactModal';
 
 export default function Hero() {
   const containerRef = useRef(null);
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -134,14 +136,20 @@ export default function Hero() {
         </p>
 
         <div className="mt-8 md:mt-12 flex flex-row items-center justify-center gap-3 md:gap-6">
-          <button className="flex items-center justify-center px-3 md:px-8 py-3 rounded-xl border border-white text-[14px] md:text-[18px] text-white font-medium hover:bg-white hover:text-black transition w-[139px] md:w-[179px] h-[40px] md:h-[45px]">
+          <button
+            onClick={() => setIsModalOpen(true)}
+            className="flex items-center justify-center px-3 md:px-8 py-3 rounded-xl border border-white text-[14px] md:text-[18px] text-white font-medium hover:bg-white hover:text-black transition w-[139px] md:w-[179px] h-[40px] md:h-[45px]"
+          >
             Get Started
           </button>
 
 
-          <button className="flex items-center justify-center px-2 md:px-1 py-3 rounded-xl bg-white text-black text-[14px] md:text-[18px] font-[500] shadow-md hover:translate-y-[-2px] transition-transform w-[186px] md:w-[240px] h-[40px] md:h-[45px]">
+          <a
+            href="#courses"
+            className="flex items-center justify-center px-2 md:px-1 py-3 rounded-xl bg-white text-black text-[14px] md:text-[18px] font-[500] shadow-md hover:translate-y-[-2px] transition-transform w-[186px] md:w-[240px] h-[40px] md:h-[45px]"
+          >
             Explore Our Courses
-          </button>
+          </a>
         </div>
 
         {/* Social Icons */}
@@ -149,11 +157,8 @@ export default function Hero() {
           <a href="https://www.instagram.com/axinorsec?igsh=dDFnMzJ2cjd6NHgz" className="hover:opacity-90 transition hover:scale-110 duration-300">
             <img src={InstagramIcon} alt="Instagram" className="w-[30px] h-[30px] md:w-7 md:h-7 opacity-90 hover:opacity-100" />
           </a>
-          <a href="#" className="hover:opacity-90 transition hover:scale-110 duration-300">
+          <a href="https://www.linkedin.com/company/axinor-security/" className="hover:opacity-90 transition hover:scale-110 duration-300">
             <img src={LinkedinIcon} alt="LinkedIn" className="w-[30px] h-[30px] md:w-7 md:h-7 opacity-90 hover:opacity-100" />
-          </a>
-          <a href="#" className="hover:opacity-90 transition hover:scale-110 duration-300">
-            <img src={FacebookIcon} alt="Facebook" className="w-[30px] h-[30px] md:w-7 md:h-7 opacity-90 hover:opacity-100" />
           </a>
         </div>
       </div>
@@ -182,6 +187,9 @@ export default function Hero() {
           }
         }
       `}</style>
+
+      {/* Contact Modal */}
+      <ContactModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
     </section>
   );
 }

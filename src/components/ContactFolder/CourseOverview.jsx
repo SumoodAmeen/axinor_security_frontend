@@ -326,7 +326,7 @@ export default function CourseOverview() {
                                         value={formData.course}
                                         onChange={handleInputChange}
                                         className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#F5F5F5]/10 border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-[#EB0000] focus:outline-none focus:border-[#EB0000] transition-colors"
-                                        placeholder="Ethical Hacking and penetration tester"
+                                        placeholder="Axinor Junior Cyber Defender"
                                         required
                                     />
                                 </div>

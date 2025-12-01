@@ -14,31 +14,31 @@ export default function OurServices() {
     {
       id: 1,
       title: 'Cybersecurity Training & Certification',
-      desc: 'Hands-on programs designed to build strong foundational and advanced cybersecurity skills.',
+      desc: 'Gain in-depth cybersecurity skills through structured training programs designed to meet industry standards. Our certification pathways equip you with the knowledge, tools, and hands-on experience needed to excel in real-world security environments and stand out to employers.',
       img: Img1,
     },
     {
       id: 2,
       title: 'Vulnerability Assessment & Penetration Testing',
-      desc: 'Identify, analyze, and remediate security weaknesses before attackers exploit them.',
+      desc: 'We conduct thorough vulnerability assessments and controlled penetration testing to identify security gaps across your systems, applications, and network. Our detailed reports provide clear, actionable insights to help you strengthen your security posture and prevent real-world cyber threats.',
       img: Img2,
     },
     {
       id: 3,
       title: 'Security Operations & Threat Monitoring',
-      desc: '24/7 proactive monitoring, alerting, and incident response for business protection.',
+      desc: 'We provide continuous security operations and real-time threat monitoring to safeguard your digital infrastructure. Our team proactively detects, analyzes, and responds to suspicious activities, ensuring rapid incident mitigation and uninterrupted protection for your business.',
       img: Img3,
     },
     {
       id: 4,
       title: 'Cloud Security & Compliance Consulting',
-      desc: 'Secure cloud infrastructures with regulatory compliance and modern security frameworks.',
+      desc: 'We help businesses secure their cloud environments with tailored security controls, risk assessments, and compliance guidance. Our experts ensure your cloud infrastructure aligns with industry standards and regulatory requirements, reducing vulnerabilities and strengthening operational resilience.',
       img: Img4,
     },
     {
       id: 5,
       title: 'Security Awareness & Corporate Workshops',
-      desc: 'Educating teams to prevent breaches and build cyber-smart organizations.',
+      desc: 'We deliver interactive security awareness programs and corporate workshops designed to educate teams on modern cyber threats, safe practices, and incident response. Our sessions empower your staff to become the first line of defense against cyberattacks.',
       img: Img5,
     },
   ];

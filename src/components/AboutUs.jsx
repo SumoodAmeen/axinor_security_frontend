@@ -156,38 +156,38 @@ export default function AboutUs() {
                 {/* Mobile: 2 stats in one container with separator */}
                 <div className="md:hidden max-w-[380px] mx-auto bg-[#F5F5F5]/10 backdrop-blur-sm rounded-xl border border-white/10 p-4 flex items-center justify-between text-center">
                     <div className="flex-1">
-                        <div className="text-[40px] text-white font-[600] leading-none">7+</div>
-                        <div className="text-[12px] text-gray-300 mt-2 leading-tight">Experience In Cyber Security</div>
+                        <div className="text-[40px] text-white font-[600] leading-none">6+</div>
+                        <div className="text-[12px] text-gray-300 mt-2 leading-tight">Experience of Experienced Mentors</div>
                     </div>
 
                     {/* Vertical separator */}
                     <div className="w-px h-20 bg-white mx-4" />
 
                     <div className="flex-1">
-                        <div className="text-[40px] text-white font-[600] leading-none">7+</div>
-                        <div className="text-[12px] text-gray-300 mt-2 leading-tight">Experience In Cyber Security</div>
+                        <div className="text-[40px] text-white font-[600] leading-none">20+</div>
+                        <div className="text-[12px] text-gray-300 mt-2 leading-tight">Hands-On Labs & Modules</div>
                     </div>
                 </div>
 
                 {/* Desktop: 3 stats in a row */}
                 <div className="hidden md:flex bg-white/10 rounded-xl p-6 items-center justify-between text-center backdrop-blur-sm">
                     <div className="flex-1">
-                        <div className="text-[65px] text-white font-[600]">7+</div>
-                        <div className="text-[16px] text-gray-300 mt-2">Experience In Cyber Security</div>
+                        <div className="text-[65px] text-white font-[600]">6+</div>
+                        <div className="text-[16px] text-gray-300 mt-2">Years of Experienced Mentors</div>
                     </div>
 
                     {/* separator */}
                     <div className="w-px h-32 bg-white/20 mx-4" />
 
                     <div className="flex-1">
-                        <div className="text-[65px] text-white font-[600]">7+</div>
-                        <div className="text-[16px] text-gray-300 mt-2">Expert Instructors</div>
+                        <div className="text-[65px] text-white font-[600]">20+</div>
+                        <div className="text-[16px] text-gray-300 mt-2">Hands-On Labs & Modules</div>
                     </div>
 
                     <div className="w-px h-32 bg-white/20 mx-4" />
 
                     <div className="flex-1">
-                        <div className="text-[65px] text-white font-[600]">7+</div>
+                        <div className="text-[65px] text-white font-[600]">2</div>
                         <div className="text-[16px] text-gray-300 mt-2">Courses Offered</div>
                     </div>
                 </div>

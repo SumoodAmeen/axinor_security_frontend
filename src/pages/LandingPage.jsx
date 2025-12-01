@@ -17,7 +17,6 @@ const LandingPage = () => {
             <OurService />
             <Membership />
             <AboutUs />
-            <Testimonials />
             <ContactUs />
         </>
     )
