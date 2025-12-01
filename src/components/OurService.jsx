@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import IdleImg from '../assets/services_idle_padlock.svg';
+import { ShieldCheck } from 'lucide-react';
 import CyberTrainingImg from "../assets/Cybersecurity Training & Certification.png";
 import VulnerabilityTestingImg from "../assets/Vulnerability Assessment & Penetration Testing.png";
 import SecurityOpsImg from "../assets/Security Operations & Threat Monitoring.png";
@@ -43,7 +43,7 @@ export default function OurServices() {
     },
   ];
 
-  const currentImg = activeService == null ? IdleImg : services[activeService].img;
+  const currentImg = activeService == null ? null : services[activeService].img;
 
   return (
     <section id="services" className="relative py-16 md:py-24 bg-[#101010] overflow-hidden">
@@ -95,11 +95,13 @@ export default function OurServices() {
                         </div>
                         {/* Mobile image - shown inside accordion when expanded */}
                         <div className="mt-4 md:hidden flex justify-center">
-                          <img
-                            src={s.img}
-                            alt={s.title}
-                            className="w-[80%] h-auto rounded-lg object-contain"
-                          />
+                          <div className="w-[90%] min-h-[220px] aspect-square bg-gradient-to-br from-white/5 via-transparent to-white/5 rounded-3xl border border-white/10 p-4">
+                            <img
+                              src={s.img}
+                              alt={s.title}
+                              className="w-full h-full object-contain"
+                            />
+                          </div>
                         </div>
                       </>
                     )}
@@ -109,16 +111,40 @@ export default function OurServices() {
                 <div className="h-px bg-[#8F8686] h-[1px] w-[97%] my-1 md:my-2" />
               </div>
             ))}
+
+            {activeService === null && (
+              <div className="mt-6 md:hidden flex justify-center">
+                <div className="w-[90%] aspect-square bg-gradient-to-br from-white/5 via-transparent to-white/5 rounded-3xl border border-white/10 p-6 flex flex-col items-center justify-center gap-4">
+                  <div className="w-28 h-28 flex items-center justify-center rounded-2xl bg-white/5 border border-white/10">
+                    <ShieldCheck className="w-14 h-14 text-white" />
+                  </div>
+                  <p className="text-center text-white/70 text-sm">
+                    Axinor unifies training, operations, cloud controls, and awareness to secure every layer.
+                  </p>
+                </div>
+              </div>
+            )}
           </div>
 
-          {/* Right Image - hidden on mobile, visible on desktop */}
+          {/* Right media - hidden on mobile, visible on desktop */}
           <div className="hidden lg:flex items-center justify-center">
-            <div className="flex items-center justify-center">
-              <img
-                src={currentImg}
-                alt="service"
-                className="w-full max-w-md lg:w-[480px] h-auto max-h-[600px] md:h-[900px] object-contain ml-0 md:ml-12"
-              />
+            <div className="flex flex-col items-center justify-center gap-4 w-[520px] h-[520px] bg-gradient-to-br from-white/5 via-white/0 to-white/5 rounded-[40px] border border-white/10 p-8">
+              {currentImg ? (
+                <img
+                  src={currentImg}
+                  alt="service"
+                  className="w-full h-full object-contain"
+                />
+              ) : (
+                <>
+                  <div className="w-40 h-40 flex items-center justify-center rounded-full bg-white/5 border border-white/10">
+                    <ShieldCheck className="w-20 h-20 text-white" />
+                  </div>
+                  <p className="text-center text-white/70 text-lg w-3/4">
+                    Explore how Axinor layers training, monitoring, cloud hardening, and awareness to protect every touchpoint.
+                  </p>
+                </>
+              )}
             </div>
           </div>
         </div>
