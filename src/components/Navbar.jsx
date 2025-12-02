@@ -14,6 +14,19 @@ export default function Navbar() {
     const handleSectionClick = (sectionId, sectionName) => {
         setActive(sectionName);
 
+        const scrollTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+
+        // Special handling for the hero/top of page
+        if (sectionId === 'home') {
+            if (location.pathname !== '/') {
+                navigate('/', { replace: false });
+                setTimeout(scrollTop, 100);
+            } else {
+                scrollTop();
+            }
+            return;
+        }
+
         if (location.pathname !== '/') {
             // If not on home page, navigate to home with hash
             navigate(`/#${sectionId}`, { replace: false });
@@ -82,9 +95,9 @@ export default function Navbar() {
                 <div className="hidden md:flex items-center text-[16px] space-x-2 bg-[#252525] backdrop-blur-md px-2 py-1 rounded-xl border border-white/10 shadow-lg w-[448px] h-[48px]">
                     <Link
                         to="/"
-                        onClick={() => {
-                            setActive("home");
-                            window.scrollTo({ top: 0, behavior: 'smooth' });
+                        onClick={(event) => {
+                            event.preventDefault();
+                            handleSectionClick("home", "home");
                         }}
                         className={linkClasses("home")}
                     >
@@ -185,10 +198,10 @@ export default function Navbar() {
                     <div className="flex-1 flex flex-col px-6">
                         <Link
                             to="/"
-                            onClick={() => {
-                                setActive("home");
+                            onClick={(event) => {
+                                event.preventDefault();
+                                handleSectionClick("home", "home");
                                 setIsOpen(false);
-                                window.scrollTo({ top: 0, behavior: 'smooth' });
                             }}
                             className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
                         >
