@@ -25,13 +25,11 @@ The Vite dev server listens on http://localhost:5173 with hot-module reload. Sou
 
 ## Developer Commit Share
 
-Commit counts come from `git shortlog -s -n` (current `dev` branch).
-
 ```mermaid
 pie showData
-  title Commit ratio by author
+  title Commit ratio by author (all branches)
   "SumoodAmeen – 45 commits" : 45
-  "g0dmax55 – 31 commits" : 31
+  "g0dmax55 – 32 commits" : 32
   "axinordev – 14 commits" : 14
   "Sivanim20 – 7 commits" : 7
 ```
