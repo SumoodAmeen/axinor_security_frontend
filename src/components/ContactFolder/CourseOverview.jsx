@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Download, Plus } from 'lucide-react';
 import WarningIcon from '../../assets/warning.svg';
 import { ArrowUpRight } from 'lucide-react';
+import BrochurePDF from '../../assets/brosures/AJCD.pdf';
 
 export default function CourseOverview() {
     const [expandedModule, setExpandedModule] = useState(null);
@@ -159,6 +160,15 @@ export default function CourseOverview() {
         // Add your form submission logic here
     };
 
+    const handleDownloadBrochure = () => {
+        const link = document.createElement('a');
+        link.href = BrochurePDF;
+        link.download = 'AJCD.pdf';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    };
+
     return (
         <section className="bg-[#101010] text-white py-8 md:py-16 lg:py-24 px-4 md:px-6 lg:px-[70px] relative" >
             {/* Gradient overlay for smooth transition */}
@@ -182,7 +192,10 @@ export default function CourseOverview() {
                         <div>
                             <div className="flex items-center justify-between mb-4 md:mb-6">
                                 <h3 className="text-[16px] md:text-2xl lg:text-[25px] font-bold">Syllabus</h3>
-                                <button className="flex items-center gap-1 md:gap-2 text-[10px] md:text-[14px] text-gray-400 hover:text-white transition-colors whitespace-nowrap">
+                                <button
+                                    onClick={handleDownloadBrochure}
+                                    className="flex items-center gap-1 md:gap-2 text-[10px] md:text-[14px] text-gray-400 hover:text-white transition-colors whitespace-nowrap"
+                                >
                                     Download Syllabus
                                     <Download size={14} className="md:w-[18px] md:h-[18px]" />
                                 </button>
