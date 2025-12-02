@@ -14,35 +14,21 @@ export default function Navbar() {
     const handleSectionClick = (sectionId, sectionName) => {
         setActive(sectionName);
 
-        const scrollTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
-
-        // Special handling for the hero/top of page
-        if (sectionId === 'home') {
-            if (location.pathname !== '/') {
-                navigate('/', { replace: false });
-                setTimeout(scrollTop, 100);
-            } else {
-                scrollTop();
-            }
-            return;
-        }
-
-        if (location.pathname !== '/') {
-            // If not on home page, navigate to home with hash
-            navigate(`/#${sectionId}`, { replace: false });
-            // Wait for navigation and then scroll
-            setTimeout(() => {
-                const element = document.getElementById(sectionId);
-                if (element) {
-                    element.scrollIntoView({ behavior: 'smooth' });
-                }
-            }, 100);
-        } else {
-            // Already on home page, just scroll
-            const element = document.getElementById(sectionId);
+        const scrollToTarget = () => {
+            const targetId = sectionId === 'home' ? 'home' : sectionId;
+            const element = document.getElementById(targetId);
             if (element) {
                 element.scrollIntoView({ behavior: 'smooth' });
+            } else if (sectionId === 'home') {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
             }
+        };
+
+        if (location.pathname !== '/') {
+            navigate(sectionId === 'home' ? '/#home' : `/#${sectionId}`, { replace: false });
+            setTimeout(scrollToTarget, 200);
+        } else {
+            scrollToTarget();
         }
     };
 
@@ -51,7 +37,14 @@ export default function Navbar() {
         const path = location.pathname;
         if (path === '/') {
             // On home page, check for hash
-            if (location.hash === '#courses') {
+            if (location.hash === '#home') {
+                setActive('home');
+                setTimeout(() => {
+                    const element = document.getElementById('home');
+                    if (element) element.scrollIntoView({ behavior: 'smooth' });
+                    else window.scrollTo({ top: 0, behavior: 'smooth' });
+                }, 100);
+            } else if (location.hash === '#courses') {
                 setActive('courses');
                 setTimeout(() => {
                     const element = document.getElementById('courses');

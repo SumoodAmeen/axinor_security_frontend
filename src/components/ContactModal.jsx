@@ -81,12 +81,17 @@ export default function ContactModal({ isOpen, onClose }) {
                         <div className="space-y-1">
                             <label className="text-gray-300 text-[14px] font-light tracking-wide">Select Inquiry Type</label>
                             <div className="relative">
-                                <select className="w-full bg-[#2A2A2A] border border-white/5 rounded-xl px-4 py-3 text-white text-sm appearance-none focus:outline-none focus:border-red-600 transition cursor-pointer">
+                                <select
+                                    className="w-full bg-[#1B1B1B] border border-white/8 rounded-xl px-4 py-3 pr-14 text-white text-sm uppercase tracking-wider appearance-none focus:outline-none focus:border-white/40 transition cursor-pointer"
+                                >
                                     <option>General Inquiry</option>
                                     <option>Course Details</option>
+                                    <option>Membership</option>
                                 </select>
-                                <div className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+                                <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">
+                                    <span className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-200">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+                                    </span>
                                 </div>
                             </div>
                         </div>
