@@ -4,7 +4,7 @@
 
 ```mermaid
 pie showData
-  title Commit ratio by author (all branches)
+  title Commit ratio by author – all branches
   "SumoodAmeen – 45 commits" : 45
   "g0dmax55 – 32 commits" : 32
   "axinordev – 14 commits" : 14
