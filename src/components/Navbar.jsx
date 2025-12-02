@@ -114,12 +114,15 @@ export default function Navbar() {
 
                     <Link
                         to="/contact"
+                        state={{ scrollToForm: true }}
                         onClick={() => setActive("contact")}
                         className={linkClasses("contact")}
                     >
                         Contact
                     </Link>
                 </div>
+
+
 
                 {/* Right Button */}
                 <button
@@ -219,15 +222,17 @@ export default function Navbar() {
                             About Us
                         </button>
                         <Link
-                            to="/contact"
-                            onClick={() => {
-                                setActive("contact");
-                                setIsOpen(false);
-                            }}
-                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
-                        >
-                            Contact
-                        </Link>
+                             to="/contact"
+                             state={{ scrollToForm: true }}
+                             onClick={() => {
+                                 setActive("contact");
+                                 setIsOpen(false);
+                             }}
+                             className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+                         >
+                             Contact
+                         </Link>
+
 
                         {/* Copyright Text */}
                         <div className="mt-8 text-gray-500 text-[12px] font-light">
