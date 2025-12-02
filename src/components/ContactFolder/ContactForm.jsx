@@ -1,8 +1,51 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import WarningIcon from '../../assets/warning.svg';
 
 export default function ContactForm() {
+    const [formData, setFormData] = useState({
+        fullName: '',
+        phoneNumber: '',
+        email: '',
+        inquiryType: 'General Inquiry',
+        message: ''
+    });
+
+    const handleInputChange = (e) => {
+        const { name, value } = e.target;
+        setFormData(prev => ({
+            ...prev,
+            [name]: value
+        }));
+    };
+
+    const handleSubmit = (e) => {
+        e.preventDefault();
+
+        // Format the message for WhatsApp
+        const message = `*New Contact Form Submission*%0A%0A` +
+            `*Full Name:* ${formData.fullName}%0A` +
+            `*Phone Number:* ${formData.phoneNumber}%0A` +
+            `*Email:* ${formData.email}%0A` +
+            `*Inquiry Type:* ${formData.inquiryType}%0A` +
+            `*Message:* ${formData.message}`;
+
+        // WhatsApp API URL
+        const whatsappURL = `https://wa.me/917559845972?text=${message}`;
+
+        // Open WhatsApp in a new tab
+        window.open(whatsappURL, '_blank');
+
+        // Reset the form
+        setFormData({
+            fullName: '',
+            phoneNumber: '',
+            email: '',
+            inquiryType: 'General Inquiry',
+            message: ''
+        });
+    };
+
     return (
         <section id="contact-form" className="bg-[#101010] py-20 flex justify-center items-center min-h-screen px-4">
             {/* Main Container */}
@@ -43,14 +86,18 @@ export default function ContactForm() {
                         Fill out the form and our team will get back to you shortly.
                     </p>
 
-                    <form className="space-y-3 md:space-y-8 w-full">
+                    <form onSubmit={handleSubmit} className="space-y-3 md:space-y-8 w-full">
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-5">
                             {/* Full Name */}
                             <div className="space-y-2">
                                 <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Full Name</label>
                                 <input
                                     type="text"
+                                    name="fullName"
+                                    value={formData.fullName}
+                                    onChange={handleInputChange}
                                     className="w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
+                                    required
                                 />
                             </div>
 
@@ -59,7 +106,11 @@ export default function ContactForm() {
                                 <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Phone Number</label>
                                 <input
                                     type="tel"
+                                    name="phoneNumber"
+                                    value={formData.phoneNumber}
+                                    onChange={handleInputChange}
                                     className="w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
+                                    required
                                 />
                             </div>
                         </div>
@@ -69,7 +120,11 @@ export default function ContactForm() {
                             <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">E-mail</label>
                             <input
                                 type="email"
+                                name="email"
+                                value={formData.email}
+                                onChange={handleInputChange}
                                 className="w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
+                                required
                             />
                         </div>
 
@@ -77,7 +132,12 @@ export default function ContactForm() {
                         <div className="space-y-6">
                             <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Select Inquiry Type</label>
                             <div className="relative">
-                                <select className="w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base appearance-none focus:outline-none focus:border-red-600 transition cursor-pointer">
+                                <select
+                                    name="inquiryType"
+                                    value={formData.inquiryType}
+                                    onChange={handleInputChange}
+                                    className="w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base appearance-none focus:outline-none focus:border-red-600 transition cursor-pointer"
+                                >
                                     <option>General Inquiry</option>
                                     <option>Course Details</option>
                                 </select>
@@ -92,8 +152,12 @@ export default function ContactForm() {
                             <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Message</label>
                             <textarea
                                 rows="3"
+                                name="message"
+                                value={formData.message}
+                                onChange={handleInputChange}
                                 placeholder="Type any message"
                                 className="w-full md:w-full md:h-[130px] bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition resize-none placeholder-gray-600 md:rows-4"
+                                required
                             ></textarea>
                         </div>
 

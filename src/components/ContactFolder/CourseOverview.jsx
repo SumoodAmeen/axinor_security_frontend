@@ -155,8 +155,27 @@ export default function CourseOverview() {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        console.log('Form submitted:', formData);
-        // Add your form submission logic here
+
+        // Format the message for WhatsApp
+        const message = `*New Course Enrollment - AJCD*%0A%0A` +
+            `*Full Name:* ${formData.fullName}%0A` +
+            `*Email:* ${formData.email}%0A` +
+            `*Phone Number:* ${formData.phoneNumber}%0A` +
+            `*Course:* ${formData.course}`;
+
+        // WhatsApp API URL
+        const whatsappURL = `https://wa.me/917559845972?text=${message}`;
+
+        // Open WhatsApp in a new tab
+        window.open(whatsappURL, '_blank');
+
+        // Optionally reset the form
+        setFormData({
+            fullName: '',
+            email: '',
+            phoneNumber: '',
+            course: ''
+        });
     };
 
 
