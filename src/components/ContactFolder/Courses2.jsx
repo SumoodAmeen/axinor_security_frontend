@@ -3,8 +3,19 @@ import courses from '../../assets/courses.svg';
 import ModuleIcon from '../../assets/module.svg';
 import CalendarIcon from '../../assets/calendar.svg';
 import GlobeIcon from '../../assets/golbe.svg';
+import BrochurePDF from '../../assets/brosures/AOCD.pdf';
+
 
 export default function HeroSection() {
+
+    const handleDownloadBrochure = () => {
+        const link = document.createElement('a');
+        link.href = BrochurePDF;
+        link.download = 'AOCD.pdf';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    };
     return (
         <section className="relative min-h-[55vh] md:min-h-screen bg-[#1C1C1C] overflow-hidden">
             {/* Background Image with Overlay */}
@@ -122,15 +133,10 @@ export default function HeroSection() {
                             Enroll Now
                         </button>
                         <button
-                            onClick={() => {
-                                const element = document.getElementById('course-overview-aocd');
-                                if (element) {
-                                    element.scrollIntoView({ behavior: 'smooth' });
-                                }
-                            }}
-                            className="bg-transparent w-[120px] md:w-[162px] h-[36px] md:h-[45px] text-white px-3 md:px-[20px] py-2 md:py-[8px] rounded-xl font-medium border border-white/30 hover:bg-white/10 transition text-[12px] md:text-[18px]"
+                            onClick={handleDownloadBrochure}
+                            className="bg-transparent w-[120px] md:w-[200px] h-[36px] md:h-[45px] text-white px-0 md:px-0 py-2 md:py-[8px] rounded-xl font-medium border border-white/30 hover:bg-white/10 transition text-[12px] md:text-[18px]"
                         >
-                            Know More
+                            Download Syllabus
                         </button>
                     </div>
                 </div>

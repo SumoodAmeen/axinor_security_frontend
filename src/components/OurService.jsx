@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { ShieldCheck } from 'lucide-react';
-import CyberTrainingImg from "../assets/Cybersecurity Training & Certification.png";
-import VulnerabilityTestingImg from "../assets/Vulnerability Assessment & Penetration Testing.png";
-import SecurityOpsImg from "../assets/Security Operations & Threat Monitoring.png";
-import CloudSecurityImg from "../assets/Cloud Security & Data Protection - Cybersecurity in Cloud Computing Stock Photo _ Adobe Stock 2.png";
-import SecurityAwarenessImg from "../assets/Security Awareness & Corporate Workshops.png";
+import CyberTrainingImg from "../assets/cyber_security.webp";
+import VulnerabilityTestingImg from "../assets/vulnerability.webp";
+import SecurityOpsImg from "../assets/security_operations.webp";
+import CloudSecurityImg from "../assets/cloud_security.webp";
+import SecurityAwarenessImg from "../assets/security_awareness.webp";
 
 // Redesigned OurServices component with dynamic right-side image per active item
 export default function OurServices() {
@@ -115,12 +115,12 @@ export default function OurServices() {
 
           {/* Right media - hidden on mobile, visible on desktop */}
           <div className="hidden lg:flex items-center justify-center">
-            <div className="flex flex-col items-center justify-center gap-4 w-[520px] h-[520px] bg-gradient-to-br from-white/5 via-white/0 to-white/5 rounded-[40px] border border-white/10 p-8">
+            <div className="flex flex-col items-center justify-center gap-4 w-[520px] h-[520px] bg-gradient-to-br from-white/5 via-white/0 to-white/5 rounded-[40px] border border-white/10 p-2">
               {currentImg ? (
                 <img
                   src={currentImg}
                   alt="service"
-                  className="w-full h-full object-contain"
+                  className="w-full h-full rounded-[35px]"
                 />
               ) : (
                 <>

@@ -5,8 +5,10 @@ import InstagramIcon from '../assets/instagram.svg';
 import LinkedinIcon from '../assets/linkedin.svg';
 import FacebookIcon from '../assets/facebook.svg';
 import ContactModal from './ContactModal';
+import { useNavigate } from 'react-router-dom';
 
 export default function Hero() {
+  const navigate = useNavigate();
   const containerRef = useRef(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
 
@@ -135,7 +137,7 @@ export default function Hero() {
 
         <div className="mt-8 md:mt-12 flex flex-row items-center justify-center gap-3 md:gap-6">
           <button
-            onClick={() => setIsModalOpen(true)}
+            onClick={() => navigate('/contact', { state: { scrollToForm: true } })}
             className="flex items-center justify-center px-3 md:px-8 py-3 rounded-xl border border-white text-[14px] md:text-[18px] text-white font-medium hover:bg-white hover:text-black transition w-[139px] md:w-[179px] h-[40px] md:h-[45px]"
           >
             Get Started

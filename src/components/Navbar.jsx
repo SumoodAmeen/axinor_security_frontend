@@ -18,7 +18,7 @@ export default function Navbar() {
 
         if (location.pathname !== '/') {
             // If not on home page, navigate to home with hash
-            navigate('/', { replace: false });
+            navigate(`/#${sectionId}`, { replace: false });
             // Wait for navigation and then scroll
             setTimeout(() => {
                 const element = document.getElementById(sectionId);
@@ -42,10 +42,22 @@ export default function Navbar() {
             // On home page, check for hash
             if (location.hash === '#courses') {
                 setActive('courses');
+                setTimeout(() => {
+                    const element = document.getElementById('courses');
+                    if (element) element.scrollIntoView({ behavior: 'smooth' });
+                }, 100);
             } else if (location.hash === '#services') {
                 setActive('services');
+                setTimeout(() => {
+                    const element = document.getElementById('services');
+                    if (element) element.scrollIntoView({ behavior: 'smooth' });
+                }, 100);
             } else if (location.hash === '#about') {
                 setActive('about');
+                setTimeout(() => {
+                    const element = document.getElementById('about');
+                    if (element) element.scrollIntoView({ behavior: 'smooth' });
+                }, 100);
             } else {
                 setActive('home');
             }
@@ -72,7 +84,10 @@ export default function Navbar() {
                 <div className="hidden md:flex items-center text-[16px] space-x-2 bg-[#252525] backdrop-blur-md px-2 py-1 rounded-xl border border-white/10 shadow-lg w-[448px] h-[48px]">
                     <Link
                         to="/"
-                        onClick={() => setActive("home")}
+                        onClick={() => {
+                            setActive("home");
+                            window.scrollTo({ top: 0, behavior: 'smooth' });
+                        }}
                         className={linkClasses("home")}
                     >
                         Home
@@ -110,7 +125,9 @@ export default function Navbar() {
 
                 {/* Right Button */}
                 <button
-                    onClick={() => setIsModalOpen(true)}
+                    onClick={() => navigate('/contact', { state: { scrollToForm: true } })}
+
+                    aria-label="Get Started"
                     className="hidden md:flex group bg-white text-black text-[16px] font-medium px-1 py-1 rounded-xl shadow-lg 
         transition items-center justify-between gap-3 w-auto min-w-[160px] h-[44px]">
 
@@ -170,6 +187,7 @@ export default function Navbar() {
                             onClick={() => {
                                 setActive("home");
                                 setIsOpen(false);
+                                window.scrollTo({ top: 0, behavior: 'smooth' });
                             }}
                             className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
                         >
