@@ -49,7 +49,7 @@ export default function ContactForm() {
     return (
         <section id="contact-form" className="bg-[#101010] py-20 flex justify-center items-center min-h-screen px-4">
             {/* Main Container */}
-            <div className="w-full max-w-[95%] md:w-[1300px] md:h-[844px] bg-[#1C1C1C] rounded-[20px] md:rounded-[30px] px-4 md:px-6 py-4 md:py-4 md:pt-10 flex flex-row gap-12 items-start shadow-2xl border border-white/5">
+            <div className="w-full max-w-[95%] md:w-[1300px] md:h-[844px] bg-[#1C1C1C] space-y-5 md:space-y-0 rounded-[20px] md:rounded-[30px] px-4 md:px-6 py-4 md:py-4 md:pt-10 flex flex-col md:flex-row gap-12 items-start shadow-2xl border border-white/5">
 
                 {/* Map Section - Left Side - Hidden on Mobile */}
                 <div className="hidden md:flex flex-col shrink-0 space-y-2">
@@ -183,6 +183,31 @@ export default function ContactForm() {
                             We respect your privacy. Your information is never shared.
                         </div>
                     </form>
+                </div>
+
+                {/* Mobile Map Section - Shown only on mobile, below the form */}
+                <div className="md:hidden w-full">
+                    <h2 className="text-[20px] font-heading font-bold text-white mb-4">
+                        Visit Our Office
+                    </h2>
+                    <div className="relative w-full aspect-square rounded-[20px] overflow-hidden bg-[#111] border border-white/10 shadow-lg">
+                        {/* Map Iframe with Grayscale Filter */}
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.1849123458846!2d75.83147697592398!3d11.247803850320459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65b5c94b8f995%3A0x4357529d9b0a5170!2sHiLITE%20Business%20Park%2C%20near%20Tower%202%2C%20Poovangal%2C%20Pantheeramkavu%2C%20Kerala%20673014!5e0!3m2!1sen!2sin!4v1764588251156!5m2!1sen!2sin"
+                            width="100%"
+                            height="100%"
+                            style={{ border: 0, filter: 'grayscale(100%) invert(90%) contrast(120%)' }}
+                            allowFullScreen=""
+                            loading="lazy"
+                            referrerPolicy="no-referrer-when-downgrade"
+                            title="Office Location Mobile"
+                        ></iframe>
+                        {/* Custom Directions Button Overlay */}
+                        <div className="absolute top-4 left-4 bg-white text-black px-3 py-2 rounded-lg flex items-center gap-2 shadow-lg cursor-pointer hover:bg-gray-100 transition z-10">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-map-pin"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+                            <span className="text-sm font-medium">Directions</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
