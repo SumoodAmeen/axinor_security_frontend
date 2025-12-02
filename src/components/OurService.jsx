@@ -5,6 +5,7 @@ import VulnerabilityTestingImg from "../assets/vulnerability.webp";
 import SecurityOpsImg from "../assets/security_operations.webp";
 import CloudSecurityImg from "../assets/cloud_security.webp";
 import SecurityAwarenessImg from "../assets/security_awareness.webp";
+import ServicesHeroImg from "../assets/244.png";
 
 // Redesigned OurServices component with dynamic right-side image per active item
 export default function OurServices() {
@@ -43,7 +44,7 @@ export default function OurServices() {
     },
   ];
 
-  const currentImg = activeService == null ? null : services[activeService].img;
+  const currentImg = activeService == null ? ServicesHeroImg : services[activeService].img;
 
   return (
     <section id="services" className="relative py-16 md:py-24 bg-[#101010] overflow-hidden">
@@ -75,6 +76,7 @@ export default function OurServices() {
           In today's connected world, security is more than a need it's a responsibility. Our services are
           designed to strengthen individuals and organizations against evolving cyber threats.
         </p>
+
 
         <div className="grid grid-cols-1 lg:grid-cols-[60%_40%] gap-10 items-start">
           {/* Left List */}
@@ -111,6 +113,19 @@ export default function OurServices() {
                 <div className="h-px bg-[#8F8686] h-[1px] w-[97%] my-1 md:my-2" />
               </div>
             ))}
+
+            {activeService === null && (
+              <div className="mt-6 md:hidden flex justify-center">
+                <div className="w-[90%] rounded-3xl border border-white/10 overflow-hidden shadow-[0_20px_45px_rgba(0,0,0,0.45)]">
+                  <img
+                    src={ServicesHeroImg}
+                    alt="Axinor cybersecurity specialists"
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Right media - hidden on mobile, visible on desktop */}
@@ -120,7 +135,8 @@ export default function OurServices() {
                 <img
                   src={currentImg}
                   alt="service"
-                  className="w-full h-full rounded-[35px]"
+                  className="w-full h-full rounded-[35px] object-cover"
+                  loading="lazy"
                 />
               ) : (
                 <>
