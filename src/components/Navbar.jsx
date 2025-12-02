@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import Logo from '../assets/security_logo.svg';
-import ContactModal from './ContactModal';
 
 // Standalone Navbar component (save as src/components/Navbar.jsx)
 export default function Navbar() {
@@ -10,7 +9,6 @@ export default function Navbar() {
     const navigate = useNavigate();
     const [isOpen, setIsOpen] = useState(false);
     const [active, setActive] = useState("home");
-    const [isModalOpen, setIsModalOpen] = useState(false);
 
     // Helper function to navigate to home page section
     const handleSectionClick = (sectionId, sectionName) => {
@@ -241,9 +239,6 @@ export default function Navbar() {
                     <div className="h-48 bg-gradient-to-t from-red-900/60 via-red-900/20 to-transparent pointer-events-none" />
                 </div>
             )}
-
-            {/* Contact Modal */}
-            <ContactModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
         </nav>
     );
 }

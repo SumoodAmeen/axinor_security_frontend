@@ -1,16 +1,13 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import HeroImage from '../assets/hero_cover.webp';
 import NodesImage from '../assets/nodes.svg';
 import InstagramIcon from '../assets/instagram.svg';
 import LinkedinIcon from '../assets/linkedin.svg';
-import FacebookIcon from '../assets/facebook.svg';
-import ContactModal from './ContactModal';
 import { useNavigate } from 'react-router-dom';
 
 export default function Hero() {
   const navigate = useNavigate();
   const containerRef = useRef(null);
-  const [isModalOpen, setIsModalOpen] = useState(false);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -187,9 +184,6 @@ export default function Hero() {
           }
         }
       `}</style>
-
-      {/* Contact Modal */}
-      <ContactModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
     </section>
   );
 }
