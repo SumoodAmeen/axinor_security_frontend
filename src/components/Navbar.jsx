@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import Logo from '../assets/security_logo.svg';
 import ContactModal from './ContactModal';
@@ -7,9 +7,33 @@ import ContactModal from './ContactModal';
 // Standalone Navbar component (save as src/components/Navbar.jsx)
 export default function Navbar() {
     const location = useLocation();
+    const navigate = useNavigate();
     const [isOpen, setIsOpen] = useState(false);
     const [active, setActive] = useState("home");
     const [isModalOpen, setIsModalOpen] = useState(false);
+
+    // Helper function to navigate to home page section
+    const handleSectionClick = (sectionId, sectionName) => {
+        setActive(sectionName);
+
+        if (location.pathname !== '/') {
+            // If not on home page, navigate to home with hash
+            navigate('/', { replace: false });
+            // Wait for navigation and then scroll
+            setTimeout(() => {
+                const element = document.getElementById(sectionId);
+                if (element) {
+                    element.scrollIntoView({ behavior: 'smooth' });
+                }
+            }, 100);
+        } else {
+            // Already on home page, just scroll
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    };
 
     // Update active state based on current route
     useEffect(() => {
@@ -54,29 +78,26 @@ export default function Navbar() {
                         Home
                     </Link>
 
-                    <a
-                        href="#courses"
-                        onClick={() => setActive("courses")}
+                    <button
+                        onClick={() => handleSectionClick("courses", "courses")}
                         className={linkClasses("courses")}
                     >
                         Courses
-                    </a>
+                    </button>
 
-                    <a
-                        href="#services"
-                        onClick={() => setActive("services")}
+                    <button
+                        onClick={() => handleSectionClick("services", "services")}
                         className={linkClasses("services")}
                     >
                         Services
-                    </a>
+                    </button>
 
-                    <a
-                        href="#about"
-                        onClick={() => setActive("about")}
+                    <button
+                        onClick={() => handleSectionClick("about", "about")}
                         className={linkClasses("about")}
                     >
                         About Us
-                    </a>
+                    </button>
 
                     <Link
                         to="/contact"
@@ -154,36 +175,33 @@ export default function Navbar() {
                         >
                             Home
                         </Link>
-                        <a
-                            href="#courses"
+                        <button
                             onClick={() => {
-                                setActive("courses");
+                                handleSectionClick("courses", "courses");
                                 setIsOpen(false);
                             }}
-                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition w-full text-left"
                         >
                             Courses
-                        </a>
-                        <a
-                            href="#services"
+                        </button>
+                        <button
                             onClick={() => {
-                                setActive("services");
+                                handleSectionClick("services", "services");
                                 setIsOpen(false);
                             }}
-                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition w-full text-left"
                         >
                             Services
-                        </a>
-                        <a
-                            href="#about"
+                        </button>
+                        <button
                             onClick={() => {
-                                setActive("about");
+                                handleSectionClick("about", "about");
                                 setIsOpen(false);
                             }}
-                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition w-full text-left"
                         >
                             About Us
-                        </a>
+                        </button>
                         <Link
                             to="/contact"
                             onClick={() => {
