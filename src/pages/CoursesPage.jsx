@@ -9,7 +9,6 @@ const CoursesPage = () => {
         <>
             <Courses />
             <CourseOverview />
-            <Testimonials />
             <ContactUs />
         </>
     )

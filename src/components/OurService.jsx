@@ -111,19 +111,6 @@ export default function OurServices() {
                 <div className="h-px bg-[#8F8686] h-[1px] w-[97%] my-1 md:my-2" />
               </div>
             ))}
-
-            {activeService === null && (
-              <div className="mt-6 md:hidden flex justify-center">
-                <div className="w-[90%] aspect-square bg-gradient-to-br from-white/5 via-transparent to-white/5 rounded-3xl border border-white/10 p-6 flex flex-col items-center justify-center gap-4">
-                  <div className="w-28 h-28 flex items-center justify-center rounded-2xl bg-white/5 border border-white/10">
-                    <ShieldCheck className="w-14 h-14 text-white" />
-                  </div>
-                  <p className="text-center text-white/70 text-sm">
-                    Axinor unifies training, operations, cloud controls, and awareness to secure every layer.
-                  </p>
-                </div>
-              </div>
-            )}
           </div>
 
           {/* Right media - hidden on mobile, visible on desktop */}

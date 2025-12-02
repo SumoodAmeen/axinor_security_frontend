@@ -66,7 +66,7 @@ export default function Membership() {
                     />
 
                     {/* OUTER FRAME: creates the thin black border/padding seen in the design */}
-                    <div className="p-[5px] md:p-[8px] bg-[#101010] rounded-2xl border border-[#F5F5F5]/30 w-[309.49px] md:w-[450px] h-[387.49px] md:min-h-[590px]" style={{ zIndex: 10 }}>
+                    <div className="p-[5px] md:p-[8px] bg-[#101010] rounded-2xl border border-[#F5F5F5]/30 w-[309.49px] md:w-[450px] h-[427.49px] md:min-h-[590px]" style={{ zIndex: 10 }}>
 
                         {/* INNER CARD: gradient panel that sits inside the padded frame */}
                         <div
