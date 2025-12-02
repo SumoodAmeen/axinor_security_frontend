@@ -110,10 +110,26 @@ export default function HeroSection() {
 
                     {/* CTA Buttons - Side by Side on Both Mobile and Desktop */}
                     <div className="flex flex-row gap-3 md:gap-4 mt-4 justify-center">
-                        <button className="bg-white w-[130px] md:w-[206px] h-[36px] md:h-[45px] text-black px-4 md:px-[20px] py-2 md:py-[7px] rounded-xl font-medium hover:bg-gray-100 transition text-[12px] md:text-[18px]">
+                        <button
+                            onClick={() => {
+                                const element = document.getElementById('course-overview-aocd');
+                                if (element) {
+                                    element.scrollIntoView({ behavior: 'smooth' });
+                                }
+                            }}
+                            className="bg-white w-[130px] md:w-[206px] h-[36px] md:h-[45px] text-black px-4 md:px-[20px] py-2 md:py-[7px] rounded-xl font-medium hover:bg-gray-100 transition text-[12px] md:text-[18px]"
+                        >
                             Enroll Now
                         </button>
-                        <button className="bg-transparent w-[120px] md:w-[162px] h-[36px] md:h-[45px] text-white px-3 md:px-[20px] py-2 md:py-[8px] rounded-xl font-medium border border-white/30 hover:bg-white/10 transition text-[12px] md:text-[18px]">
+                        <button
+                            onClick={() => {
+                                const element = document.getElementById('course-overview-aocd');
+                                if (element) {
+                                    element.scrollIntoView({ behavior: 'smooth' });
+                                }
+                            }}
+                            className="bg-transparent w-[120px] md:w-[162px] h-[36px] md:h-[45px] text-white px-3 md:px-[20px] py-2 md:py-[8px] rounded-xl font-medium border border-white/30 hover:bg-white/10 transition text-[12px] md:text-[18px]"
+                        >
                             Know More
                         </button>
                     </div>

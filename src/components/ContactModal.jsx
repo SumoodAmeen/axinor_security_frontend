@@ -84,8 +84,6 @@ export default function ContactModal({ isOpen, onClose }) {
                                 <select className="w-full bg-[#2A2A2A] border border-white/5 rounded-xl px-4 py-3 text-white text-sm appearance-none focus:outline-none focus:border-red-600 transition cursor-pointer">
                                     <option>General Inquiry</option>
                                     <option>Course Details</option>
-                                    <option>Business Partnership</option>
-                                    <option>Support</option>
                                 </select>
                                 <div className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m6 9 6 6 6-6" /></svg>

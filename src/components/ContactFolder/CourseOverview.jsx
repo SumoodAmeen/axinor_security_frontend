@@ -170,7 +170,7 @@ export default function CourseOverview() {
     };
 
     return (
-        <section className="bg-[#101010] text-white py-8 md:py-16 lg:py-24 px-4 md:px-6 lg:px-[70px] relative" >
+        <section id="course-overview-ajcd" className="bg-[#101010] text-white py-8 md:py-16 lg:py-24 px-4 md:px-6 lg:px-[70px] relative" >
             {/* Gradient overlay for smooth transition */}
             <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-black/40 to-[#101010] pointer-events-none" />
 
