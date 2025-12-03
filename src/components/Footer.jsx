@@ -57,7 +57,7 @@ export default function Footer() {
                 </li>
                 <li className="flex items-center gap-2 md:gap-3">
                   <img src={CallIcon} alt="Phone" className="w-[15px] h-[15px] brightness-0 invert" />
-                  +91 987543322
+                  +91 9074862605
                 </li>
                 <li className="flex items-center gap-2 md:gap-3">
                   <img src={MailIcon} alt="Mail" className="w-[15px] h-[15px] brightness-0 invert" />

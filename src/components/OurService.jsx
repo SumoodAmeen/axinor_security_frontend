@@ -92,16 +92,16 @@ export default function OurServices() {
                     <div className="text-white text-[15px] md:text-[25px] font-[400] leading-snug md:leading-normal">{s.id}. {s.title}</div>
                     {activeService === idx && (
                       <>
-                        <div className="text-gray-400 text-[14px] md:text-sm mt-2">
+                        <div className="text-gray-400 text-[14px] text-justify w-[100%] pl-4 break-all md:text-sm mt-2">
                           {s.desc}
                         </div>
                         {/* Mobile image - shown inside accordion when expanded */}
-                        <div className="mt-4 md:hidden flex justify-center">
-                          <div className="w-[90%] min-h-[220px] aspect-square bg-gradient-to-br from-white/5 via-transparent to-white/5 rounded-3xl border border-white/10 p-4">
+                        <div className="mt-4 md:hidden flex justify-center pl-4">
+                          <div className="w-[90%] min-h-[220px] aspect-square bg-gradient-to-br from-white/5 via-transparent to-white/5 rounded-3xl border border-white/10 p-1">
                             <img
                               src={s.img}
                               alt={s.title}
-                              className="w-full h-full object-contain"
+                              className="w-full h-full rounded-[20px]"
                             />
                           </div>
                         </div>
@@ -115,7 +115,7 @@ export default function OurServices() {
             ))}
 
             {activeService === null && (
-              <div className="mt-6 md:hidden flex justify-center">
+              <div className="hidden">
                 <div className="w-[90%] rounded-3xl border border-white/10 overflow-hidden shadow-[0_20px_45px_rgba(0,0,0,0.45)]">
                   <img
                     src={ServicesHeroImg}
