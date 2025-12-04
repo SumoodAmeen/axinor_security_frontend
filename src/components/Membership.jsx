@@ -46,7 +46,7 @@ export default function Membership() {
                 </h2>
 
                 <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 w-[364px] md:w-[750px] mb-8 md:mb-12 leading-relaxed relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:mx-auto">
-                    Gain access to exclusive resources, community updates, real-time alerts, and member-only cybersecurity insights.
+                    Gain access to exclusive resources, community updates, real time alerts, and member only cybersecurity insights.
                 </p>
 
                 {/* Card stack container (centered) */}

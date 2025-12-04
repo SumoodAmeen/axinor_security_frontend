@@ -25,7 +25,7 @@ export default function Footer() {
             />
 
             <p className="text-gray-400 md:text-[16px] text-[14px] leading-relaxed max-w-[573px]">
-              At Axinor Security, we combine expert-led training with real-world
+              At Axinor Security, we combine expert led training with real world
               security solutions to build skilled cyber professionals and
               strengthen the defenses of organizations across industries.
             </p>

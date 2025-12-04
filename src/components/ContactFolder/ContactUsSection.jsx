@@ -63,8 +63,10 @@ export default function ContactUsSection() {
                             <img src={CallIcon} alt="Call" className="w-5 h-5 md:w-6 md:h-6" />
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Call Us At</p>
                         </div>
-                        <div className="text-white text-[16px] md:text-[20px] font-light mb-1">+91 9074862605</div>
-                        {/* <div className="text-white text-[16px] md:text-[20px] font-light mb-8">+91 98754 33212</div> */}
+                        <div className="text-white text-[16px] md:text-[20px] font-light mb-1">
+                            +91 9074862605<br />
+                            +91 7559845972
+                        </div>
 
                         <div className="flex items-center justify-between text-[12px] md:text-[16px] text-[#F5F5F5] mt-auto">
                             <span>Available on:</span>
