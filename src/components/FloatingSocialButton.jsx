@@ -15,7 +15,7 @@ export default function FloatingSocialButton() {
                     }`}
             >
                 <a
-                    href="https://wa.me/1234567890"
+                    href="https://wa.me/919074862605"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-10 h-10 flex items-center justify-center bg-white shadow-lg border-b border-gray-100"
@@ -24,7 +24,7 @@ export default function FloatingSocialButton() {
                 </a>
 
                 <a
-                    href="tel:+1234567890"
+                    href="tel:+919074862605"
                     className="w-10 h-10 flex items-center justify-center bg-white shadow-lg"
                 >
                     <img src={PhoneIcon} alt="Phone" className="w-10 h-10" />
