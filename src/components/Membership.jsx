@@ -154,7 +154,7 @@ export default function Membership() {
                                     </li>
                                     <li className="flex items-start gap-2 md:gap-3">
                                         <img src={pointIcon} alt="check" className="w-4 h-4 md:w-4 md:h-4 flex-shrink-0" />
-                                        <span>Weekly Live CTF's</span>
+                                        <span>Weekly Live CTFs</span>
                                     </li>
                                 </ul>
 

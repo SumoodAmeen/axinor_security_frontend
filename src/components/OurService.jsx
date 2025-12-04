@@ -73,7 +73,7 @@ export default function OurServices() {
         </h2>
 
         <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 w-[364px] md:w-[740px] mb-16 leading-relaxed relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:mx-auto">
-          In today's connected world, security is more than a need it's a responsibility. Our services are
+          In today's connected world, security is more than a need—it's a responsibility. Our services are
           designed to strengthen individuals and organizations against evolving cyber threats.
         </p>
 

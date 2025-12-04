@@ -96,7 +96,7 @@ export default function Footer() {
 
           {/* Terms / Privacy */}
           <div className="text-gray-500 text-sm gap-4  text-center">
-            <a href="#" className="hover:text-white transition">Terms & Condition</a>
+            <a href="#" className="hover:text-white transition">Terms & Conditions</a>
             <span>/</span>
             <a href="#" className="hover:text-white transition">Privacy Policy</a>
           </div>

@@ -18,9 +18,9 @@ export default function CourseOverview() {
             title: 'INTRODUCTION & FOUNDATIONS',
             topics: [
                 'What Is Cyber Security?',
-                'Ethical Hacking vs MaliciousHacking',
+                'Ethical Hacking vs Malicious Hacking',
                 'What Is Malware?',
-                'Basic Terminologie',
+                'Basic Terminology',
                 'CIA Triad',
                 'Cyber Kill Chain & Phases of Hacking',
                 'Introduction to Security Policies & Responsible Disclosure'
@@ -28,16 +28,16 @@ export default function CourseOverview() {
         },
         {
             id: 2,
-            title: 'NETWORKING FUNDAMENTAL',
+            title: 'NETWORKING FUNDAMENTALS',
             topics: [
                 'Networking Basics',
                 'OSI & TCP/IP Models',
                 'IP Addressing & Subnetting',
-                'MAC Address, ARP, and LANCommunicatio',
+                'MAC Address, ARP, and LAN Communication',
                 'TCP vs UDP',
-                'Common Ports & Protocol',
+                'Common Ports & Protocols',
                 'Networking Devices',
-                'DNS & Name Resolutio'
+                'DNS & Name Resolution'
             ]
         },
         {
@@ -56,10 +56,10 @@ export default function CourseOverview() {
             title: 'RECONNAISSANCE & OSINT',
             topics: [
                 'Reconnaissance Types',
-                'Google Dorking & Advanced Search Operator',
-                'Meta data Extraction from File',
+                'Google Dorking & Advanced Search Operators',
+                'Metadata Extraction from Files',
                 'Subdomain Discovery',
-                'Shodan Basics & Shodan Dork',
+                'Shodan Basics & Shodan Dorks',
                 'Social Engineering Fundamentals'
 
             ]
