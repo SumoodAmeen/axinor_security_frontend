@@ -57,7 +57,7 @@ export default function WhyUs() {
                     </h3>
 
                     {/* Cards grid */}
-                    <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[18px] md:gap-[120px] justify-items-center">
+                    <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px] md:gap-[120px] justify-items-center">
                         {cards.map((card, index) => (
                             <div
                                 key={index}

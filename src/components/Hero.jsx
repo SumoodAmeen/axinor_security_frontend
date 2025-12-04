@@ -72,12 +72,12 @@ export default function Hero() {
 
       {/* Background image (on top of dots) */}
       <div
-        className="absolute inset-0 bg-no-repeat py-40 md:py-[405px]"
+        className="absolute inset-0 bg-no-repeat py-20 md:py-[405px]"
         style={{
           zIndex: 10,
           backgroundImage: `url(${HeroImage})`,
           backgroundSize: window.innerWidth < 768 ? 'contain' : 'cover',
-          backgroundPosition: window.innerWidth < 768 ? 'center 15%' : 'center 30%',
+          backgroundPosition: window.innerWidth < 768 ? 'center 8%' : 'center 30%',
           maskImage: 'linear-gradient(to bottom, black 70%, transparent 100%)',
           WebkitMaskImage: 'linear-gradient(to bottom, black 70%, transparent 100%)'
         }}
@@ -86,7 +86,7 @@ export default function Hero() {
 
       {/* put this at the end of the section, after your content */}
       <div
-        className="absolute top-[35%] left-0 right-0 h-72 md:hidden pointer-events-none"
+        className="absolute top-[31%] left-0 right-0 h-72 md:hidden pointer-events-none"
         style={{ zIndex: 15 }}
         aria-hidden="true"
       >
@@ -109,7 +109,7 @@ export default function Hero() {
       />
 
       {/* Content container (above everything) */}
-      <div className="relative z-20 max-w-6xl mx-auto px-6 py-20 md:pt-[300px] md:pb-[150px]">
+      <div className="relative z-20 max-w-6xl mx-auto px-6 md:py-20 pt-12 md:pt-[300px] md:pb-[150px]">
         <div className="flex items-center justify-center mb-4 md:mb-6">
           <div className="w-24 md:w-24 h-[1px] md:h-[2px] mr-2 md:mr-4" style={{ background: 'linear-gradient(to right, transparent, rgba(255,255,255,0.6))' }} />
           <div className="inline-flex items-center justify-center px-1 border-[1.5px] md:border-[2px] border-white/30 text-[9.23px] md:text-[12px] rounded-[8px] md:rounded-[10px] text-white/90 w-[85.38px] md:w-[111px] h-[20px] md:h-[26px]">

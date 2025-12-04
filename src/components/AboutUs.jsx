@@ -161,7 +161,7 @@ export default function AboutUs() {
                     </div>
 
                     {/* Vertical separator */}
-                    <div className="w-px h-20 bg-white mx-4" />
+                    <div className="w-px h-20 bg-white/20 mx-4" />
 
                     <div className="flex-1">
                         <div className="text-[40px] text-white font-[600] leading-none">20+</div>
