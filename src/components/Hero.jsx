@@ -123,7 +123,7 @@ export default function Hero() {
           <span className="block">Where Cybersecurity</span>
           <span className="block">Skills Meet <span className="text-[#EB0000]">Real</span></span>
           <span className="block">
-            <span className="text-[#EB0000]">World Defense!</span>
+            <span className="text-[#EB0000]">World Defence!</span>
           </span>
         </h1>
 

@@ -54,7 +54,7 @@ export default function HeroSection() {
                     {/* Main Heading */}
                     <h1 className="text-[20px] md:text-[40px] lg:text-[40px] font-bold text-white mb-6 md:mb-10 max-w-4xl leading-tight">
                         Axinor Offensive Cyber <br />
-                        <span className="text-[#EB0000]">Defender</span> Testing
+                        <span className="text-[#EB0000]">Defender</span>
                     </h1>
 
                     {/* Info Cards - Mobile: Horizontal Layout, Desktop: Horizontal */}
