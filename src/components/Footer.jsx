@@ -55,9 +55,12 @@ export default function Footer() {
                   <img src={LocationIcon} alt="Location" className="w-[15px] h-[15px] brightness-0 invert flex-shrink-0 mt-0.5" />
                   <span className="break-words">HiLITE Business Park - Tower 2, 7th floor (MPM-X205), Poovangal, Kozhikode, Pantheerankavu, Kerala 673014</span>
                 </li>
-                <li className="flex items-center gap-2 md:gap-3">
-                  <img src={CallIcon} alt="Phone" className="w-[15px] h-[15px] brightness-0 invert" />
-                  +91 9074862605
+                <li className="flex items-start gap-2 md:gap-3">
+                  <img src={CallIcon} alt="Phone" className="w-[15px] h-[15px] brightness-0 invert mt-0.5" />
+                  <span className="flex flex-col leading-tight">
+                    <span>+91 9074862605</span>
+                    <span>+91 7559845972</span>
+                  </span>
                 </li>
                 <li className="flex items-center gap-2 md:gap-3">
                   <img src={MailIcon} alt="Mail" className="w-[15px] h-[15px] brightness-0 invert" />

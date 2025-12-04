@@ -147,9 +147,10 @@ export default function CourseOverview() {
 
     const handleInputChange = (e) => {
         const { name, value } = e.target;
+        const nextValue = name === 'phoneNumber' ? value.replace(/[^0-9]/g, '') : value;
         setFormData(prev => ({
             ...prev,
-            [name]: value
+            [name]: nextValue
         }));
     };
 
@@ -315,16 +316,20 @@ export default function CourseOverview() {
                                     >
                                         Phone Number
                                     </label>
-                                    <input
-                                        type="tel"
-                                        id="phoneNumber"
-                                        name="phoneNumber"
-                                        value={formData.phoneNumber}
-                                        onChange={handleInputChange}
-                                        className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#F5F5F5]/10 border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
-                                        placeholder=""
-                                        required
-                                    />
+                                <input
+                                    type="tel"
+                                    id="phoneNumber"
+                                    name="phoneNumber"
+                                    value={formData.phoneNumber}
+                                    onChange={handleInputChange}
+                                    className="w-full md:w-[491px] h-[40px] md:h-[50px] bg-[#F5F5F5]/10 border border-gray-800 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-[12px] md:text-base placeholder-gray-600 focus:outline-none focus:border-[#EB0000] transition-colors"
+                                    placeholder=""
+                                    inputMode="numeric"
+                                    pattern="[0-9]*"
+                                    maxLength="15"
+                                    required
+                                />
+
                                 </div>
 
                                 {/* Course */}
