@@ -9,7 +9,7 @@ export default function CourseOverview() {
         fullName: '',
         email: '',
         phoneNumber: '',
-        course: ''
+        course: 'Axinor Offensive Cyber Defender'
     });
 
     const modules = [
@@ -156,7 +156,7 @@ export default function CourseOverview() {
             fullName: '',
             email: '',
             phoneNumber: '',
-            course: ''
+            course: 'Axinor Offensive Cyber Defender'
         });
     };
 
