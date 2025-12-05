@@ -151,10 +151,10 @@ export default function Hero() {
 
         {/* Social Icons */}
         <div className="mt-8 md:mt-10 flex items-center justify-center gap-5 md:gap-6">
-          <a href="https://www.instagram.com/axinorsec?igsh=dDFnMzJ2cjd6NHgz" className="hover:opacity-90 transition hover:scale-110 duration-300">
+          <a href="https://www.instagram.com/axinorsec?igsh=dDFnMzJ2cjd6NHgz" target="_blank" className="hover:opacity-90 transition hover:scale-110 duration-300">
             <img src={InstagramIcon} alt="Instagram" className="w-[30px] h-[30px] md:w-7 md:h-7 opacity-90 hover:opacity-100" />
           </a>
-          <a href="https://www.linkedin.com/company/axinor-security/" className="hover:opacity-90 transition hover:scale-110 duration-300">
+          <a href="https://www.linkedin.com/company/axinor-security/" target="_blank" className="hover:opacity-90  transition hover:scale-110 duration-300">
             <img src={LinkedinIcon} alt="LinkedIn" className="w-[30px] h-[30px] md:w-7 md:h-7 opacity-90 hover:opacity-100" />
           </a>
         </div>
