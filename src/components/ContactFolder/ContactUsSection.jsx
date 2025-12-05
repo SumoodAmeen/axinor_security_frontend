@@ -58,7 +58,7 @@ export default function ContactUsSection() {
                 {/* Cards Grid */}
                 <div className="flex flex-col md:flex-row justify-center gap-6 flex-wrap">
                     {/* Call Us Card */}
-                    <div className="bg-[#242323]/60 border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] flex flex-col">
+                    <div className="bg-[#242323]/60 border-[0.8px] border-red-900/30 rounded-2xl p-6 text-left hover:border-red-900/30 transition-colors group w-full md:w-[420px] md:h-[239px] h-[201px] flex flex-col">
                         <div className="flex items-center gap-3 mb-6">
                             <img src={CallIcon} alt="Call" className="w-5 h-5 md:w-6 md:h-6" />
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Call Us At</p>
@@ -68,10 +68,10 @@ export default function ContactUsSection() {
                             +91 7559845972
                         </div>
 
-                        <div className="flex items-center justify-between text-[12px] md:text-[16px] text-[#F5F5F5] mt-auto">
+                        {/*<div className="flex items-center justify-between text-[12px] md:text-[16px] text-[#F5F5F5] mt-auto">
                             <span>Available on:</span>
                             <span className="bg-[#393939] px-2 py-1 md:px-3 md:py-1 rounded-xl text-[12px] md:text-base">Mon-Sat, 9 AM to 6 PM.</span>
-                        </div>
+                        </div> */}
                     </div>
 
                     {/* Mail Us Card */}
