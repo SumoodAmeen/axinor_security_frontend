@@ -51,7 +51,7 @@ export default function Contact() {
 
                 {/* short description */}
                 <p className="w-[336px] md:w-[501px] mx-auto font-light text-gray-300 text-[14px] md:text-[16px] mb-8 leading-relaxed">
-                    Have questions about a course or need help securing your organization? Reach out to our team will guide you .
+                    Have questions about a course or need help securing your organization? Reach out to our team and we'll guide you.
                 </p>
 
                 {/* CTA (centered). arrow inside circle rotates on hover */}

@@ -25,7 +25,7 @@ export default function Footer() {
             />
 
             <p className="text-gray-400 md:text-[16px] text-[14px] leading-relaxed max-w-[573px]">
-              At Axinor Security, we combine expert-led training with real-world
+              At Axinor Security, we combine expert led training with real world
               security solutions to build skilled cyber professionals and
               strengthen the defenses of organizations across industries.
             </p>
@@ -55,9 +55,12 @@ export default function Footer() {
                   <img src={LocationIcon} alt="Location" className="w-[15px] h-[15px] brightness-0 invert flex-shrink-0 mt-0.5" />
                   <span className="break-words">HiLITE Business Park - Tower 2, 7th floor (MPM-X205), Poovangal, Kozhikode, Pantheerankavu, Kerala 673014</span>
                 </li>
-                <li className="flex items-center gap-2 md:gap-3">
-                  <img src={CallIcon} alt="Phone" className="w-[15px] h-[15px] brightness-0 invert" />
-                  +91 9074862605
+                <li className="flex items-start gap-2 md:gap-3">
+                  <img src={CallIcon} alt="Phone" className="w-[15px] h-[15px] brightness-0 invert mt-0.5" />
+                  <span className="flex flex-col leading-tight">
+                    <span>+91 9074862605</span>
+                    <span>+91 7559845972</span>
+                  </span>
                 </li>
                 <li className="flex items-center gap-2 md:gap-3">
                   <img src={MailIcon} alt="Mail" className="w-[15px] h-[15px] brightness-0 invert" />
@@ -96,7 +99,7 @@ export default function Footer() {
 
           {/* Terms / Privacy */}
           <div className="text-gray-500 text-sm gap-4  text-center">
-            <a href="#" className="hover:text-white transition">Terms & Condition</a>
+            <a href="#" className="hover:text-white transition">Terms & Conditions</a>
             <span>/</span>
             <a href="#" className="hover:text-white transition">Privacy Policy</a>
           </div>

@@ -63,11 +63,13 @@ export default function ContactUsSection() {
                             <img src={CallIcon} alt="Call" className="w-5 h-5 md:w-6 md:h-6" />
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Call Us At</p>
                         </div>
-                        <div className="text-white text-[16px] md:text-[20px] font-light mb-1">+91 9074862605</div>
-                        {/* <div className="text-white text-[16px] md:text-[20px] font-light mb-8">+91 98754 33212</div> */}
+                        <div className="text-white text-[16px] md:text-[20px] font-light mb-1">
+                            +91 9074862605<br />
+                            +91 7559845972
+                        </div>
 
                         <div className="flex items-center justify-between text-[12px] md:text-[16px] text-[#F5F5F5] mt-auto">
-                            <span>Available On :</span>
+                            <span>Available on:</span>
                             <span className="bg-[#393939] px-2 py-1 md:px-3 md:py-1 rounded-xl text-[12px] md:text-base">Mon-Sat, 9 AM to 6 PM.</span>
                         </div>
                     </div>
@@ -92,13 +94,13 @@ export default function ContactUsSection() {
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Find Us At</p>
                         </div>
                         <div className="text-white text-[16px] md:text-[20px] mb-5">
-                            Hilite Business Park , 7 th Floor ,<br /> Tower 2
+                            HiLITE Business Park, 7th Floor,<br /> Tower 2
                             <br />
-                            Kozhikode , Kerala , India
+                            Kozhikode, Kerala, India
                         </div>
 
                         <div className="flex items-center justify-between text-[12px] md:text-[16px] text-[#F5F5F5] mt-auto">
-                            <span>Open On :</span>
+                            <span>Open on:</span>
                             <span className="bg-[#393939] px-2 py-1 md:px-3 md:py-1 rounded-xl text-[12px] md:text-base text-gray-300">Mon-Sat, 9 AM to 6 PM.</span>
                         </div>
                     </div>

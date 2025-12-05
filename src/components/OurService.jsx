@@ -15,19 +15,19 @@ export default function OurServices() {
     {
       id: 1,
       title: 'Cybersecurity Training & Certification',
-      desc: 'Gain in-depth cybersecurity skills through structured training programs designed to meet industry standards. Our certification pathways equip you with the knowledge, tools, and hands-on experience needed to excel in real-world security environments and stand out to employers.',
+      desc: 'Gain in depth cybersecurity skills through structured training programs designed to meet industry standards. Our certification pathways equip you with the knowledge, tools, and hands on experience needed to excel in real world security environments and stand out to employers.',
       img: CyberTrainingImg,
     },
     {
       id: 2,
       title: 'Vulnerability Assessment & Penetration Testing',
-      desc: 'We conduct thorough vulnerability assessments and controlled penetration testing to identify security gaps across your systems, applications, and network. Our detailed reports provide clear, actionable insights to help you strengthen your security posture and prevent real-world cyber threats.',
+      desc: 'We conduct thorough vulnerability assessments and controlled penetration testing to identify security gaps across your systems, applications, and network. Our detailed reports provide clear, actionable insights to help you strengthen your security posture and prevent real world cyber threats.',
       img: VulnerabilityTestingImg,
     },
     {
       id: 3,
       title: 'Security Operations & Threat Monitoring',
-      desc: 'We provide continuous security operations and real-time threat monitoring to safeguard your digital infrastructure. Our team proactively detects, analyzes, and responds to suspicious activities, ensuring rapid incident mitigation and uninterrupted protection for your business.',
+      desc: 'We provide continuous security operations and real time threat monitoring to safeguard your digital infrastructure. Our team proactively detects, analyzes, and responds to suspicious activities, ensuring rapid incident mitigation and uninterrupted protection for your business.',
       img: SecurityOpsImg,
     },
     {
@@ -73,7 +73,7 @@ export default function OurServices() {
         </h2>
 
         <p className="text-center text-[14px] md:text-[18px] font-light text-gray-300 w-[364px] md:w-[740px] mb-16 leading-relaxed relative left-1/2 -translate-x-1/2 md:left-0 md:translate-x-0 md:mx-auto">
-          In today's connected world, security is more than a need it's a responsibility. Our services are
+          In today's connected world, security is more than a need, it's a responsibility. Our services are
           designed to strengthen individuals and organizations against evolving cyber threats.
         </p>
 

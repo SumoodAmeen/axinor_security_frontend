@@ -13,9 +13,10 @@ export default function ContactForm() {
 
     const handleInputChange = (e) => {
         const { name, value } = e.target;
+        const nextValue = name === 'phoneNumber' ? value.replace(/[^0-9]/g, '') : value;
         setFormData(prev => ({
             ...prev,
-            [name]: value
+            [name]: nextValue
         }));
     };
 
@@ -110,6 +111,9 @@ export default function ContactForm() {
                                     value={formData.phoneNumber}
                                     onChange={handleInputChange}
                                     className="w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition placeholder-gray-600"
+                                    inputMode="numeric"
+                                    pattern="[0-9]*"
+                                    maxLength="15"
                                     required
                                 />
                             </div>
@@ -129,24 +133,22 @@ export default function ContactForm() {
                         </div>
 
                         {/* Inquiry Type */}
-                        <div className="space-y-6">
+                        <div className="space-y-2">
                             <label className="text-[#F5F5F5] text-[14px] md:text-[16px] tracking-wider font-light">Select Inquiry Type</label>
                             <div className="relative">
                                 <select
                                     name="inquiryType"
                                     value={formData.inquiryType}
                                     onChange={handleInputChange}
-                                    className="w-full bg-[#1A1A1A] border border-white/8 rounded-2xl px-3 md:px-5 py-2 md:py-3 pr-12 text-white text-sm md:text-base uppercase tracking-[0.15em] appearance-none focus:outline-none focus:border-white/40 transition cursor-pointer"
+                                    className="dark-select w-full bg-[#F5F5F5]/10 border border-white/5 rounded-lg px-3 md:px-4 py-2 md:py-3 pr-10 text-white text-sm md:text-base focus:outline-none focus:border-red-600 transition cursor-pointer appearance-none"
                                 >
                                     <option>General Inquiry</option>
                                     <option>Course Details</option>
                                     <option>Membership</option>
                                     <option>Support</option>
                                 </select>
-                                <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">
-                                    <span className="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center text-gray-100">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m6 9 6 6 6-6" /></svg>
-                                    </span>
+                                <div className="pointer-events-none absolute inset-y-0 right-3 flex items-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 md:w-5 md:h-5 text-gray-100" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m6 9 6 6 6-6" /></svg>
                                 </div>
                             </div>
                         </div>

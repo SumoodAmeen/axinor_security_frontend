@@ -55,3 +55,13 @@
 }
 
 @tailwind utilities;
+
+.dark-select {
+    background-color: rgba(245, 245, 245, 0.08);
+    color: #ffffff;
+}
+
+.dark-select option {
+    background-color: #0B0B0B;
+    color: #ffffff;
+}
