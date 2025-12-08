@@ -163,7 +163,7 @@ export default function Membership() {
                                     <button
                                         onClick={() => {
                                             const message = `Hi! I'm interested in the *Axinor Security Hub Membership* (₹200/month).%0A%0ACould you please provide more details?`;
-                                            const whatsappURL = `https://wa.me/917559845972?text=${message}`;
+                                            const whatsappURL = `https://wa.me/919074862605?text=${message}`;
                                             window.open(whatsappURL, '_blank');
                                         }}
                                         className="group flex items-center justify-between bg-white text-black px-1 py-[2px] md:py-[3px] rounded-[8px] md:rounded-[9px] w-[122.98px] md:w-[179px] h-[27.48px] md:h-[40px] text-[13px] md:text-[18px] hover:bg-gray-100 transition"

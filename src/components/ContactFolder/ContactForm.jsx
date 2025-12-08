@@ -32,7 +32,7 @@ export default function ContactForm() {
             `*Message:* ${formData.message}`;
 
         // WhatsApp API URL
-        const whatsappURL = `https://wa.me/917559845972?text=${message}`;
+        const whatsappURL = `https://wa.me/919074862605?text=${message}`;
 
         // Open WhatsApp in a new tab
         window.open(whatsappURL, '_blank');

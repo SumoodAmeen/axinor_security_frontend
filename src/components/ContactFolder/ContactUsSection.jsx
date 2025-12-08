@@ -64,8 +64,7 @@ export default function ContactUsSection() {
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Call Us At</p>
                         </div>
                         <div className="text-white text-[16px] md:text-[20px] font-light mb-1">
-                            +91 9074862605<br />
-                            +91 7559845972
+                            +91 9074862605
                         </div>
 
                         {/*<div className="flex items-center justify-between text-[12px] md:text-[16px] text-[#F5F5F5] mt-auto">

@@ -59,7 +59,6 @@ export default function Footer() {
                   <img src={CallIcon} alt="Phone" className="w-[15px] h-[15px] brightness-0 invert mt-0.5" />
                   <span className="flex flex-col leading-tight">
                     <span>+91 9074862605</span>
-                    <span>+91 7559845972</span>
                   </span>
                 </li>
                 <li className="flex items-center gap-2 md:gap-3">
