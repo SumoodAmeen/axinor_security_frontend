@@ -1,6 +1,6 @@
 # AXINORSEC
 
-## Developer Commit Share *(updated Dec 8, 2025 – 11:07 IST)*
+## Developer Commit Share *(updated Dec 10, 2025 – 14:45 IST)*
 
 ```mermaid
 pie showData
@@ -20,7 +20,8 @@ pie showData
 
 _Total commits counted: 125_
 
-## Recent Enhancements *(Dec 8, 2025 – 11:07 IST)*
+## Recent Enhancements *(Dec 10, 2025 – 14:45 IST)*
+- Replaced the site favicon with the new layered SVG so refreshed branding appears across tabs and share previews.
 - Consolidated every WhatsApp CTA and form submission to the +91 9074862605 support line so automations feed a single inbox.
 - Simplified the Contact Us section and footer to highlight the primary number only, removing conflicting instructions for visitors.
 - Prefilled AJCD/AOCD course enrollment forms so WhatsApp payloads and submissions always reflect the selected program.
