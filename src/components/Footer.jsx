@@ -53,7 +53,7 @@ export default function Footer() {
               <ul className="space-y-4 text-gray-400 text-sm">
                 <li className="flex items-start gap-2 md:gap-3">
                   <img src={LocationIcon} alt="Location" className="w-[15px] h-[15px] brightness-0 invert flex-shrink-0 mt-0.5" />
-                  <span className="break-words">HiLITE Business Park - Tower 2, 7th floor (MPM-X205), Poovangal, Kozhikode, Pantheerankavu, Kerala 673014</span>
+                  <span className="break-words">HiLITE Business Park - Tower 2, 6th floor (MPM-X205), Poovangal, Kozhikode, Pantheerankavu, Kerala 673014</span>
                 </li>
                 <li className="flex items-start gap-2 md:gap-3">
                   <img src={CallIcon} alt="Phone" className="w-[15px] h-[15px] brightness-0 invert mt-0.5" />

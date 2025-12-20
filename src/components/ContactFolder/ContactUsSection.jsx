@@ -93,7 +93,7 @@ export default function ContactUsSection() {
                             <p className="text-gray-400 text-[14px] md:text-[18px] font-sans">Find Us At</p>
                         </div>
                         <div className="text-white text-[16px] md:text-[20px] mb-5">
-                            HiLITE Business Park, 7th Floor,<br /> Tower 2
+                            HiLITE Business Park, 6th Floor,<br /> Tower 2
                             <br />
                             Kozhikode, Kerala, India
                         </div>
