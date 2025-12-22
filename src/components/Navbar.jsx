@@ -9,6 +9,7 @@ export default function Navbar() {
     const navigate = useNavigate();
     const [isOpen, setIsOpen] = useState(false);
     const [active, setActive] = useState("home");
+    const [scrolled, setScrolled] = useState(false);
 
     // Helper function to navigate to home page section
     const handleSectionClick = (sectionId, sectionName) => {
@@ -31,6 +32,20 @@ export default function Navbar() {
             scrollToTarget();
         }
     };
+
+    // Handle scroll for glass effect on mobile
+    useEffect(() => {
+        const handleScroll = () => {
+            if (window.scrollY > 10) {
+                setScrolled(true);
+            } else {
+                setScrolled(false);
+            }
+        };
+
+        window.addEventListener('scroll', handleScroll);
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
 
     // Update active state based on current route
     useEffect(() => {
@@ -77,7 +92,10 @@ export default function Navbar() {
    ${active === name ? "bg-[#383838] text-white" : "text-white/80"}`;
 
     return (
-        <nav className="fixed top-0 w-full bg-transparent z-[100] pt-6 pb-4">
+        <nav className={`fixed top-0 w-full z-[100] transition-all duration-300 md:bg-transparent ${scrolled
+            ? "bg-[#101010]/70 backdrop-blur-md pt-3 pb-3 shadow-lg"
+            : "bg-transparent pt-6 pb-4"
+            }`}>
             <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-[70px] flex items-center justify-between">
                 {/* Left Logo */}
                 <div className="flex items-center gap-2">
@@ -228,16 +246,16 @@ export default function Navbar() {
                             About Us
                         </button>
                         <Link
-                             to="/contact"
-                             state={{ scrollToForm: true }}
-                             onClick={() => {
-                                 setActive("contact");
-                                 setIsOpen(false);
-                             }}
-                             className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
-                         >
-                             Contact
-                         </Link>
+                            to="/contact"
+                            state={{ scrollToForm: true }}
+                            onClick={() => {
+                                setActive("contact");
+                                setIsOpen(false);
+                            }}
+                            className="text-white text-[16px] font-light py-4 border-b border-white/10 hover:text-white/80 transition"
+                        >
+                            Contact
+                        </Link>
 
 
                         {/* Copyright Text */}
