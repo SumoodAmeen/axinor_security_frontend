@@ -85,8 +85,11 @@ export default function Hero() {
       />
 
       <div
-        className="absolute top-[31%] left-0 right-0 h-72 md:hidden pointer-events-none"
-        style={{ zIndex: 15 }}
+        className="absolute left-0 right-0 h-72 md:hidden pointer-events-none"
+        style={{
+          zIndex: 15,
+          top: 'calc(8vh + 53.96vw - 20px)'
+        }}
         aria-hidden="true"
       >
         <div className="w-full h-full bg-gradient-to-b from-black to-[#101010]" />
@@ -97,7 +100,7 @@ export default function Hero() {
         className="absolute left-0 w-full pointer-events-none"
         style={{
           zIndex: 15,
-          top: window.innerWidth < 768 ? '40%' : 'auto',
+          top: window.innerWidth < 768 ? 'calc(8vh + 53.96vw + 60px)' : 'auto',
           bottom: 0,
           height: window.innerWidth < 768 ? '65%' : '256px',
           background: window.innerWidth < 768
