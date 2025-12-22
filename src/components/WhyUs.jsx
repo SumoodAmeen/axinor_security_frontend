@@ -36,7 +36,7 @@ export default function WhyUs() {
 
 
             <div className="relative" style={{ zIndex: 10 }}>
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="max-w-7xl mx-auto px-4 md:px-8">
                     {/* Header */}
                     <div className="flex justify-center">
                         <div className="inline-flex items-center mb-6">
@@ -52,12 +52,12 @@ export default function WhyUs() {
                     <h3 className="text-[22px] md:text-[38px] text-center leading-tight tracking-tighter font-heading mb-2 line-height-[50px]">
                         <span className="block">Building <span className="text-[#EB0000]">Your Future</span> on</span>
                     </h3>
-                    <h3 className="text-[22px] md:text-[38px] text-center leading-tight tracking-tighter font-heading mb-8 md:mb-12 line-height-[50px]">
+                    <h3 className="text-[22px] md:text-[38px] text-center leading-tight tracking-tighter font-heading mb-4 md:mb-12 line-height-[50px]">
                         <span className="block">a Foundation of Security</span>
                     </h3>
 
                     {/* Cards grid */}
-                    <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-[10px] md:gap-[120px] justify-items-center">
+                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-[120px] justify-items-center">
                         {cards.map((card, index) => (
                             <div
                                 key={index}
@@ -66,17 +66,17 @@ export default function WhyUs() {
                                 className="relative"
                             >
                                 <div
-                                    className=" border border-red-900/20 p-3 md:p-4 rounded-xl w-[180px] h-[180px] md:w-[310px] md:h-[310px] flex flex-col items-start justify-end text-left shadow-2xl transition-transform duration-500"
+                                    className=" border border-red-900/20 p-3 md:p-4 rounded-xl w-full aspect-square max-w-[180px] md:max-w-[310px] md:h-[310px] flex flex-col items-start justify-end text-left shadow-2xl transition-transform duration-500"
                                     style={{ backgroundColor: '#1C1C1C' }}
                                 >
                                     {/* --- Render the imported image here --- */}
                                     <img
                                         src={card.image}
                                         alt={card.title}
-                                        className={`absolute top-3 left-3 md:top-4 md:left-4 w-[60.40px] h-[60.40px] md:w-[104px] md:h-[104px] object-contain pointer-events-none transition-all duration-300 ${hoveredCard === index ? 'opacity-100 brightness-200' : 'opacity-60'}`}
+                                        className={`absolute top-3 left-3 md:top-4 md:left-4 w-[35%] h-[35%] md:w-[104px] md:h-[104px] object-contain pointer-events-none transition-all duration-300 ${hoveredCard === index ? 'opacity-100 brightness-200' : 'opacity-60'}`}
                                     />
 
-                                    <p className={`w-[130px] md:w-[209px] text-[12px] md:text-[18px] leading-[18px] md:leading-[26px] font-small transition-colors duration-300 ${hoveredCard === index ? 'text-[#F5F5F5]' : 'text-[#5F5F5F]'}`}>{card.description}</p>
+                                    <p className={`w-[90%] md:w-[209px] text-[12px] md:text-[18px] leading-[1.2] md:leading-[26px] font-small transition-colors duration-300 ${hoveredCard === index ? 'text-[#F5F5F5]' : 'text-[#5F5F5F]'}`}>{card.description}</p>
 
                                     {/* faint red glow border on hover */}
                                     <div
