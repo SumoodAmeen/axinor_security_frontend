@@ -101,7 +101,7 @@ export default function Navbar() {
             <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-[70px] flex items-center justify-between">
                 {/* Left Logo */}
                 <div className="flex items-center gap-2">
-                    <a href='/'><img src={Logo} alt="Security Logo" className="h-10 w-auto md:h-12" /></a>
+                    <a href='/'><img src={Logo} alt="Security Logo" className="h-10 w-auto md:h-12" style={{ imageRendering: '-webkit-optimize-contrast', transform: 'translateZ(0)' }} /></a>
                 </div>
 
                 {/* Center Menu */}
@@ -197,7 +197,7 @@ export default function Navbar() {
                 <div className="md:hidden fixed inset-0 bg-[#0A0A0A] z-[200] flex flex-col">
                     {/* Top Section - Logo and Close Button */}
                     <div className="flex items-center justify-between px-6 pt-6 pb-8">
-                        <img src={Logo} alt="Axinor Logo" className="h-8 w-auto" />
+                        <img src={Logo} alt="Axinor Logo" className="h-8 w-auto" style={{ imageRendering: '-webkit-optimize-contrast', transform: 'translateZ(0)' }} />
                         <button
                             onClick={() => setIsOpen(false)}
                             className="text-white"
