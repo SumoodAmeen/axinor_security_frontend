@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
-import Logo from '../assets/security_logo.svg';
+import Logo from '../assets/security_logo.png';
 
 // Standalone Navbar component (save as src/components/Navbar.jsx)
 export default function Navbar() {
