@@ -157,7 +157,7 @@ export default function AboutUs() {
                 <div className="md:hidden max-w-[380px] mx-auto bg-[#F5F5F5]/10 backdrop-blur-sm rounded-xl border border-white/10 p-4 flex items-center justify-between text-center">
                     <div className="flex-1">
                         <div className="text-[40px] text-white font-[600] leading-none">6+</div>
-                        <div className="text-[12px] text-gray-300 mt-2 leading-tight">Experience of Experienced Mentors</div>
+                        <div className="text-[12px] text-gray-300 mt-2 leading-tight">Years of Experienced Mentors</div>
                     </div>
 
                     {/* Vertical separator */}
